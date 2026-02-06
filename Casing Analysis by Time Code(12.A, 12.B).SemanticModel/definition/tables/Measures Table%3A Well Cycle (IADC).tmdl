@@ -1,0 +1,371 @@
+table 'Measures Table: Well Cycle (IADC)'
+	lineageTag: ead2838f-845d-43c2-b5ff-2fee8924bec7
+	sourceLineageTag: 4bc6db44-e014-49dd-807a-0779695b2cd9
+
+	measure 'Total Rig Up/Down Days' = EXTERNALMEASURE("Total Rig Up/Down Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: b42d86cd-d645-4c59-90b4-c512d24882a4
+		sourceLineageTag: 2cd24896-2c29-49cb-888c-561b910af3dc
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Drilling Days (IADC)' = EXTERNALMEASURE("Total Drilling Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: e419ac99-4238-4c51-8dea-e9a774f64cf4
+		sourceLineageTag: a7c7ac3c-2a6f-42d5-8d03-085fc6053418
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Reaming Days' = EXTERNALMEASURE("Total Reaming Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 51d83cdc-f74a-40ac-9cba-8a26dfb5611d
+		sourceLineageTag: 01a57f27-7ca8-4812-b182-c55febd477bf
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Coring Days' = EXTERNALMEASURE("Total Coring Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 7cbb2733-b268-481d-a0b4-d95f44295e2c
+		sourceLineageTag: 3b5b7342-d8bf-449d-ac34-1a7bc5059563
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Circulate & Condition Days' = EXTERNALMEASURE("Total Circulate & Condition Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: fb630f08-250e-4e09-b931-00075a65e8e0
+		sourceLineageTag: 259eb54f-1b08-4585-ae09-cd8bbc316f1d
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Tripping Days (IADC)' = EXTERNALMEASURE("Total Tripping Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 97640a75-4aeb-46c7-886b-c128f11d61bf
+		sourceLineageTag: 654171aa-d72d-465c-a4c3-5769995cfaca
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Service Rig Days' = EXTERNALMEASURE("Total Service Rig Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 19a5aa2d-1d2d-448b-8649-27a4fbb65ad9
+		sourceLineageTag: 795a2e4c-7a9f-40e1-bfcc-0371f66fbc86
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Downtime Days (IADC)' = EXTERNALMEASURE("Total Downtime Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: c5ebbcd8-0872-45ae-9f18-e484288bafab
+		sourceLineageTag: 7d72f454-61ec-4a4c-92bd-bdecb3927f23
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Cut Off Drilling Line Days' = EXTERNALMEASURE("Total Cut Off Drilling Line Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 3737dcd7-0de2-43fb-b3a3-33d492564e8d
+		sourceLineageTag: 55f53c3e-c106-44c8-9d6f-fcf4ea9a95c3
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Deviation Survey Days' = EXTERNALMEASURE("Total Deviation Survey Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 53d36497-7407-4018-bd1c-ebe5f8336ddd
+		sourceLineageTag: 318e3409-7a4c-41d4-9e5c-d3627ab445d4
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Logging Days' = EXTERNALMEASURE("Total Logging Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: f31b759d-6a67-43de-95ee-7e231bba8065
+		sourceLineageTag: 8e19f285-91af-445b-a40b-9e605d11790b
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Run Casing & Cement Days' = EXTERNALMEASURE("Total Run Casing & Cement Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 823fa690-8ece-4054-a318-ba62dd506703
+		sourceLineageTag: d6218c3d-78d8-4f45-ab4b-9f28c1c44c1e
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Wait on Cement Days' = EXTERNALMEASURE("Total Wait on Cement Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 2822cf9d-7e29-4e52-abf5-3797e02dc591
+		sourceLineageTag: e8f369fa-55f2-445d-8cb5-412fae42735d
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total N/U BOP Days (IADC)' = EXTERNALMEASURE("Total N/U BOP Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 0dafc104-228c-492c-9aa9-377f97fb0284
+		sourceLineageTag: 2638bfeb-70ed-49b1-a9ca-27099197dc1e
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Test BOP Days (IADC)' = EXTERNALMEASURE("Total Test BOP Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 094c465d-1c30-46b0-b12e-67cfa4d7c20e
+		sourceLineageTag: bd4ccb89-379c-4847-97cd-2057d8caa553
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Drill Stem Test Days' = EXTERNALMEASURE("Total Drill Stem Test Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: df7c8257-6e6d-4e41-bce4-868c29ae4ecb
+		sourceLineageTag: c575e683-0a53-4a19-b9e4-16d74afaff77
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Plug Back Days' = EXTERNALMEASURE("Total Plug Back Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: a8b546f5-e118-40a9-85f1-64ffecf5ca9a
+		sourceLineageTag: 971c9a63-bf7b-4d28-a5ce-21e234554bde
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Squeeze Cement Days' = EXTERNALMEASURE("Total Squeeze Cement Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: b85972ba-17bf-4483-8278-21fdf2b58dcf
+		sourceLineageTag: de50509b-6434-489a-95ec-ce3ca170e90a
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Fishing Days' = EXTERNALMEASURE("Total Fishing Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: ea8524b0-f1c9-48b9-8f9c-61f955c2400b
+		sourceLineageTag: 4044f599-cbdd-4b80-a66f-8ce75f839af2
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Directional Work Days' = EXTERNALMEASURE("Total Directional Work Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 72508a20-e0ec-490d-9796-cd50128eb6ce
+		sourceLineageTag: 93066e4e-79f1-4458-b16a-a08f02950f85
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Waiting Time Days' = EXTERNALMEASURE("Total Waiting Time Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 675dd7f0-7189-4bb2-ae89-eade42c05ea0
+		sourceLineageTag: 06e10a4e-68b7-4d60-b9f5-1df786c2c2eb
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Meeting Days' = EXTERNALMEASURE("Total Meeting Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: d194e229-89a7-4970-afd9-e376062e6835
+		sourceLineageTag: 8fe311dc-1293-4332-96d4-c6cfa793f021
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Well Control Days' = EXTERNALMEASURE("Total Well Control Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 24006ca2-e609-44df-99ed-ce7ed6953dd7
+		sourceLineageTag: c8e1a271-6728-409d-b387-5f66f6a34e64
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Completion Days' = EXTERNALMEASURE("Total Completion Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 1bc17c1a-6824-4298-a2ee-aa0faaa64a0a
+		sourceLineageTag: 4110cf31-5de7-4b0a-b329-090b4754cec5
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Completion Standby Days' = EXTERNALMEASURE("Total Completion Standby Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 95d89f7e-bd16-4828-b282-72ec6b418593
+		sourceLineageTag: e35b3266-93ef-4204-ab6f-674d40250526
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Circulate & Condition Days' = EXTERNALMEASURE("Avg. Circulate & Condition Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 59a37cb9-a9e9-4f82-8d7c-a3843df76fa2
+		sourceLineageTag: 2f4f674a-c05f-4922-a4f0-0aa87881ecdd
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Rig Up/Down Days' = EXTERNALMEASURE("Avg. Rig Up/Down Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 2e511b2b-b937-425a-af54-c72668092d03
+		sourceLineageTag: 154b3b51-b9c1-491e-9132-c2620780b43e
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Drilling Days (IADC)' = EXTERNALMEASURE("Avg. Drilling Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 39597c6c-552f-43ee-a20e-15beea336615
+		sourceLineageTag: a7132499-a34d-46ef-9667-e15a0e93c09f
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Reaming Days' = EXTERNALMEASURE("Avg. Reaming Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: a26c2a63-2288-48d9-8944-709bf1e5b231
+		sourceLineageTag: e0093ebc-3ea3-485b-b37b-f75b91dd0120
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Coring Days' = EXTERNALMEASURE("Avg. Coring Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 5c266166-adb6-4e18-9b81-cbcb8691409d
+		sourceLineageTag: a4b1e4ba-ad6c-4078-9755-27dcc3d027fe
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Tripping Days (IADC)' = EXTERNALMEASURE("Avg. Tripping Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 7e1d79d2-8728-48cf-8783-2ad2546aefd1
+		sourceLineageTag: 04ed9dfd-dbcc-44b4-a761-147e673f870a
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Service Rig Days' = EXTERNALMEASURE("Avg. Service Rig Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: e391d9eb-82e7-4a8d-a73a-2afc6815d35c
+		sourceLineageTag: 383a0f6c-43a3-41a1-a95b-c3ae58d90ddf
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Downtime Days (IADC)' = EXTERNALMEASURE("Avg. Downtime Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 9c12f529-6e7d-4aac-8985-2cd0aeea3f92
+		sourceLineageTag: 59f62c92-320a-40fa-83fd-cc3b979ac6ea
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Cut Off Drilling Line Days' = EXTERNALMEASURE("Avg. Cut Off Drilling Line Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 40b086e9-a017-4471-aa1a-791d01174003
+		sourceLineageTag: 40c219b1-1501-4595-8dd8-19a1d63da209
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Deviation Survey Days' = EXTERNALMEASURE("Avg. Deviation Survey Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: adfecc2d-ca6f-4802-a53c-fa072dded44a
+		sourceLineageTag: 2c5b19ec-17fa-4320-bd3b-9c122772a3b4
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Logging Days' = EXTERNALMEASURE("Avg. Logging Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: a26b670d-e118-4c5c-a626-4ad3b2cbef59
+		sourceLineageTag: e4e96c63-f356-4924-a0f0-d5440b5e8a2b
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Run Casing & Cement Days' = EXTERNALMEASURE("Avg. Run Casing & Cement Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 87b78dc1-4e76-4eb0-97b4-6062a7a17606
+		sourceLineageTag: 4c9abec2-6093-404c-811b-4258b96e2533
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. N/U BOP Days (IADC)' = EXTERNALMEASURE("Avg. N/U BOP Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 268189ef-c544-4554-bf05-397dff09222f
+		sourceLineageTag: 84d82b13-41d2-4afa-941b-85928e1042aa
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Wait On Cement Days' = EXTERNALMEASURE("Avg. Wait On Cement Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 0404a014-b0cb-4318-88ba-04fc76ea4449
+		sourceLineageTag: c91b823d-b4cf-476e-b866-3a74e4bfd194
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Test BOP Days (IADC)' = EXTERNALMEASURE("Avg. Test BOP Days (IADC)", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 021f64eb-a7a6-44cb-9c3d-9cc2a6f887ec
+		sourceLineageTag: 8b92d917-9323-4cb1-8046-aa0bf2f01590
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Drill Stem Days' = EXTERNALMEASURE("Avg. Drill Stem Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: d7134f6f-40cb-4257-8914-b6c4a943092a
+		sourceLineageTag: 7f18e2fb-75ec-4a72-8516-629e5a57ce71
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Plug Back Days' = EXTERNALMEASURE("Avg. Plug Back Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 0651a3a7-7b7c-4372-8956-1f8d76497c93
+		sourceLineageTag: 48a0594e-1c57-469a-a148-935f33e501e7
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Squeeze Cement Days' = EXTERNALMEASURE("Avg. Squeeze Cement Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: f0fc1a77-d169-4839-818c-7c01bfd5ec7b
+		sourceLineageTag: 0ed89014-3748-4ba0-96c1-efd97675c340
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Fishing Days' = EXTERNALMEASURE("Avg. Fishing Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 5ab5a78f-198b-47ff-bdc8-4b5cf3acae38
+		sourceLineageTag: 1fc232ad-3f6a-4c68-bca8-ff3b4e8e263f
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Directional Work Days' = EXTERNALMEASURE("Avg. Directional Work Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: e4b6ace1-47c0-4efe-b54d-984aa04af5f4
+		sourceLineageTag: 68b563c3-55e1-436b-a055-ba9faa27e165
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Waiting Time Days' = EXTERNALMEASURE("Avg. Waiting Time Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 51f7c210-4dec-4ed7-b12f-d226b849a3fe
+		sourceLineageTag: 3cfba5e0-f077-4e64-b1c2-fcf29dad5ad9
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Meeting Days' = EXTERNALMEASURE("Avg. Meeting Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 278dc84c-55b6-4397-969c-1fdcb1b0efc0
+		sourceLineageTag: 55907f1d-2446-45af-b4be-577c33a9f046
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Well Control Days' = EXTERNALMEASURE("Avg. Well Control Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 7fe5af1b-e12d-45b4-a791-7b8571884299
+		sourceLineageTag: dc786119-cb33-4c5e-9162-71586a83f33e
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Completion Days' = EXTERNALMEASURE("Avg. Completion Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 6fd50d36-f79a-41ba-8ffc-b90e31055a32
+		sourceLineageTag: 41cf478b-1a40-4980-aa0e-70fdf73cb74d
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Completion Standby Days' = EXTERNALMEASURE("Avg. Completion Standby Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: d9b53f5c-3b9c-4af5-bd6a-196bf9b5a19f
+		sourceLineageTag: 8f33526e-786f-4663-b10b-a84443b88d5a
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column
+		dataType: int64
+		formatString: 0
+		lineageTag: 7929d8d5-3df8-4408-873b-16625f028d4e
+		sourceLineageTag: 69e73d36-4a20-4ccf-99cd-10eea6e894ef
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Column
+
+		annotation SummarizationSetBy = User
+
+	partition 'Measures Table: Well Cycle (IADC)' = entity
+		mode: directQuery
+		source
+			entityName: Measures Table: Well Cycle (IADC)
+			expressionSource: 'DirectQuery to AS - Time Info Last 10 Years'
+

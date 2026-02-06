@@ -1,0 +1,42 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.60\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]},\"creationSource\":\"QuickCreate\"}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "d363c16eda0a4fa5be22",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"1e8484f51359f3c0cb65\",\"layouts\":[{\"id\":0,\"position\":{\"x\":9.761677788369875,\"y\":0,\"z\":0,\"width\":1270.23832221163,\"height\":719.9237368922783,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Measures Table.Average Casing Connection Time\"}],\"Category\":[{\"queryRef\":\"Operations KPI Data.Rig Name\",\"active\":true},{\"queryRef\":\"Operations KPI Data.Date.Variation.Date Hierarchy.Year\",\"active\":true},{\"queryRef\":\"Operations KPI Data.Date.Variation.Date Hierarchy.Month\",\"active\":true}],\"Series\":[{\"queryRef\":\"Operations KPI Data.Operator Name\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0},{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Casing Connection Time\"},\"Name\":\"Measures Table.Average Casing Connection Time\",\"NativeReferenceName\":\"Average Casing Connection Time\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Rig Name\"},\"Name\":\"Operations KPI Data.Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Operator Name\"},\"Name\":\"Operations KPI Data.Operator Name\",\"NativeReferenceName\":\"Operator Name\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Month\"},\"Name\":\"Operations KPI Data.Date.Variation.Date Hierarchy.Month\",\"NativeReferenceName\":\"Date Month\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Year\"},\"Name\":\"Operations KPI Data.Date.Variation.Date Hierarchy.Year\",\"NativeReferenceName\":\"Date Year\"}]},\"drillFilterOtherVisuals\":true}}",
+          "filters": "[{\"name\":\"571f6397e1984d0f497c\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Operations KPI Data\"}},\"Property\":\"Operator Name\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Operator Name\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'VISTA ENERGY ARGENTINA S A U'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false},{\"name\":\"d1dd22a9de2a0c331ce8\",\"expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Operations KPI Data\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Month\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"l\",\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Month\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'August'\"}}],[{\"Literal\":{\"Value\":\"'September'\"}}],[{\"Literal\":{\"Value\":\"'October'\"}}],[{\"Literal\":{\"Value\":\"'November'\"}}],[{\"Literal\":{\"Value\":\"'December'\"}}]]}}}]},\"type\":\"Categorical\",\"cachedDisplayNames\":[{\"id\":{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\"}},\"Property\":\"Month\"}},\"Right\":{\"Literal\":{\"Value\":\"'August'\"}}}}},\"displayName\":\"August\"},{\"id\":{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\"}},\"Property\":\"Month\"}},\"Right\":{\"Literal\":{\"Value\":\"'September'\"}}}}},\"displayName\":\"September\"},{\"id\":{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\"}},\"Property\":\"Month\"}},\"Right\":{\"Literal\":{\"Value\":\"'October'\"}}}}},\"displayName\":\"October\"},{\"id\":{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\"}},\"Property\":\"Month\"}},\"Right\":{\"Literal\":{\"Value\":\"'November'\"}}}}},\"displayName\":\"November\"},{\"id\":{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\"}},\"Property\":\"Month\"}},\"Right\":{\"Literal\":{\"Value\":\"'December'\"}}}}},\"displayName\":\"December\"}],\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false},{\"name\":\"ca36132281fe2d17b070\",\"expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Operations KPI Data\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Year\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"l\",\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Year\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2024L\"}}],[{\"Literal\":{\"Value\":\"2025L\"}}]]}}}]},\"type\":\"Categorical\",\"cachedDisplayNames\":[{\"id\":{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\"}},\"Property\":\"Year\"}},\"Right\":{\"Literal\":{\"Value\":\"2024L\"}}}}},\"displayName\":\"2024\"},{\"id\":{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513\"}},\"Property\":\"Year\"}},\"Right\":{\"Literal\":{\"Value\":\"2025L\"}}}}},\"displayName\":\"2025\"}],\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false}]",
+          "height": 719.92,
+          "width": 1270.24,
+          "x": 9.76,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

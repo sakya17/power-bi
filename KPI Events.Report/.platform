@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "KPI Events"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "419d2cb5-a720-9069-4c6f-ab0c435a6d58"
+  }
+}

@@ -1,0 +1,24 @@
+expression 'DirectQuery to AS - Time Info Last 10 Years' =
+		let
+		    Source = AnalysisServices.Database("powerbi://api.powerbi.com/v1.0/myorg/myBIT%20-%20Ops%20Metrics", "Time Info Last 10 Years"),
+		    Cubes = Table.Combine(Source[Data]),
+		    Cube = Cubes{[Id="Model", Kind="Cube"]}[Data]
+		in
+		    Cube
+	lineageTag: d0fbaa94-843f-4ee2-8987-7862f40d234b
+
+	annotation PBI_IncludeFutureArtifacts = True
+
+expression 'DirectQuery to AS - Base Casing Info' =
+		let
+		    Source = AnalysisServices.Database("powerbi://api.powerbi.com/v1.0/myorg/myBIT%20-%20Ops%20Metrics", "Base Casing Info"),
+		    Cubes = Table.Combine(Source[Data]),
+		    Cube = Cubes{[Id="Model", Kind="Cube"]}[Data]
+		in
+		    Cube
+	lineageTag: bb78c80d-6102-44a2-8c99-c0a484202f21
+
+	annotation PBI_IncludeFutureArtifacts = True
+
+	annotation PBI_ResultType = Exception
+

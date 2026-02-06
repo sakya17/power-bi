@@ -1,0 +1,39 @@
+relationship 2884832e-b347-4743-98da-d72da6419e70
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.RPT_DATE
+	toColumn: LocalDateTable_5c36f61e-ad63-4941-9ffd-d4dd0a15de96.Date
+
+relationship 70646285-547f-4f65-9f8e-257a7b45e4a4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.EVENT_START_TIME
+	toColumn: LocalDateTable_87ebf79e-e107-4ced-a6fb-6b4e4bac4cca.Date
+
+relationship 73716b5a-c8cc-4d65-bee9-fa5f6ee85492
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.EVENT_END_TIME
+	toColumn: LocalDateTable_09871c95-90c9-4d1a-a985-04e417a434e9.Date
+
+relationship af716e31-ebf2-4716-bf38-62a28b8ff3b8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: WELL_NBR_DIM_V.SPUD_DATE_KEY
+	toColumn: LocalDateTable_997324e7-7e27-490c-ab68-68e59cfae1e2.Date
+
+relationship 5e743604-aa76-48b4-93f6-68fbb8d73dca
+	joinOnDateBehavior: datePartOnly
+	fromColumn: WELL_NBR_DIM_V.RELEASE_DATE_KEY
+	toColumn: LocalDateTable_dacd7061-cd70-4695-8da6-d6d3ba9fc1b3.Date
+
+relationship 88e013b4-8d64-4e3d-85fb-0091c9ce3d3d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: WELL_NBR_DIM_V.CREATION_DATE
+	toColumn: LocalDateTable_314f8fe3-67c9-40ff-b694-3326ab0eb6df.Date
+
+relationship 8c318ea7-85a8-42a1-8838-e5159efd723c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: WELL_NBR_DIM_V.LAST_UPDATE_DATE
+	toColumn: LocalDateTable_b143d5f7-e2b7-4183-b831-4b0bab9307cd.Date
+
+relationship AutoDetected_9c3eda33-b391-4d11-ac71-3f2c28d44582
+	fromColumn: 'Time Info - Last 10 Years'.WELL_ID_NBR
+	toColumn: WELL_NBR_DIM_V.WELL_ID_NBR
+

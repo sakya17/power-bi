@@ -1,0 +1,15 @@
+relationship b63f8045-1762-4bda-9ded-c34538745ca1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'KPI Events'.'Event Start Time'
+	toColumn: LocalDateTable_96c3b5e0-17bd-448e-9aed-b497c08cbedd.Date
+
+relationship 3b42591c-d015-4606-8977-de3ba7e38422
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'KPI Events'.'Event End Time'
+	toColumn: LocalDateTable_17d8871b-5f5a-4ffc-b86e-6963d5bed802.Date
+
+relationship 28ccf35b-b161-4d99-941e-a36cc674b8c1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'KPI Events'.'RPT Date'
+	toColumn: LocalDateTable_3a556229-ea74-4a25-935a-6c41998cc654.Date
+

@@ -1,0 +1,387 @@
+table 'Rig Move - Walk'
+	lineageTag: b1982f30-433b-45c7-92e3-8440c024f530
+
+	column Area
+		dataType: string
+		lineageTag: 26c46ab1-f583-44cc-938b-a479ad836d2e
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig #'
+		dataType: string
+		lineageTag: d21096ea-1754-4c33-b59c-14c30d37737b
+		summarizeBy: none
+		sourceColumn: Rig #
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'NBR Well ID # (Walk to)'
+		dataType: string
+		lineageTag: 26af8fcb-93af-4f13-90d5-6c36758d27e8
+		summarizeBy: none
+		sourceColumn: NBR Well ID # (Walk to)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Operator
+		dataType: string
+		lineageTag: 91b6818a-e0ab-4f39-bc8f-5107af341284
+		summarizeBy: none
+		sourceColumn: Operator
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Current Hole Depth'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1da9d6e7-46fd-442d-844e-1ee4317725bd
+		summarizeBy: sum
+		sourceColumn: Current Hole Depth
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Walk Type'
+		dataType: string
+		lineageTag: 702f63e5-716e-4054-b6eb-2b7499cd13c4
+		summarizeBy: none
+		sourceColumn: Walk Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Walk Distance (Ft)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f1dad61-e8fc-4f1b-9c3b-fec8b700c38d
+		summarizeBy: sum
+		sourceColumn: Walk Distance (Ft)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'BOP Test Type'
+		dataType: string
+		lineageTag: 840e79d2-3905-4ca8-bfe4-66adf98ef203
+		summarizeBy: none
+		sourceColumn: BOP Test Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Speed Head (Y/N)'
+		dataType: string
+		lineageTag: 73feaa7b-0a81-4974-bd86-a107c881a8a2
+		summarizeBy: none
+		sourceColumn: Speed Head (Y/N)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Target (Hrs)'
+		dataType: string
+		lineageTag: 4b35bdcf-7736-4bf9-9865-e8a60bb57f97
+		summarizeBy: none
+		sourceColumn: Target (Hrs)
+
+		annotation SummarizationSetBy = Automatic
+
+	column ' +/- Target (Hrs)'
+		dataType: string
+		lineageTag: 6fcc4791-adec-4bce-a9f5-ee7a9dffb1c1
+		summarizeBy: none
+		sourceColumn: " +/- Target (Hrs)"
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Release Date (MM/DD/YY HH:MM)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c2c98bc4-c7c8-492f-90dd-cae177ec4cea
+		summarizeBy: none
+		sourceColumn: Release Date (MM/DD/YY HH:MM)
+
+		variation Variation
+			isDefault
+			relationship: 6eb58016-b81e-4d1a-87f8-4f08a0361aab
+			defaultHierarchy: LocalDateTable_5d50b2f8-7079-4d67-b2d4-1569a37137a3.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start Nipple Up BOP (MM/DD/YY HH:MM)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b1f327e1-0cf5-4363-88d4-2d1e27ab7a12
+		summarizeBy: none
+		sourceColumn: Start Nipple Up BOP (MM/DD/YY HH:MM)
+
+		variation Variation
+			isDefault
+			relationship: 7a6fd98d-3399-4089-bf7d-d521234194dd
+			defaultHierarchy: LocalDateTable_c6f89d00-8482-4e7a-85aa-006289680481.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start Test BOP (MM/DD/YY HH:MM)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 370890cb-01aa-45e8-8b5c-3473a1368892
+		summarizeBy: none
+		sourceColumn: Start Test BOP (MM/DD/YY HH:MM)
+
+		variation Variation
+			isDefault
+			relationship: 3bc6fc24-99f2-4bc1-9347-253caf27860e
+			defaultHierarchy: LocalDateTable_5dd1b88f-2b12-4ab3-8cf2-89033bbaadff.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start BHA(MM/DD/YY HH:MM)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b51ce044-ff60-4c9d-8e78-1713e8bf2bbd
+		summarizeBy: none
+		sourceColumn: Start BHA(MM/DD/YY HH:MM)
+
+		variation Variation
+			isDefault
+			relationship: 341d17dd-3318-470e-9364-e12ca84b198a
+			defaultHierarchy: LocalDateTable_b4f7d8c7-3063-41c1-9c61-278e0ae8afa8.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'End BHA(MM/DD/YY HH:MM)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 66b541ac-f59b-4033-975d-79d5f0b66ee3
+		summarizeBy: none
+		sourceColumn: End BHA(MM/DD/YY HH:MM)
+
+		variation Variation
+			isDefault
+			relationship: 5ecbea07-49bf-45d3-965a-b4ac073586f1
+			defaultHierarchy: LocalDateTable_7f2ab2ad-8570-43e9-b7d2-6ac13ff340bd.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start Displace Mud (MM/DD/YY HH:MM)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 13f42af0-22e7-4e60-822b-a6011805f521
+		summarizeBy: none
+		sourceColumn: Start Displace Mud (MM/DD/YY HH:MM)
+
+		variation Variation
+			isDefault
+			relationship: cdea8d7a-5644-469a-82c4-e2a0d2358a72
+			defaultHierarchy: LocalDateTable_429f69bd-6521-4793-a02e-aff9599c35d4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Spud (MM/DD/YY HH:MM)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 20f5c266-9f09-4024-ad65-88ad60d9fab8
+		summarizeBy: none
+		sourceColumn: Spud (MM/DD/YY HH:MM)
+
+		variation Variation
+			isDefault
+			relationship: 157a50a0-bf35-4a5a-8e3b-38c750589c67
+			defaultHierarchy: LocalDateTable_92f2a7b5-1d18-47ef-977f-b5e6eacdb3b0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Code 1.O (Hrs)'
+		dataType: string
+		lineageTag: 721ed625-ccd2-493e-96ef-5c328458a7ab
+		summarizeBy: none
+		sourceColumn: Code 1.O (Hrs)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Comments
+		dataType: string
+		lineageTag: 6f8265fb-a5a0-49de-a997-5dc41a73e6bd
+		summarizeBy: none
+		sourceColumn: Comments
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column22
+		dataType: string
+		lineageTag: b1c3c5f2-8102-41fe-a368-0ea23f02cbdd
+		summarizeBy: none
+		sourceColumn: Column22
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column23
+		dataType: string
+		lineageTag: 455c75c3-0778-4948-8474-542542a0abd9
+		summarizeBy: none
+		sourceColumn: Column23
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column24
+		dataType: string
+		lineageTag: 5d7c0a0e-0116-4fc8-856a-7b8c32b17480
+		summarizeBy: none
+		sourceColumn: Column24
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column25
+		dataType: string
+		lineageTag: b4ee51c6-fb83-4088-b075-15269c538e0f
+		summarizeBy: none
+		sourceColumn: Column25
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column26
+		dataType: double
+		lineageTag: d7bb0089-0288-48e4-8863-de160b03dc2b
+		summarizeBy: sum
+		sourceColumn: Column26
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column27
+		dataType: double
+		lineageTag: 71d7d4b3-1254-4830-8e15-3b8dc7d0b830
+		summarizeBy: sum
+		sourceColumn: Column27
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column28
+		dataType: double
+		lineageTag: 6199cf5b-d962-4cba-91e4-5552a3d9b643
+		summarizeBy: sum
+		sourceColumn: Column28
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column29
+		dataType: double
+		lineageTag: 31364589-0b45-4d34-b568-9f4812da0619
+		summarizeBy: sum
+		sourceColumn: Column29
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column30
+		dataType: double
+		lineageTag: 02027d3f-b54e-467c-9b26-d383f14a688b
+		summarizeBy: sum
+		sourceColumn: Column30
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column31
+		dataType: int64
+		formatString: 0
+		lineageTag: 5aa158d7-541f-42af-ac6a-e561921cbfc7
+		summarizeBy: sum
+		sourceColumn: Column31
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Time  Spud - Release (Hrs)'
+		dataType: double
+		lineageTag: 2e87154d-ffa3-414e-8b7c-fe720ce790c0
+		summarizeBy: sum
+		sourceColumn: Total Time  Spud - Release (Hrs)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Date Abb.' = FORMAT('Rig Move - Walk'[Spud (MM/DD/YY HH:MM)].[Date], "MM/YY")
+		lineageTag: c78c33a3-5c0f-4acd-9969-e824ebc534ef
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Abb Year.' = FORMAT('Rig Move - Walk'[Spud (MM/DD/YY HH:MM)].[Date], "YYYY")
+		lineageTag: cbfdceda-68b8-4d0e-9f84-075aee400a8d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'BOP Test Duration' = ```
+			
+			    if(ISBLANK('Rig Move - Walk'[Start Test BOP (MM/DD/YY HH:MM)]), Blank(), ('Rig Move - Walk'[Start BHA(MM/DD/YY HH:MM)] - 'Rig Move - Walk'[Start Test BOP (MM/DD/YY HH:MM)]) * 24)
+			```
+		lineageTag: 3b37b6af-f636-4234-8589-763b453a0991
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Nipple Up Duration' = ```
+			
+			    if(
+			        ISBLANK('Rig Move - Walk'[Start Test BOP (MM/DD/YY HH:MM)]), Blank(), ('Rig Move - Walk'[Start Test BOP (MM/DD/YY HH:MM)] - 'Rig Move - Walk'[Start Nipple Up BOP (MM/DD/YY HH:MM)]) * 24)
+			```
+		lineageTag: a5f9a1a8-c59b-4b6b-a18d-daa6386da3bc
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Test to Spud' = if(('Rig Move - Walk'[Spud (MM/DD/YY HH:MM)] - 'Rig Move - Walk'[Start BHA(MM/DD/YY HH:MM)]) * 24 < 0, Blank(), ('Rig Move - Walk'[Spud (MM/DD/YY HH:MM)] - 'Rig Move - Walk'[Start BHA(MM/DD/YY HH:MM)]) * 24)
+		lineageTag: c34d588c-a606-4578-8ce0-abd0e305f2b6
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Walk Duration' = ```
+			
+			if(
+			    ISBLANK('Rig Move - Walk'[Start Nipple Up BOP (MM/DD/YY HH:MM)]), 
+			    if(
+			        ISBLANK('Rig Move - Walk'[Start BHA(MM/DD/YY HH:MM)]), 
+			            ('Rig Move - Walk'[Spud (MM/DD/YY HH:MM)] - 'Rig Move - Walk'[Release Date (MM/DD/YY HH:MM)]) * 24, 
+			            ('Rig Move - Walk'[Start BHA(MM/DD/YY HH:MM)] - 'Rig Move - Walk'[Release Date (MM/DD/YY HH:MM)])* 24), 
+			    ('Rig Move - Walk'[Start Nipple Up BOP (MM/DD/YY HH:MM)] - 'Rig Move - Walk'[Release Date (MM/DD/YY HH:MM)])*24)
+			```
+		lineageTag: a6bf7333-d80d-4a0b-a828-cd6f4aa316e1
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Date Abb Quarter.' = FORMAT('Rig Move - Walk'[Spud (MM/DD/YY HH:MM)].[Quarter],"Q")
+		lineageTag: 5e178066-3e9e-4eee-9f90-a635e1e1f972
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Rig Move - Walk' = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(Web.Contents("https://nabors365.sharepoint.com/sites/J2ESupportTeamA-Team-J2ESupportTeam/Shared%20Documents/PowerBI%20Well%20Performance/Weekly%20Walk%20(Rig%20Move)%20Tracker%20v2.xlsx"), null, true),
+				    #"Compiled Rig Walks_Sheet" = Source{[Item="Compiled Rig Walks",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Compiled Rig Walks_Sheet", [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Area", type text}, {"Rig #", type any}, {"NBR Well ID # (Walk to)", type text}, {"Operator", type text}, {"Current Hole Depth", Int64.Type}, {"Walk Type", type text}, {"Walk Distance (Ft)", Int64.Type}, {"BOP Test Type", type text}, {"Speed Head (Y/N)", type text}, {"Target (Hrs)", type any}, {"Total Time  Spud - Release (Hrs)", type number}, {" +/- Target (Hrs)", type any}, {"Release Date #(lf)(MM/DD/YY HH:MM)", type datetime}, {"Start Nipple Up BOP (MM/DD/YY HH:MM)", type datetime}, {"Start Test BOP #(lf)(MM/DD/YY HH:MM)", type datetime}, {"Start BHA#(lf)(MM/DD/YY HH:MM)", type datetime}, {"End BHA#(lf)(MM/DD/YY HH:MM)", type datetime}, {"Start Displace Mud (MM/DD/YY HH:MM)", type datetime}, {"Spud #(lf)(MM/DD/YY HH:MM)", type datetime}, {"Code 1.O (Hrs)", type any}, {"Comments", type any}, {"Column22", type any}, {"Column23", type any}, {"Column24", type any}, {"Column25", type text}, {"Column26", type number}, {"Column27", type number}, {"Column28", type number}, {"Column29", type number}, {"Column30", type number}, {"Column31", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,498 @@
+table 'Time Info - Last 10 Years'
+	lineageTag: 5467380a-485c-4cc1-a83f-ca043758172e
+
+	measure Days = SUM('Time Info - Last 10 Years'[TIME_TOTAL_HRS])/24
+		lineageTag: 5a08ca70-0e60-4ca9-abf9-2b0c0f7ec52b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg Casing Days' = ```
+			
+			AVERAGEX(
+			    VALUES('Time Info - Last 10 Years'[WELL_ID_NBR]),
+			    CALCULATE(
+			        SUM('Time Info - Last 10 Years'[TIME_TOTAL_HRS]),
+			         'Time Info - Last 10 Years'[TIME_CDE] IN { "12.A", "12.B" }
+			    )/24)
+			
+			```
+		lineageTag: 6a0b9135-8bf1-4b01-82b6-8872f2f33645
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg Other Days' = ```
+			
+			AVERAGEX(
+			    VALUES('Time Info - Last 10 Years'[WELL_ID_NBR]),
+			    CALCULATE(
+			       SUM('Time Info - Last 10 Years'[TIME_TOTAL_HRS]),
+			        NOT 'Time Info - Last 10 Years'[TIME_CDE] IN { "12.A", "12.B", "1F" }
+			    ) / 24
+			)
+			
+			```
+		lineageTag: 253d842e-a751-4f00-a5f0-c259e4316f4f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg Days' = AVERAGE('Time Info - Last 10 Years'[TIME_TOTAL_HRS])/24
+		lineageTag: 8c3c8dde-23b0-419e-88bd-3a7d6f4d6b38
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CONT_NME
+		dataType: string
+		lineageTag: 5c553690-9acc-4ee9-a203-d9d4909d61e3
+		summarizeBy: none
+		sourceColumn: CONT_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPER_NME
+		dataType: string
+		lineageTag: aee9f5da-41e2-4692-93be-5aa42fcd3dc6
+		summarizeBy: none
+		sourceColumn: OPER_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRICT_DESC
+		dataType: string
+		lineageTag: 8c87d1e0-b059-46a1-9372-0dba1b52d4e1
+		summarizeBy: none
+		sourceColumn: DISTRICT_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column COUNTRY_DESC
+		dataType: string
+		lineageTag: 09b44fa8-3fff-4696-8deb-95d208b0db21
+		summarizeBy: none
+		sourceColumn: COUNTRY_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_DIV_NME
+		dataType: string
+		lineageTag: dc46a704-7852-487c-9a0f-39e97ef30e81
+		summarizeBy: none
+		sourceColumn: WELL_DIV_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column RIG_NBR_NME
+		dataType: string
+		lineageTag: 8e4b647d-ec29-4c8c-8040-661e793bb423
+		summarizeBy: none
+		sourceColumn: RIG_NBR_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column RPT_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: afe37ca4-63c2-4369-88d8-4c2f066d919b
+		summarizeBy: none
+		sourceColumn: RPT_DATE
+
+		variation Variation
+			isDefault
+			relationship: 2884832e-b347-4743-98da-d72da6419e70
+			defaultHierarchy: LocalDateTable_5c36f61e-ad63-4941-9ffd-d4dd0a15de96.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIME_FROM
+		dataType: string
+		lineageTag: 794dfb5f-3a1d-4d23-9dc5-5baed1e6dd4d
+		summarizeBy: none
+		sourceColumn: TIME_FROM
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIME_TO
+		dataType: string
+		lineageTag: f137a16b-df52-4d79-ae9f-f54f6c66fae3
+		summarizeBy: none
+		sourceColumn: TIME_TO
+
+		annotation SummarizationSetBy = Automatic
+
+	column EVENT_START_TIME
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 36088d27-b408-4733-9d4f-d1f30adf5a76
+		summarizeBy: none
+		sourceColumn: EVENT_START_TIME
+
+		variation Variation
+			isDefault
+			relationship: 70646285-547f-4f65-9f8e-257a7b45e4a4
+			defaultHierarchy: LocalDateTable_87ebf79e-e107-4ced-a6fb-6b4e4bac4cca.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column EVENT_END_TIME
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d39efcad-784d-4854-9d71-7fa3c90a6556
+		summarizeBy: none
+		sourceColumn: EVENT_END_TIME
+
+		variation Variation
+			isDefault
+			relationship: 73716b5a-c8cc-4d65-bee9-fa5f6ee85492
+			defaultHierarchy: LocalDateTable_09871c95-90c9-4d1a-a985-04e417a434e9.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOUR_NBR
+		dataType: int64
+		formatString: 0
+		lineageTag: e5ad7a1d-2160-4b5c-b2a5-e4d688b15d73
+		summarizeBy: sum
+		sourceColumn: TOUR_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIME_CDE
+		dataType: string
+		lineageTag: f80c7357-53ee-4484-9a2b-f521fd3e8314
+		summarizeBy: none
+		sourceColumn: TIME_CDE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"TIME_CDE (groups)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column TIME_DESC
+		dataType: string
+		lineageTag: b94b36c6-8fc8-463b-a1e2-0a10c95714e4
+		summarizeBy: none
+		sourceColumn: TIME_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_ID_NBR
+		dataType: string
+		lineageTag: 0ff7cd5f-40fd-474d-a43c-5d5b52cb5bd6
+		summarizeBy: none
+		sourceColumn: WELL_ID_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_JOB_KEY
+		dataType: int64
+		formatString: 0
+		lineageTag: d86b6b04-e905-47db-9391-ad010775944d
+		summarizeBy: sum
+		sourceColumn: WELL_JOB_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIME_TOTAL_HRS
+		dataType: double
+		lineageTag: 135bfa66-167f-44f3-bc19-c3bbe37408ee
+		summarizeBy: sum
+		sourceColumn: TIME_TOTAL_HRS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RPT_TOTAL_DEPTH
+		dataType: double
+		lineageTag: a113ae47-9c09-49df-af50-377f8450b2af
+		summarizeBy: sum
+		sourceColumn: RPT_TOTAL_DEPTH
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COST_CENTER_KEY
+		dataType: double
+		lineageTag: 3272601c-d903-4411-87ec-05e997ea4680
+		summarizeBy: sum
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OPS_HX_KEY
+		dataType: double
+		lineageTag: dc5c9295-1e16-4605-9e3c-f5b940ca2339
+		summarizeBy: sum
+		sourceColumn: OPS_HX_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TEST_BOP
+		dataType: double
+		lineageTag: ca661379-34e3-426a-afda-7bff4d21ba37
+		summarizeBy: sum
+		sourceColumn: TEST_BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BHA_HANDLE
+		dataType: double
+		lineageTag: ed1811c2-c717-4228-9683-e1b7d51cd0b3
+		summarizeBy: sum
+		sourceColumn: BHA_HANDLE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CEMENTING
+		dataType: double
+		lineageTag: e177d0b1-310c-45eb-8de1-ef8629867274
+		summarizeBy: sum
+		sourceColumn: CEMENTING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CIRCULATING
+		dataType: double
+		lineageTag: e2cf9c4a-72b1-426e-acd1-22f303b1ec3e
+		summarizeBy: sum
+		sourceColumn: CIRCULATING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CODE_21
+		dataType: double
+		lineageTag: 3de5145d-e3e2-496a-ba7f-4e4d595fe271
+		summarizeBy: sum
+		sourceColumn: CODE_21
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DOWNTIME_HOURS
+		dataType: double
+		lineageTag: ae233062-d63f-439a-9b9f-178e25bbd3c6
+		summarizeBy: sum
+		sourceColumn: DOWNTIME_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DRILLING_HOURS
+		dataType: double
+		lineageTag: 57269a5f-084e-4adb-8dd3-be7430dc209c
+		summarizeBy: sum
+		sourceColumn: DRILLING_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column N_D_BOP
+		dataType: double
+		lineageTag: dc7d6b71-7cc3-4fa7-9872-58c3716f74cd
+		summarizeBy: sum
+		sourceColumn: N_D_BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column N_U_BOP
+		dataType: double
+		lineageTag: 1c4d3cd7-90a3-4239-90b4-6eee1b60b4dd
+		summarizeBy: sum
+		sourceColumn: N_U_BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OPERATING_HOURS
+		dataType: double
+		lineageTag: 660d2074-912e-4e0d-8e9c-5f036151c6bc
+		summarizeBy: sum
+		sourceColumn: OPERATING_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column P_U_L_D
+		dataType: double
+		lineageTag: 20fa1a83-0601-4c87-b642-f8a8d4ed75e4
+		summarizeBy: sum
+		sourceColumn: P_U_L_D
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column R_U_CASING
+		dataType: double
+		lineageTag: 45ce681d-26c7-4d7d-9a3c-cb9e8880b7d8
+		summarizeBy: sum
+		sourceColumn: R_U_CASING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RIG_REPAIR_HOURS
+		dataType: double
+		lineageTag: fc4de758-fd29-497b-b518-8638b5cf9e39
+		summarizeBy: sum
+		sourceColumn: RIG_REPAIR_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RUN_CASING
+		dataType: double
+		lineageTag: 6d2d9fb4-f729-480d-a9c3-4601a35033f0
+		summarizeBy: sum
+		sourceColumn: RUN_CASING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SKID
+		dataType: double
+		lineageTag: ee22c223-ba13-4efd-bf57-ec48a2052e8c
+		summarizeBy: count
+		sourceColumn: SKID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TRIPPING
+		dataType: double
+		lineageTag: 0187a1f0-e927-4b18-a2f0-fa1c72d6c75d
+		summarizeBy: sum
+		sourceColumn: TRIPPING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_CONTROL
+		dataType: double
+		lineageTag: b4ad0095-999a-4dce-b996-2835873ccdb6
+		summarizeBy: sum
+		sourceColumn: WELL_CONTROL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_NAME
+		dataType: string
+		lineageTag: 9be9e4fe-1989-4a50-be60-58f55aafe2d4
+		summarizeBy: none
+		sourceColumn: WELL_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column COUNTY_NME
+		dataType: string
+		lineageTag: dd54a19a-cfa0-4c70-a682-be2bac777afe
+		summarizeBy: none
+		sourceColumn: COUNTY_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOM_DRILLCODE_DESCRIPTION
+		dataType: string
+		lineageTag: e8924093-ada2-42e7-9a09-c5f6b389b751
+		summarizeBy: none
+		sourceColumn: CUSTOM_DRILLCODE_DESCRIPTION
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPERATOR_GROUP
+		dataType: string
+		lineageTag: b32cc86f-0f79-4b06-9b17-70ecf02badb1
+		summarizeBy: none
+		sourceColumn: OPERATOR_GROUP
+
+		annotation SummarizationSetBy = Automatic
+
+	column Basin
+		dataType: string
+		lineageTag: 958d7ae5-6c03-4440-ab75-df92ab47e809
+		summarizeBy: none
+		sourceColumn: Basin
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'TIME_CDE (groups)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[TIME_CDE]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"1.F"},
+				"1.F",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"12.A",
+					"12.B"},
+				"Casing Time Codes",
+				"Other"
+			)
+		lineageTag: db10b056-c1f2-406b-97f5-3b32afd1d412
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "TIME_CDE"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"1.F","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'1.F'"}}]]}}},{"DisplayName":"Casing Time Codes","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'12.A'"}}],[{"Literal":{"Value":"'12.B'"}}]]}}},{"DisplayName":"Other"}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Time Info - Last 10 Years' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"W_ID" = Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    #"D_ID" = #"W_ID"{[dataflowId=Dataflow_ID]}[Data],
+				    #"Time Info - Last 10 Years_" = #"D_ID"{[entity="Time Info - Last 10 Years",version=""]}[Data],
+				    #"Filtered Rows" = Table.SelectRows(#"Time Info - Last 10 Years_", each ([DISTRICT_DESC] = "EAST TEXAS" or [DISTRICT_DESC] = "NORTH DAKOTA" or [DISTRICT_DESC] = "SOUTH TEXAS" or [DISTRICT_DESC] = "WEST TEXAS")),
+				    Today = Date.From(DateTime.LocalNow()),
+				    last4years = Date.AddYears(Today,-8),
+				    FilteredRows2 = Table.SelectRows(#"Filtered Rows", each Date.From([RPT_DATE]) >= last4years and Date.From([RPT_DATE]) <= Today)
+				in
+				    FilteredRows2
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

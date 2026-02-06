@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "L48 Performance Data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d1b63b41-abce-bff4-472a-4944ceb57897"
+  }
+}

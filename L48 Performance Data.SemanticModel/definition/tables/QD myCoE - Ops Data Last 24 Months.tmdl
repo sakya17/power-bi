@@ -1,0 +1,1049 @@
+table 'QD myCoE - Ops Data Last 24 Months'
+	lineageTag: 411a57bd-8df7-4b70-9587-3d7d365dc183
+
+	measure '6. Avg. POOH Connection Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[POOHCONNECTIONTIMEMINS]), SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFPOOHCONNECTIONS]))
+		lineageTag: 0bbf8579-7cc1-4a5a-a9ad-6478a321849c
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '7. Avg. RIH Connection Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[RIHCONNECTIONTIMEMINS]), SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFRIHCONNECTIONS]))
+		lineageTag: 838b07fe-da86-47c8-a777-3afd77f4835e
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '8. Avg. POOH Trip Speed (CASED)' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[POOHTRIPSPEEDDISTANCE]), SUM('QD myCoE - Ops Data Last 24 Months'[POOHTIMEHRSCASED]))
+		lineageTag: 5d48be9a-a10b-49b6-8399-22aa0c7e5155
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '9. Avg. RIH Trip Speed (CASED)' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[RIHTRIPSPEEDDISTANCE]), SUM('QD myCoE - Ops Data Last 24 Months'[RIHTIMEHRSCASED]))
+		lineageTag: eab86979-30d0-41f9-a687-99fe22abef62
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '12. Avg. StS Drilling Connection Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[SLIPTOSLIPDURATION]), SUM('QD myCoE - Ops Data Last 24 Months'[SLIPTOSLIPCOUNT]))
+		lineageTag: f324089e-c48e-4854-9fc5-4cc0f262a081
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '13. Avg. StW Drilling Connection Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[SLIPTOWEIGHTDURATION]), SUM('QD myCoE - Ops Data Last 24 Months'[SLIPTOWEIGHTCOUNT]))
+		lineageTag: f6d5afec-5532-433f-8d27-517bbd89c6c3
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '14. Avg. WtS Drilling Connection Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[WEIGHTTOSLIPDURATION]), SUM('QD myCoE - Ops Data Last 24 Months'[WEIGHTTOSLIPCOUNT]))
+		lineageTag: fabd119a-905f-43ab-9a1f-d3ff087090fd
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '15. Avg. Trip Connection (CASED)' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[POOHCONNECTIONTIMEMINS])+SUM('QD myCoE - Ops Data Last 24 Months'[RIHCONNECTIONTIMEMINS]),SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFPOOHCONNECTIONS])+SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFRIHCONNECTIONS]))
+		lineageTag: debe0aba-77bb-4cd6-866f-9f63359ee324
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '16. Avg. Trip Speed (CASED)' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[POOHTRIPSPEEDDISTANCE])+SUM('QD myCoE - Ops Data Last 24 Months'[RIHTRIPSPEEDDISTANCE]),SUM('QD myCoE - Ops Data Last 24 Months'[POOHTIMEHRSCASED])+SUM('QD myCoE - Ops Data Last 24 Months'[RIHTIMEHRSCASED]))
+		formatString: 0
+		lineageTag: 79b78c87-bc71-4c65-b308-f7d97ed1fa88
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure '17. DT %' = (DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[DOWNTIMEHOURS]), SUM('QD myCoE - Ops Data Last 24 Months'[TOTALOPERATINGHOURS])))
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: bc2b97fe-7e44-4bdf-8a99-387f50cd2815
+
+		changedProperty = IsHidden
+
+	measure '5. Avg. Casing Running Speed' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFJOINTS]), SUM('QD myCoE - Ops Data Last 24 Months'[TOTALTIMERUNCASINGEVENT]))
+		formatString: 0.0
+		lineageTag: 4270a340-2349-4a8e-8321-52a24bd351e5
+
+		changedProperty = IsHidden
+
+	measure '1. Avg. BOP N/D Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[BOPNDTIMEHRS]),SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFBOPNDCONNECTIONS]))
+		lineageTag: 9968b0c2-3aaa-4144-8ac9-dce006fc88bd
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '2. Avg. BOP N/U Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[BOPNUTIMEHRS]),SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFBOPNUCONNECTIONS]))
+		lineageTag: 219614a7-b581-4d61-9f5f-4b6a8c7346d6
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '3. Avg. BOP Testing Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[BOPTESTINGTIMEHRS]),SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFBOPTESTINGCONNECTIONS]))
+		lineageTag: 07ccc227-c722-44ed-853d-458a2584c459
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '4. Avg. Casing Connection Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[CASINGCONNECTIONTIMEHRS]),SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFCASINGCONNECTIONS]))
+		lineageTag: 1c73d2b4-2ef1-44c5-be49-f8bc50450e0b
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '10. Avg. POOH Trip Speed (OPEN)' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[POOHTRIPSPEEDDISTANCEOPEN]), SUM('QD myCoE - Ops Data Last 24 Months'[POOHTIMEHRSOPEN]))
+		lineageTag: 9ffb7a6b-49ce-4a00-b4af-82274ebb875d
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '11. Avg. RIH Trip Speed (OPEN)' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[RIHTRIPSPEEDDISTANCEOPEN]), SUM('QD myCoE - Ops Data Last 24 Months'[RIHTIMEHRSOPEN]))
+		lineageTag: 9e056ad2-3374-4d9b-90d3-1a16085b3143
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '4.1 Avg. Casing Connection Time' = DIVIDE(SUM('QD myCoE - Ops Data Last 24 Months'[CASINGCONNECTIONTIMEHRS]),SUM('QD myCoE - Ops Data Last 24 Months'[NUMBEROFCASINGCONNECTIONS])) * 60
+		lineageTag: 666cb0ea-dc03-4b34-a86a-411667415c33
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DISTRICT_UID
+		dataType: string
+		lineageTag: 491fb78d-94b4-4464-8690-78474fa31462
+		summarizeBy: none
+		sourceColumn: DISTRICT_UID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column District
+		dataType: string
+		lineageTag: 31f424d3-5e1e-42ca-abe7-a714fa2db61f
+		summarizeBy: none
+		sourceColumn: District
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column RIG_NBR_NME
+		dataType: string
+		lineageTag: e5e9d96a-a709-4893-bb2f-9b3a06ad8e37
+		summarizeBy: none
+		sourceColumn: RIG_NBR_NME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column UNIT_TYPE_KEY
+		dataType: double
+		lineageTag: 7483c041-cdec-49f8-aee7-a10336bc5573
+		summarizeBy: sum
+		sourceColumn: UNIT_TYPE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column UNIT_TYPE_DESC
+		dataType: string
+		lineageTag: 4139c167-7229-4e10-aea3-80aa24c001ac
+		summarizeBy: none
+		sourceColumn: UNIT_TYPE_DESC
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CALENDAR_MONTH
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c7ad4e1-e33b-4524-bc2b-f4c4d2b87629
+		summarizeBy: sum
+		sourceColumn: CALENDAR_MONTH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CALENDAR_MONTH_NAME
+		dataType: string
+		lineageTag: 0e8705b1-ebdf-4e3b-af90-273e6fa34f99
+		summarizeBy: none
+		sourceColumn: CALENDAR_MONTH_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPANY_UID
+		dataType: string
+		lineageTag: 9fbba3f5-6806-4ae4-98e9-ccd1e47fa454
+		summarizeBy: none
+		sourceColumn: COMPANY_UID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER
+		dataType: string
+		lineageTag: 9c0d767d-ef2d-4006-b4ce-e21dafaab463
+		summarizeBy: none
+		sourceColumn: COST_CENTER
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"QD myCoE - Ops Data Last 24 Months","TableItemName":"COST_CENTER (groups)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column DIVISION_UID
+		dataType: string
+		lineageTag: 9eb4102e-4f93-406c-ac82-fbbfbba73363
+		summarizeBy: none
+		sourceColumn: DIVISION_UID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIVISION_DESC
+		dataType: string
+		lineageTag: b8323020-5ff1-45c8-8686-03333d19e8e4
+		summarizeBy: none
+		sourceColumn: DIVISION_DESC
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_UID
+		dataType: string
+		lineageTag: 3e1d045c-938f-4794-9144-43db184dda9a
+		summarizeBy: none
+		sourceColumn: REGION_UID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_DESC
+		dataType: string
+		lineageTag: c6ff5232-a581-4278-8a16-a6439fe0d0f1
+		summarizeBy: none
+		sourceColumn: REGION_DESC
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_JOB_KEY
+		dataType: double
+		lineageTag: e36cf3a2-48e1-4fd1-99a2-2ff38786f0fd
+		summarizeBy: sum
+		sourceColumn: WELL_JOB_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_NAME
+		dataType: string
+		lineageTag: 9c07faa9-5162-4cbe-9ef1-ebb60c16f984
+		summarizeBy: none
+		sourceColumn: WELL_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_ID_NBR
+		dataType: string
+		lineageTag: 1f192c0b-e207-44d3-bea6-5e37515406b3
+		summarizeBy: none
+		sourceColumn: WELL_ID_NBR
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CX_DATE_ID
+		dataType: double
+		lineageTag: 6c1cd736-66c0-4c38-a87c-87c0a58188a6
+		summarizeBy: count
+		sourceColumn: CX_DATE_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DATE_KEY
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 2e559290-0fa3-4e42-9a88-06c790e9fd64
+		summarizeBy: none
+		sourceColumn: DATE_KEY
+
+		variation Variation
+			isDefault
+			relationship: d95795e6-34eb-4263-a4ae-e12e1b4f54d5
+			defaultHierarchy: LocalDateTable_b4283f07-26c8-4f68-804d-a4a4e1346c07.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER_KEY
+		dataType: double
+		lineageTag: 7540a75c-a848-43dc-af83-532f1bb1af36
+		summarizeBy: none
+		sourceColumn: COST_CENTER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OPS_HX_KEY
+		dataType: double
+		lineageTag: d781738f-07b0-4890-91b8-f6bd82ee6f3f
+		summarizeBy: none
+		sourceColumn: OPS_HX_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DRILLER
+		dataType: string
+		lineageTag: 7fe53e15-4177-4386-9d4e-524b4c8186c9
+		summarizeBy: none
+		sourceColumn: DRILLER
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column RIHCONNECTIONTIMEMINS
+		dataType: double
+		lineageTag: 675b2b55-06ce-4e3a-8985-2721282168f4
+		summarizeBy: sum
+		sourceColumn: RIHCONNECTIONTIMEMINS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WEIGHTTOSLIPDURATION
+		dataType: double
+		lineageTag: d67e2197-186e-4012-82ff-a7c114b5dac0
+		summarizeBy: sum
+		sourceColumn: WEIGHTTOSLIPDURATION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WEIGHTTOSLIPCOUNT
+		dataType: double
+		lineageTag: 86e3d261-44ae-498a-863c-f3aed221f4de
+		summarizeBy: sum
+		sourceColumn: WEIGHTTOSLIPCOUNT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SLIPTOWEIGHTDURATION
+		dataType: double
+		lineageTag: 1c7acc10-0f56-456f-91e6-24c0c935b9cb
+		summarizeBy: sum
+		sourceColumn: SLIPTOWEIGHTDURATION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SLIPTOWEIGHTCOUNT
+		dataType: double
+		lineageTag: 27c2a25b-b0de-4a4a-af8d-8b2c57ca9188
+		summarizeBy: sum
+		sourceColumn: SLIPTOWEIGHTCOUNT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SLIPTOSLIPDURATION
+		dataType: double
+		lineageTag: e21deabf-bef5-4ba9-9ac0-a037b8c574d7
+		summarizeBy: sum
+		sourceColumn: SLIPTOSLIPDURATION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SLIPTOSLIPCOUNT
+		dataType: double
+		lineageTag: 3d141c97-5d15-432e-9d13-de6aff7a5cc4
+		summarizeBy: sum
+		sourceColumn: SLIPTOSLIPCOUNT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column POOHTIMEHRSCASED
+		dataType: double
+		lineageTag: 945a82a5-a378-498e-9f08-4adbf8c3d431
+		summarizeBy: sum
+		sourceColumn: POOHTIMEHRSCASED
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column POOHCONNECTIONTIMEMINS
+		dataType: double
+		lineageTag: 377f21e9-e17c-4149-96f1-ec1c2043ed71
+		summarizeBy: sum
+		sourceColumn: POOHCONNECTIONTIMEMINS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMBEROFRIHCONNECTIONS
+		dataType: double
+		lineageTag: f7c1ea4c-8928-47ee-b3c0-d0a467c9f169
+		summarizeBy: sum
+		sourceColumn: NUMBEROFRIHCONNECTIONS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMBEROFPOOHCONNECTIONS
+		dataType: double
+		lineageTag: 721cecc2-3459-4d80-8703-d667c1085b6e
+		summarizeBy: sum
+		sourceColumn: NUMBEROFPOOHCONNECTIONS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RIHTIMEHRSCASED
+		dataType: double
+		lineageTag: f83cc15b-5261-4aff-b757-4873abee8ff4
+		summarizeBy: sum
+		sourceColumn: RIHTIMEHRSCASED
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DOWNTIMEHOURS
+		dataType: double
+		lineageTag: 06bffb5e-a161-4360-864d-8e1ed9ca415b
+		summarizeBy: sum
+		sourceColumn: DOWNTIMEHOURS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TOTALOPERATINGHOURS
+		dataType: double
+		lineageTag: fcd5979c-2f76-4cf2-8c6d-3d496bc772ce
+		summarizeBy: sum
+		sourceColumn: TOTALOPERATINGHOURS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CASINGCONNECTIONTIMEHRS
+		dataType: double
+		lineageTag: 5ef5af65-145b-48b4-bf72-fbef9de78f00
+		summarizeBy: sum
+		sourceColumn: CASINGCONNECTIONTIMEHRS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BOPTESTINGTIMEHRS
+		dataType: double
+		lineageTag: 4899dc55-2612-49ba-92ac-4b2f093c4d20
+		summarizeBy: sum
+		sourceColumn: BOPTESTINGTIMEHRS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BOPNUTIMEHRS
+		dataType: double
+		lineageTag: 7d0392eb-27be-47ae-8fde-6cc11598e7d5
+		summarizeBy: sum
+		sourceColumn: BOPNUTIMEHRS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BOPNDTIMEHRS
+		dataType: double
+		lineageTag: db75f9ef-0abb-4ef3-a44b-56a733a8e82e
+		summarizeBy: sum
+		sourceColumn: BOPNDTIMEHRS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMBEROFJOINTS
+		dataType: double
+		lineageTag: 600ca55c-7d0e-44a7-b46d-9ea51ba98498
+		summarizeBy: sum
+		sourceColumn: NUMBEROFJOINTS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMBEROFCASINGCONNECTIONS
+		dataType: double
+		lineageTag: 5755a624-5209-42ac-8dae-3f7c2f95585b
+		summarizeBy: sum
+		sourceColumn: NUMBEROFCASINGCONNECTIONS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMBEROFBOPTESTINGCONNECTIONS
+		dataType: double
+		lineageTag: 7e997a34-1bae-4830-8463-ce90551bbe52
+		summarizeBy: sum
+		sourceColumn: NUMBEROFBOPTESTINGCONNECTIONS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMBEROFBOPNUCONNECTIONS
+		dataType: double
+		lineageTag: 7203987d-9b91-4371-bd5a-1b79506b0172
+		summarizeBy: sum
+		sourceColumn: NUMBEROFBOPNUCONNECTIONS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMBEROFBOPNDCONNECTIONS
+		dataType: double
+		lineageTag: 3437ce4a-4be1-430d-8081-41ce20e7fee1
+		summarizeBy: sum
+		sourceColumn: NUMBEROFBOPNDCONNECTIONS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TOTALTIMERUNCASINGEVENT
+		dataType: double
+		lineageTag: dd9a2419-cdb5-4af6-9532-cd0cda510905
+		summarizeBy: sum
+		sourceColumn: TOTALTIMERUNCASINGEVENT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ENDHOLEDEPTH
+		dataType: double
+		lineageTag: 9f1f229c-bbe4-459d-b020-5fa982ebd83d
+		summarizeBy: sum
+		sourceColumn: ENDHOLEDEPTH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column POOHTRIPSPEEDDISTANCE
+		dataType: double
+		lineageTag: 5cc17525-28bb-4995-b3be-ed4f1bf521d2
+		summarizeBy: sum
+		sourceColumn: POOHTRIPSPEEDDISTANCE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RIHTRIPSPEEDDISTANCE
+		dataType: double
+		lineageTag: 531c34de-7e75-4f68-b0c0-5baddbfb3b9e
+		summarizeBy: sum
+		sourceColumn: RIHTRIPSPEEDDISTANCE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column POOHTIMEHRSOPEN
+		dataType: double
+		lineageTag: c3e70946-c6a4-478e-a3bb-3d68a05265c6
+		summarizeBy: sum
+		sourceColumn: POOHTIMEHRSOPEN
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column POOHTRIPSPEEDDISTANCEOPEN
+		dataType: double
+		lineageTag: 726f93c2-50a1-4e01-b5dc-e5077083730e
+		summarizeBy: sum
+		sourceColumn: POOHTRIPSPEEDDISTANCEOPEN
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RIHTIMEHRSOPEN
+		dataType: double
+		lineageTag: b08b596a-b942-46d7-aeab-e23b89142cc0
+		summarizeBy: sum
+		sourceColumn: RIHTIMEHRSOPEN
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RIHTRIPSPEEDDISTANCEOPEN
+		dataType: double
+		lineageTag: d0b33577-c806-4d24-92e5-bb47abacf055
+		summarizeBy: sum
+		sourceColumn: RIHTRIPSPEEDDISTANCEOPEN
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CUSTOMER_NAME
+		dataType: string
+		lineageTag: 7c81b00c-7d1e-4940-8245-56dc67905ee0
+		summarizeBy: none
+		sourceColumn: CUSTOMER_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"QD myCoE - Ops Data Last 24 Months","TableItemName":"CUSTOMER_NAME (ND)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column 'COST_CENTER (groups)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('QD myCoE - Ops Data Last 24 Months'[COST_CENTER]),
+				"(Blank)",
+				'QD myCoE - Ops Data Last 24 Months'[COST_CENTER] IN {"00X18"},
+				"A",
+				'QD myCoE - Ops Data Last 24 Months'[COST_CENTER] IN {"00X13"},
+				"B",
+				'QD myCoE - Ops Data Last 24 Months'[COST_CENTER] IN {"00X25"},
+				"C",
+				'QD myCoE - Ops Data Last 24 Months'[COST_CENTER]
+			)
+		lineageTag: b683f55d-ab6b-49c7-97ff-bbd93ab12270
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "QD myCoE - Ops Data Last 24 Months"
+				          }
+				        },
+				        "Property": "COST_CENTER"
+				      }
+				    }
+				  ]
+				}
+
+		changedProperty = IsHidden
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"q","Entity":"QD myCoE - Ops Data Last 24 Months"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"q"}},"Property":"COST_CENTER"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"q"}},"Property":"COST_CENTER"}}],"Values":[[{"Literal":{"Value":"'00X18'"}}]]}}},{"DisplayName":"B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"q"}},"Property":"COST_CENTER"}}],"Values":[[{"Literal":{"Value":"'00X13'"}}]]}}},{"DisplayName":"C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"q"}},"Property":"COST_CENTER"}}],"Values":[[{"Literal":{"Value":"'00X25'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearBiWeekly = ```
+			
+			VAR Year = YEAR([DATE_KEY].[Date])
+			VAR WeekNumber = WEEKNUM([DATE_KEY].[Date], 2) // Week starting on Monday
+			VAR BiWeeklyPeriod = CEILING(WeekNumber / 2, 1)
+			RETURN 
+			Year & "-BW" & FORMAT(BiWeeklyPeriod, "00")
+			```
+		lineageTag: 3f65b4ae-6893-4327-97ca-0603b31e243e
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsInLast7Days =
+			
+			IF (
+			    [DATE_KEY].[Date] >= TODAY() - 7 && [DATE_KEY].[Date] <= TODAY(),
+			    "Yes",
+			    "No"
+			)
+		lineageTag: 1296768c-1894-4fbc-adb8-46ffd696fd7e
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearWeekLast7Days = ```
+			
+			VAR CurrentDate = TODAY()
+			VAR StartDate = CurrentDate - 7
+			VAR EndDate = CurrentDate
+			RETURN 
+			IF (
+			    [DATE_KEY].[Date] >= StartDate && [DATE_KEY].[Date] <= EndDate,
+			    YEAR([DATE_KEY].[Date]) & "-Week" & FORMAT(WEEKNUM([DATE_KEY].[Date], 2), "00"),
+			    BLANK())
+			```
+		lineageTag: f9da3f93-1065-4c28-8786-acc3cb6814aa
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearWeek = YEAR([DATE_KEY].[Date]) & "-" & FORMAT(WEEKNUM([DATE_KEY].[Date], 2), "00")
+		lineageTag: a414aad0-e7d5-490b-abcf-13a9b5d37c02
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column StartOfYearCheck = DATe(YEAR(TODAY()), 1, 1)
+		formatString: General Date
+		lineageTag: 90274785-21d0-46b6-a032-f69f58460383
+		summarizeBy: none
+
+		variation Variation
+			isDefault
+			relationship: 4dfb7914-17d2-487f-8049-aef02e149c1b
+			defaultHierarchy: LocalDateTable_66c79447-a959-4df8-954e-b3cc67cdba1f.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column BiWeeklyPeriod =
+			
+			VAR CurrentDate = [DATE_KEY]
+			VAR Year = YEAR(CurrentDate)
+			VAR Startofyearcheck = DATE(Year, 1, 1)
+			VAR DayOfYear = DATEDIFF(Startofyearcheck, CurrentDate, DAY) + 1
+			VAR BiWeeklyPeriodNumber = CEILING(DayOfYear / 14, 1)
+			RETURN Year & "-BW" & FORMAT(BiWeeklyPeriodNumber, "00")
+		lineageTag: f2f073ae-40f7-431d-8cff-253c5dcf1223
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearQuarter = ```
+			
+			YEAR([DATE_KEY].[Date]) & 
+			"-Q" & 
+			ROUNDUP(MONTH([DATE_KEY].[Date]) / 3, 0)
+			```
+		lineageTag: 528c4777-d4c4-4dfd-acde-4499118c528d
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column FormattedDate = FORMAT([DATE_KEY].[Date], "MM/DD/YYYY")
+		lineageTag: 584eddaf-35dd-453b-8b1a-0ab153867768
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Abb.' = FORMAT('QD myCoE - Ops Data Last 24 Months'[DATE_KEY].[Date], "MM/YY")
+		lineageTag: 580ba27c-8439-43c3-ba52-2d0c973f05ca
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CUSTOMER_NAME (ND)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('QD myCoE - Ops Data Last 24 Months'[CUSTOMER_NAME]),
+				"(Blank)",
+				'QD myCoE - Ops Data Last 24 Months'[CUSTOMER_NAME] IN {"CONOCOPHILLIPS"},
+				"CONOCOPHILLIPS",
+				'QD myCoE - Ops Data Last 24 Months'[CUSTOMER_NAME] IN {"CONTINENTAL RESOURCES INC",
+					"GRAYSON MILL OPERATING LLC",
+					"HESS CORPORATION",
+					"HUNT OIL COMPANY",
+					"KRAKEN OPERATING LLC",
+					"OASIS PETROLEUM NORTH AMERICA LLC",
+					"ROCKPORT ENERGY SOLUTIONS LLC",
+					"SILVER HILL ENERGY OPERATING LLC",
+					"SLAWSON EXPLORATION COMPANY"},
+				"North Dakota",
+				'QD myCoE - Ops Data Last 24 Months'[CUSTOMER_NAME]
+			)
+		lineageTag: cd12268e-5765-4523-b4c3-3c77b02c7e55
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "QD myCoE - Ops Data Last 24 Months"
+				          }
+				        },
+				        "Property": "CUSTOMER_NAME"
+				      }
+				    }
+				  ]
+				}
+
+		changedProperty = IsHidden
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"q","Entity":"QD myCoE - Ops Data Last 24 Months"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"q"}},"Property":"CUSTOMER_NAME"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"CONOCOPHILLIPS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"q"}},"Property":"CUSTOMER_NAME"}}],"Values":[[{"Literal":{"Value":"'CONOCOPHILLIPS'"}}]]}}},{"DisplayName":"North Dakota","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"q"}},"Property":"CUSTOMER_NAME"}}],"Values":[[{"Literal":{"Value":"'CONTINENTAL RESOURCES INC'"}}],[{"Literal":{"Value":"'GRAYSON MILL OPERATING LLC'"}}],[{"Literal":{"Value":"'HESS CORPORATION'"}}],[{"Literal":{"Value":"'HUNT OIL COMPANY'"}}],[{"Literal":{"Value":"'KRAKEN OPERATING LLC'"}}],[{"Literal":{"Value":"'OASIS PETROLEUM NORTH AMERICA LLC'"}}],[{"Literal":{"Value":"'ROCKPORT ENERGY SOLUTIONS LLC'"}}],[{"Literal":{"Value":"'SILVER HILL ENERGY OPERATING LLC'"}}],[{"Literal":{"Value":"'SLAWSON EXPLORATION COMPANY'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER_SUBTYPE
+		dataType: string
+		lineageTag: 47043bf1-d522-4688-b6f2-473cb7f03d4e
+		summarizeBy: none
+		sourceColumn: COST_CENTER_SUBTYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_API_NBR
+		dataType: string
+		lineageTag: b1b1e2c3-f5e4-4cb8-9188-41336c26cf30
+		summarizeBy: none
+		sourceColumn: WELL_API_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column RELEASE_DATE_KEY
+		dataType: double
+		lineageTag: 368f92ae-8d34-4392-a0df-5e53beab6579
+		summarizeBy: sum
+		sourceColumn: RELEASE_DATE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SPUD_DATE_KEY
+		dataType: double
+		lineageTag: ffc2e81e-3bd2-4782-9e04-19f7b91c37e3
+		summarizeBy: sum
+		sourceColumn: SPUD_DATE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ENDBITDEPTH
+		dataType: double
+		lineageTag: 910f77bd-f454-46ed-812b-8cd371511fca
+		summarizeBy: sum
+		sourceColumn: ENDBITDEPTH
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'County 0' = RELATED('Well Info'[COUNTY_NME])
+		lineageTag: c8b133af-db6b-4ff4-9bf0-2dda0f9f76a4
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column ACTUALDEPTH
+		dataType: double
+		lineageTag: c27a19e5-bf65-4fa9-be1a-3a539563f83e
+		summarizeBy: sum
+		sourceColumn: ACTUALDEPTH
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BOPNUCOMPLETEDHRS
+		dataType: double
+		lineageTag: f7d65729-1b3f-4801-9a1d-3e9fbd17ddf0
+		summarizeBy: sum
+		sourceColumn: BOPNUCOMPLETEDHRS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OPERATOR_GROUP
+		dataType: string
+		lineageTag: 8346f5f8-764e-4bad-a74b-943970db3e69
+		summarizeBy: none
+		sourceColumn: OPERATOR_GROUP
+
+		annotation SummarizationSetBy = Automatic
+
+	column COUNTY
+		dataType: string
+		lineageTag: 500d9729-70a0-41a9-afff-52b065bb539a
+		summarizeBy: none
+		sourceColumn: COUNTY
+
+		annotation SummarizationSetBy = Automatic
+
+	column Basin
+		dataType: string
+		lineageTag: 748a76df-269d-496e-9fd7-2d21ed294ee0
+		summarizeBy: none
+		sourceColumn: Basin
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'QD myCoE - Ops Data Last 24 Months' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    Workspace_ID= Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    Dataflow = Workspace_ID{[dataflowId=myCoE_Ops_Data_24_Months_Dataflow_ID]}[Data],
+				    #"myCoE - Ops Data Last 24 Months_" = Dataflow{[entity="myCoE - Ops Data Last 24 Months",version=""]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(#"myCoE - Ops Data Last 24 Months_",{{"LEVEL5", "District"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+

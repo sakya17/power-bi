@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Casing Time Comparision"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b1e46936-b4e0-b91d-4b54-f15e49490890"
+  }
+}

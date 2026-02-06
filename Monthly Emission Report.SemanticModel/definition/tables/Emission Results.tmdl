@@ -1,0 +1,881 @@
+table 'Emission Results'
+	lineageTag: d216c90f-64cb-4e9e-ab2e-77fb9c2c0660
+
+	measure 'Total CO2e' = SUM('Emission Results'[total_co2])+SUM('Emission Results'[total_n20])+SUM('Emission Results'[total_methane])
+		lineageTag: 749a2828-28d6-4160-8c3f-322171b8264d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Pounds of CO2e Per Foot' = DIVIDE([Total CO2e Lbs],SUM('Emission Results'[depth_drilled]))
+		lineageTag: 84d11310-459f-479b-a75f-d3f8b9a6e3a5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Pounds of Optimum CO2e Per Foot' = DIVIDE([Optimum CO2e Lbs],SUM('Emission Results'[depth_drilled]))
+		lineageTag: a852872c-91fe-4841-81ad-54b647133a26
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total CO2e Lbs' = SUM('Emission Results'[total_co2_lbs])+SUM('Emission Results'[total_n20_lbs])+SUM('Emission Results'[total_methane_lbs])
+		lineageTag: 96d03a47-7e0f-40f9-a336-768c5b85ef09
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'CO2e per MW*Hr' = DIVIDE([Total CO2e],SUM('Emission Results'[total_power_generated]))
+		lineageTag: 506a4f28-b75c-4634-bf1d-7f9cf14c9608
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum CO2e' = SUM('Emission Results'[optimum_co2])+SUM('Emission Results'[optimum_n20])+SUM('Emission Results'[optimum_methane])
+		formatString: #,0.00
+		lineageTag: aa24ed77-74a9-4413-b7a8-00397b5f0605
+
+		changedProperty = FormatString
+
+	measure 'Fuel Consumption Per MW*Hr' = DIVIDE(SUM('Emission Results'[total_fuel]),SUM('Emission Results'[total_power_generated]))
+		lineageTag: e3a386a6-8669-4a82-ae1b-722411577da8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum CO2e Per MW*Hr' = DIVIDE([Optimum CO2e],SUM('Emission Results'[total_power_generated]))
+		lineageTag: 735d19d9-0c57-4b9d-b1ac-f8bf4767fcb0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Custom Display unit' =
+			
+			Var TotalSale = SUM('Emission Results'[total_fuel])
+			Var decimals = 0.0
+			RETURN
+			SWITCH ( TRUE() ,
+			TotalSale > 1000000 , FORMAT ( TotalSale / 1000000 , decimals) & "M"  ,
+			TotalSale > 1000 , FORMAT ( TotalSale / 1000 , decimals) & "K"  ,
+			TotalSale > 100, FORMAT ( TotalSale / 100 , decimals)   ,
+			FORMAT ( TotalSale , decimals ))
+		isHidden
+		lineageTag: 16440d6f-bb12-4ef2-95fb-fe0902843664
+
+		changedProperty = IsHidden
+
+	measure 'Average Engine Load' = AVERAGE('Emission Results'[average_engine_load])
+		lineageTag: 8bb29403-1c8e-44bd-8589-3e551db9d404
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Engine On' = AVERAGE('Emission Results'[average_engine_on])
+		lineageTag: 93583693-b503-4b59-bfe3-eb3816f95dc1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Depth Drilled' = SUM('Emission Results'[depth_drilled])
+		lineageTag: 3e9d8cf6-d427-443d-a0be-9addaab62eec
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum CO' = SUM('Emission Results'[optimum_co])
+		lineageTag: 56ccfa06-724b-4d71-9ef3-4887b6232192
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum CO Kg' = SUM('Emission Results'[optimum_co_kg])
+		lineageTag: 9e4c047c-e53d-476c-aae0-26b6008ee0cd
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum CO2' = SUM('Emission Results'[optimum_co2])
+		lineageTag: 2ddc261b-fd31-42f7-a03d-a27c13103133
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum CO2 Lbs' = SUM('Emission Results'[optimum_co2_lbs])
+		lineageTag: d66d4ee6-0dc7-4e0f-87b5-b0bad8bc96b3
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Engine Load' = AVERAGE('Emission Results'[optimum_engine_load])
+		lineageTag: 104c3f7a-63bd-4150-bb06-e2d2ab1bbe91
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Engine On' = AVERAGE('Emission Results'[optimum_engines_on])
+		lineageTag: fb36a6c0-4850-4744-b549-d9341b3083f8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Fuel' = SUM('Emission Event Result'[optimum_fuel])
+		lineageTag: 3e0bd3d8-16a9-446c-bb79-4d58819ed427
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum HC' = average('Emission Event Result'[optimum_hc])
+		lineageTag: ae9ec470-fbb4-4420-81b8-1a5a290315c9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum HC Kg' = SUM('Emission Results'[optimum_hc_kg])
+		lineageTag: f902b60b-b589-4ab3-91e6-14f322df332f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Methane' = SUM('Emission Results'[optimum_methane])
+		lineageTag: b79417ba-1549-465f-a03e-d2890bb4f18c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Methane Lbs' = SUM('Emission Results'[optimum_methane_lbs])
+		lineageTag: 7115a13c-ac57-4622-ba1f-94a71c9d0161
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum N20' = SUM('Emission Results'[optimum_n20])
+		lineageTag: 289379e8-36fb-49a2-ac9f-c9add5e196ad
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum N20 Lbs' = SUM('Emission Results'[optimum_n20_lbs])
+		lineageTag: 33f95e8c-7345-4ea8-91bd-dfb7cdcc9197
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Nox' = SUM('Emission Results'[optimum_nox])
+		lineageTag: 5e4bf635-84ed-4756-9209-9dfd91ff3bbb
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Nox Kg' = SUM('Emission Results'[optimum_nox_kg])
+		lineageTag: 935616cb-752a-4662-9f37-6ea6b3023da7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Pm' = SUM('Emission Results'[optimum_pm])
+		lineageTag: 6f335132-22b5-4d35-8ff7-05d3a126bd3c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum Pm kg' = SUM('Emission Results'[optimum_pm_kg])
+		lineageTag: e304ef6e-9d97-4b84-a381-54f3d7a58d24
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Real Co2' = SUM('Emission Results'[real_co2])
+		lineageTag: 8ea62816-e4cf-4ed2-96c4-eeab926e9cff
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Real Fuel' = SUM('Emission Results'[real_fuel])
+		lineageTag: b8d87d22-91e5-4c58-930c-81f7bac400ae
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total CO' = SUM('Emission Results'[total_co])
+		lineageTag: 1d049d9a-c64f-41fe-8b46-4f0e5888b97f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total CO2 Lbs' = SUM('Emission Results'[total_co2_lbs])
+		lineageTag: cb8d649b-79f9-4de0-bd57-1fb746e471ad
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total CO2' = SUM('Emission Results'[total_co2])
+		lineageTag: f6a92b4d-e187-445d-8a66-b412611f8aa9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Fuel' = SUM('Emission Results'[total_fuel])
+		lineageTag: 991b0cf3-078e-4d2f-a882-e06135b6a60b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total ghg' = SUM('Emission Results'[total_ghg])
+		lineageTag: dedc5575-3777-446d-b104-3296c5755b24
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total HC' = SUM('Emission Results'[total_hc])
+		lineageTag: 9dd8323a-7b0a-41e4-a1b6-bc3f19214ca5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total HC Kg' = SUM('Emission Results'[total_hc_kg])
+		lineageTag: a428afb2-2b92-4b0a-be51-8ea344cec7c5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Methane' = SUM('Emission Results'[total_methane])
+		lineageTag: e610f668-cd06-4d1b-a740-18d44fcbef97
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Methane Lbs' = SUM('Emission Results'[total_methane_lbs])
+		lineageTag: 3db62f5e-4452-44df-b81d-e67795502fa9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total N20' = SUM('Emission Results'[total_n20])
+		lineageTag: 37819d74-ebfd-4ccf-9166-a6c821f7b7c4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total N20 Lbs' = SUM('Emission Results'[total_n20_lbs])
+		lineageTag: 323e0ee4-eb60-4174-83cd-51880f4b89e7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total NOX' = SUM('Emission Results'[total_nox])
+		lineageTag: 66e9aef3-df56-4741-8501-e382b20977d0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total NOX KG' = SUM('Emission Results'[total_nox_kg])
+		lineageTag: f3de5593-bf5d-4c50-9b54-0a20678a6837
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Pm' = SUM('Emission Results'[total_pm])
+		lineageTag: 489f2b11-4ad6-417c-bff4-2d2c43884034
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Pm Kg' = SUM('Emission Results'[total_pm_kg])
+		lineageTag: 4d8ca03e-c989-4560-a2fb-48b42284d0c4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Power Generated' = SUM('Emission Results'[total_power_generated])
+		lineageTag: b4e7a3cf-3bfa-4680-98b6-0c95f6d1e9ac
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Custom Display unit1' =
+			
+			Var TotalSale = SUM('Emission Results'[total_fuel])
+			Var decimals = 0.0
+			RETURN
+			SWITCH ( TRUE() ,
+			TotalSale > 100000 , FORMAT ( TotalSale / 100000 , decimals) & "#,##,,.0M"  ,
+			TotalSale > 10000 , FORMAT ( TotalSale / 10000 , decimals) & "#,##,,.0M"  ,
+			TotalSale > 100, FORMAT ( TotalSale / 100 , decimals)   ,
+			FORMAT ( TotalSale , decimals ))
+		isHidden
+		lineageTag: 32f6bf50-d074-4cdc-aec9-a8bcc1940b0c
+
+		changedProperty = IsHidden
+
+	measure 'CO per MW*Hr' = DIVIDE(SUM('Emission Results'[total_co_kg]) , SUM('Emission Results'[total_power_generated]))
+		lineageTag: 4a917ee6-1ed7-4ea2-8ce4-367679a143e3
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Optimum CO2e Lbs' = SUM('Emission Results'[optimum_co2_lbs])+SUM('Emission Results'[optimum_n20_lbs])+SUM('Emission Results'[optimum_methane_lbs])
+		lineageTag: bab89420-0758-461c-af5d-9ee6bbcfc425
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'PM per MW*Hr' = DIVIDE(SUM('Emission Results'[total_pm_kg]), SUM('Emission Results'[total_power_generated]))
+		lineageTag: ed85f561-8ada-418a-9370-94b908dcf0c1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'NOX per MW*Hr' = DIVIDE(SUM('Emission Results'[total_nox_kg]),SUM('Emission Results'[total_power_generated]))
+		lineageTag: 11a6c341-2d23-44b8-b058-92b43f9afa6d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'HC per MW*Hr' = DIVIDE(SUM('Emission Results'[total_hc_kg]),SUM('Emission Results'[total_power_generated]))
+		lineageTag: 4969cd2e-c2ba-4b7f-9af3-9fa1479d91c1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total CO Kg' = SUM('Emission Results'[total_co_kg])
+		lineageTag: 7bcbaa15-f2ef-4a00-8db4-2190b27829db
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_power_generated
+		dataType: double
+		isHidden
+		lineageTag: c1c25c2a-d4a4-4778-a462-57c03613e149
+		summarizeBy: sum
+		sourceColumn: total_power_generated
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_nox
+		dataType: double
+		isHidden
+		lineageTag: b88898b5-0903-4111-9b86-6fe555fa8239
+		summarizeBy: sum
+		sourceColumn: total_nox
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_hc
+		dataType: double
+		isHidden
+		lineageTag: 2e6e286c-52d2-4727-b01c-3f801952a11f
+		summarizeBy: sum
+		sourceColumn: total_hc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_co
+		dataType: double
+		isHidden
+		lineageTag: 3014aab5-7435-4faf-85a0-76be50b23b01
+		summarizeBy: sum
+		sourceColumn: total_co
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_pm
+		dataType: double
+		isHidden
+		lineageTag: 9f53d92b-c0ca-4078-b39c-41e5a10a71e1
+		summarizeBy: sum
+		sourceColumn: total_pm
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_co2
+		dataType: double
+		isHidden
+		lineageTag: 2201c326-83a5-4e52-88ca-90e9562c6daf
+		summarizeBy: sum
+		sourceColumn: total_co2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_fuel
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: 3e7ff7f4-b6d7-428a-aed9-b2776445472a
+		summarizeBy: sum
+		sourceColumn: total_fuel
+
+		changedProperty = IsHidden
+
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = Automatic
+
+	column optimum_nox
+		dataType: double
+		isHidden
+		lineageTag: a28fcb1a-e5eb-47c3-aa2a-84f3756fcd67
+		summarizeBy: sum
+		sourceColumn: optimum_nox
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_hc
+		dataType: double
+		isHidden
+		lineageTag: 54d1b15c-a399-4909-9680-60dbc0bf59e0
+		summarizeBy: sum
+		sourceColumn: optimum_hc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_pm
+		dataType: double
+		isHidden
+		lineageTag: c4c420a1-0ecb-40e0-9d10-ddccda06b596
+		summarizeBy: sum
+		sourceColumn: optimum_pm
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_co
+		dataType: double
+		isHidden
+		lineageTag: 5bfdd33a-6f36-449d-8b74-1dc9ac270e9f
+		summarizeBy: sum
+		sourceColumn: optimum_co
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_co2
+		dataType: double
+		isHidden
+		lineageTag: 468a80fc-962c-4163-b337-a86cc2ea130b
+		summarizeBy: sum
+		sourceColumn: optimum_co2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_fuel
+		dataType: double
+		isHidden
+		lineageTag: 0b751081-3d2b-4b24-88c1-326de0e0dd16
+		summarizeBy: sum
+		sourceColumn: optimum_fuel
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column depth_drilled
+		dataType: double
+		isHidden
+		lineageTag: 306b8ae3-90be-46e3-8f5b-7f3100ce3f53
+		summarizeBy: sum
+		sourceColumn: depth_drilled
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column average_engine_load
+		dataType: double
+		isHidden
+		lineageTag: b712d0c7-264b-4273-8817-efed388e8039
+		summarizeBy: sum
+		sourceColumn: average_engine_load
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column average_engine_on
+		dataType: double
+		isHidden
+		lineageTag: e7591f22-650c-4aac-bac6-3c11015e124e
+		summarizeBy: sum
+		sourceColumn: average_engine_on
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_ghg
+		dataType: double
+		isHidden
+		lineageTag: e0dc565e-2ea1-4e14-b9d4-0819035c5a84
+		summarizeBy: sum
+		sourceColumn: total_ghg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column real_fuel
+		dataType: double
+		isHidden
+		lineageTag: 70d0211b-bf68-4343-b904-045e3b2f6e95
+		summarizeBy: sum
+		sourceColumn: real_fuel
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column real_co2
+		dataType: double
+		isHidden
+		lineageTag: 24136b60-4460-4d50-804d-c495fb46b0fd
+		summarizeBy: sum
+		sourceColumn: real_co2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_engines_on
+		dataType: double
+		isHidden
+		lineageTag: 2dfed049-c502-4787-95a5-ecb93fb9adbf
+		summarizeBy: sum
+		sourceColumn: optimum_engines_on
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_n20
+		dataType: double
+		isHidden
+		lineageTag: 976213b6-e4a4-46f5-90c9-98ebda59140e
+		summarizeBy: sum
+		sourceColumn: total_n20
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_n20
+		dataType: double
+		isHidden
+		lineageTag: d69cfcd0-5f37-4da0-bc28-4ce0c57543e1
+		summarizeBy: sum
+		sourceColumn: optimum_n20
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_methane
+		dataType: double
+		isHidden
+		lineageTag: b6d5161f-1002-4207-83d8-83a526d0c6b5
+		summarizeBy: sum
+		sourceColumn: total_methane
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_methane
+		dataType: double
+		isHidden
+		lineageTag: 16af106c-f83f-4b57-ab48-e5ae75854387
+		summarizeBy: sum
+		sourceColumn: optimum_methane
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_co2_lbs
+		dataType: double
+		isHidden
+		lineageTag: c4b181ee-a885-4649-9b7c-a798d40d9011
+		summarizeBy: sum
+		sourceColumn: total_co2_lbs
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_co2_lbs
+		dataType: double
+		isHidden
+		lineageTag: 39bd6b02-ef7b-443a-a838-57e4db81f094
+		summarizeBy: sum
+		sourceColumn: optimum_co2_lbs
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_n20_lbs
+		dataType: double
+		isHidden
+		lineageTag: 393fe3f4-f688-440c-85c6-2a7686eff3fc
+		summarizeBy: sum
+		sourceColumn: total_n20_lbs
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_n20_lbs
+		dataType: double
+		isHidden
+		lineageTag: f289a5dd-309f-45b6-b42c-d6f55f3dfac8
+		summarizeBy: sum
+		sourceColumn: optimum_n20_lbs
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_methane_lbs
+		dataType: double
+		isHidden
+		lineageTag: fc067407-3ad2-4564-b801-88589d11d6f4
+		summarizeBy: sum
+		sourceColumn: total_methane_lbs
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_methane_lbs
+		dataType: double
+		isHidden
+		lineageTag: 7ff93663-1933-4e6e-9f9e-b4328b24ac2a
+		summarizeBy: sum
+		sourceColumn: optimum_methane_lbs
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_nox_kg
+		dataType: double
+		isHidden
+		lineageTag: 4576c6e8-b65b-478d-9be0-3573ea4a05bd
+		summarizeBy: sum
+		sourceColumn: total_nox_kg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_hc_kg
+		dataType: double
+		isHidden
+		lineageTag: cf384ca5-7ec9-4db8-93da-0f40b4aab506
+		summarizeBy: sum
+		sourceColumn: total_hc_kg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_co_kg
+		dataType: double
+		isHidden
+		lineageTag: 40225015-349f-45a5-a6e0-5db773ed83d1
+		summarizeBy: sum
+		sourceColumn: total_co_kg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_pm_kg
+		dataType: double
+		isHidden
+		lineageTag: 8118fbc9-c87a-4599-9a7e-e18cad14db75
+		summarizeBy: sum
+		sourceColumn: total_pm_kg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_nox_kg
+		dataType: double
+		isHidden
+		lineageTag: fdecb2a8-929d-41d3-ab46-c2984df8193e
+		summarizeBy: sum
+		sourceColumn: optimum_nox_kg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_hc_kg
+		dataType: double
+		isHidden
+		lineageTag: 7040bc18-5828-4b9a-ae8c-3802e21a7bee
+		summarizeBy: sum
+		sourceColumn: optimum_hc_kg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_pm_kg
+		dataType: double
+		isHidden
+		lineageTag: 7a9c867f-025d-4200-a64e-5165d2eb32ae
+		summarizeBy: sum
+		sourceColumn: optimum_pm_kg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_co_kg
+		dataType: double
+		isHidden
+		lineageTag: 45492a23-5ca7-4498-85e9-9b6dbf2865ce
+		summarizeBy: sum
+		sourceColumn: optimum_co_kg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_engine_load
+		dataType: double
+		isHidden
+		lineageTag: 8e03ac02-1854-4d97-82c5-af34bf296d8d
+		summarizeBy: sum
+		sourceColumn: optimum_engine_load
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Average Engine Load %' =
+			
+			var D = DIVIDE(SUM('Emission Results'[average_engine_load]), COUNT('Emission Results'[average_engine_load]))
+			var N = Calculate(COUNT('OPS Hierarchy'[Cost Center Name]),ALLEXCEPT('OPS Hierarchy','OPS Hierarchy'[Cost Center Name],'OPS Hierarchy'[Area]))
+			return N
+		isHidden
+		formatString: 0
+		lineageTag: 0598ee5a-fc73-485f-b0f1-56498ce9707d
+		summarizeBy: sum
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well ID Nbr'
+		dataType: string
+		lineageTag: b557c962-c1a6-4535-a2f5-e64fe60e4f85
+		summarizeBy: none
+		sourceColumn: Well ID Nbr
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well ID'
+		dataType: string
+		lineageTag: 00400305-7e3c-4470-8f38-b7991afe1aa7
+		summarizeBy: none
+		sourceColumn: Well ID
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Emission Date'
+		dataType: dateTime
+		formatString: mm/dd/yy
+		lineageTag: 0d296a97-741e-4eab-8190-937c00d14bd8
+		summarizeBy: none
+		sourceColumn: Emission Date
+
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column 'Unit Type Key'
+		dataType: string
+		lineageTag: 6a258dba-994f-4a4a-aa1e-876337bd7117
+		summarizeBy: none
+		sourceColumn: Unit Type Key
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Type'
+		dataType: string
+		lineageTag: a6c376ea-92ee-4593-bce3-52c97a59ce5a
+		summarizeBy: none
+		sourceColumn: Unit Type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Emission Results-a14d01e7-0e7b-46b1-b283-14337fb28bd6' = m
+		mode: import
+		source =
+				let
+				    Source = Value.NativeQuery(PostgreSQL.Database(Servername, Database, [CommandTimeout=#duration(0, 1, 40, 0)]), "select #(lf)well_id_nbr,#(lf)well_id,#(lf)emission_date,#(lf)total_power_generated,#(lf)total_nox*0.907185 total_nox,#(lf)total_hc*0.907185 total_hc,#(lf)total_co*0.907185 total_co,#(lf)total_pm*0.907185 total_pm,#(lf)total_co2*0.907185 total_co2,#(lf)total_fuel,#(lf)optimum_nox*0.907185 optimum_nox,#(lf)optimum_hc*0.907185 optimum_hc,#(lf)optimum_pm*0.907185 optimum_pm,#(lf)optimum_co*0.907185 optimum_co,#(lf)optimum_co2*0.907185 optimum_co2,#(lf)optimum_fuel,#(lf)depth_drilled,#(lf)average_engine_load,#(lf)average_engine_on,#(lf)total_ghg*0.907185 total_ghg,#(lf)real_fuel*3.78541 real_fuel,#(lf)real_co2*0.907185 real_co2,#(lf)optimum_engines_on,#(lf)total_n20*0.907185 total_n20,#(lf)optimum_n20*0.907185 optimum_n20,#(lf)total_methane*0.907185 total_methane,#(lf)optimum_methane*0.907185 optimum_methane,#(lf)1 UNIT_TYPE_KEY,#(lf)'ENGLISH' UNIT_TYPE_DESC, #(lf)total_co2*2000 total_co2_lbs,#(lf)optimum_co2*2000 optimum_co2_lbs, #(lf)total_n20*2000 total_n20_lbs,#(lf)optimum_n20*2000 optimum_n20_lbs,#(lf)total_methane*2000 total_methane_lbs,#(lf)optimum_methane*2000 optimum_methane_lbs, #(lf)total_nox*907.185 total_nox_kg,#(lf)total_hc*907.185 total_hc_kg,#(lf)total_co*907.185 total_co_kg,#(lf)total_pm*907.185 total_pm_kg,#(lf)optimum_nox*907.185 optimum_nox_kg,#(lf)optimum_hc*907.185 optimum_hc_kg,#(lf)optimum_pm*907.185 optimum_pm_kg,#(lf)optimum_co*907.185 optimum_co_kg, #(lf)optimum_engine_load #(lf) #(lf)from rigcloud_esg.emission_results#(lf)#(lf)union all #(lf) #(lf)select #(lf)well_id_nbr,#(lf)well_id,#(lf)emission_date,#(lf)total_power_generated,#(lf)total_nox*0.907185 total_nox,#(lf)total_hc*0.907185 total_hc,#(lf)total_co*0.907185 total_co,#(lf)total_pm*0.907185 total_pm,#(lf)total_co2*0.907185 total_co2,#(lf)total_fuel*3.78541 total_fuel,#(lf)optimum_nox*0.907185 optimum_nox,#(lf)optimum_hc*0.907185 optimum_hc,#(lf)optimum_pm*0.907185 optimum_pm,#(lf)optimum_co*0.907185 optimum_co,#(lf)optimum_co2*0.907185 optimum_co2,#(lf)optimum_fuel*3.78541 optimum_fuel,#(lf)depth_drilled*0.3048 depth_drilled,#(lf)average_engine_load,#(lf)average_engine_on,#(lf)total_ghg*0.907185 total_ghg,#(lf)real_fuel*3.78541 real_fuel,#(lf)real_co2*0.907185 real_co2,#(lf)optimum_engines_on,#(lf)total_n20*0.907185 total_n20,#(lf)optimum_n20*0.907185 optimum_n20,#(lf)total_methane*0.907185 total_methane,#(lf)optimum_methane*0.907185 optimum_methane,#(lf)2 UNIT_TYPE_KEY,#(lf)'METRIC' UNIT_TYPE_DESC, #(lf)total_co2*1000*0.907185 total_co2_lbs,#(lf)optimum_co2*1000*0.907185 optimum_co2_lbs, #(lf)total_n20*1000*0.907185 total_n20_lbs,#(lf)optimum_n20*1000*0.907185 optimum_n20_lbs,#(lf)total_methane*1000*0.907185 total_methane_lbs,#(lf)optimum_methane*1000*0.907185 optimum_methane_lbs, #(lf)total_nox*907.185 total_nox_kg,#(lf)total_hc*907.185 total_hc_kg,#(lf)total_co*907.185 total_co_kg,#(lf)total_pm*907.185 total_pm_kg,#(lf)optimum_nox*907.185 optimum_nox_kg,#(lf)optimum_hc*907.185 optimum_hc_kg,#(lf)optimum_pm*907.185 optimum_pm_kg,#(lf)optimum_co*907.185 optimum_co_kg, #(lf)optimum_engine_load#(lf)#(lf)from rigcloud_esg.emission_results", null, [EnableFolding=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"emission_date", type date}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type",{{"well_id", "Well ID"}, {"well_id_nbr", "Well ID Nbr"}, {"unit_type_key", "Unit Type Key"}, {"unit_type_desc", "Unit Type"}, {"emission_date", "Emission Date"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,52 @@
+table 'Cost Center'
+	lineageTag: 77b2f6cc-ed5f-46b3-93ec-3c61780ac1c8
+
+	column COST_CENTER_KEY
+		dataType: double
+		isHidden
+		lineageTag: 17166f31-78e7-48b6-9bbb-47bf88d6079a
+		summarizeBy: none
+		sourceColumn: COST_CENTER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: 9be68fe1-dead-4553-8914-1b4068684361
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPS_HX_KEY
+		dataType: double
+		isHidden
+		lineageTag: bc25f323-daf6-4c16-831d-04843520e216
+		summarizeBy: none
+		sourceColumn: OPS_HX_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Cost Center' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"Workspace" = Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    #"Dataflow" = #"Workspace"{[dataflowId=OPS_CC_Dataflow_ID]}[Data],
+				    #"CostCenter Dim" = #"Dataflow"{[entity="CostCenter Dim",version=""]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(#"CostCenter Dim",{{"COST_CENTER", "Cost Center"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+

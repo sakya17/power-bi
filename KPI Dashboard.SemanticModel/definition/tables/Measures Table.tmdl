@@ -1,0 +1,80 @@
+table 'Measures Table'
+	lineageTag: 7b39e872-c35e-416c-9743-1bf5f24c34bc
+
+	measure 'Certifications Expiring Soon' = ```
+			
+			VAR number = CALCULATE(
+			    COUNT('Asset Certifications'[Asset Certification Id]),
+			    'Asset Certifications'[Certification End Date] > TODAY(),
+			   'Asset Certifications'[Certification End Date] <= TODAY() + 90
+			)
+			RETURN
+			IF(ISBLANK(number),0,number)
+			
+			```
+		formatString: 0
+		lineageTag: 831fca7a-289f-4259-a81f-25b5eb957767
+
+	measure 'Downtime Percentage' = ```
+			
+			IF(
+			    SUM('myCoE - Ops Data Last 24 Months'[Totaloperatinghours]) > 0 && 
+			    DIVIDE(
+			        SUM('myCoE - Ops Data Last 24 Months'[Downtimehours]),
+			        SUM('myCoE - Ops Data Last 24 Months'[Totaloperatinghours])
+			    ) = 0, 
+			    0.0000000001,
+			    DIVIDE(
+			        SUM('myCoE - Ops Data Last 24 Months'[Downtimehours]),
+			        SUM('myCoE - Ops Data Last 24 Months'[Totaloperatinghours])
+			    ))
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 55758fe8-9de6-4b49-887a-5de9feae46ab
+
+	measure 'Unplanned WO' = CALCULATE(COUNT('myCoE_WorkOrders Dataflow'[Unplanned Flag]),FILTER('myCoE_WorkOrders Dataflow', 'myCoE_WorkOrders Dataflow'[Unplanned Flag]="Y"))
+		formatString: 0
+		lineageTag: 81e5b532-de51-40df-9b6d-8d696d3413c3
+
+	measure 'Planned WO' = CALCULATE(COUNT('myCoE_WorkOrders Dataflow'[Unplanned Flag]),FILTER('myCoE_WorkOrders Dataflow', 'myCoE_WorkOrders Dataflow'[Unplanned Flag]="N"))
+		formatString: 0
+		lineageTag: 7d06d569-d62e-45d9-87c2-c8346dde278e
+
+	measure Total = CALCULATE(SUM('myCoE Training Compliance'[CERTIFIEDCOUNT]), ALLSELECTED('myCoE Training Compliance'[COURSE_NAME]), ALLSELECTED('myCoE Training Compliance'[COURSE_EXPIRATION_DATE]), ALLSELECTED('myCoE Training Compliance'[LAST_COURSE_COMPLETED_DATE])) + CALCULATE(SUM('myCoE Training Compliance'[NOTCERTIFIED]), ALLSELECTED('myCoE Training Compliance'[COURSE_NAME]), ALLSELECTED('myCoE Training Compliance'[COURSE_EXPIRATION_DATE]), ALLSELECTED('myCoE Training Compliance'[LAST_COURSE_COMPLETED_DATE]))
+		formatString: 0
+		lineageTag: f2b9bc3d-fbb9-4791-b118-70b11b550b0e
+
+	measure Compliance% = DIVIDE(CALCULATE(SUM('myCoE Training Compliance'[CERTIFIEDCOUNT]), ALLSELECTED('myCoE Training Compliance'[COURSE_NAME]), ALLSELECTED('myCoE Training Compliance'[COURSE_EXPIRATION_DATE]), ALLSELECTED('myCoE Training Compliance'[LAST_COURSE_COMPLETED_DATE])) ,[Total])
+		formatString: 0%;-0%;0%
+		lineageTag: ceba1622-3ea0-4c4b-becd-ebc9e5a1c22a
+
+	measure 'Compliance % Employee' = ```
+			IF(CALCULATE(SUM('myCoE Training Compliance'[NOTCERTIFIED]),ALLSELECTED('myCoE Training Compliance'[COURSE_NAME]), ALLSELECTED('myCoE Training Compliance'[COURSE_EXPIRATION_DATE]), ALLSELECTED('myCoE Training Compliance'[LAST_COURSE_COMPLETED_DATE]))  =1,0,DIVIDE(CALCULATE(SUM('myCoE Training Compliance'[CERTIFIEDCOUNT]), ALLSELECTED('myCoE Training Compliance'[COURSE_NAME]), ALLSELECTED('myCoE Training Compliance'[COURSE_EXPIRATION_DATE]), ALLSELECTED('myCoE Training Compliance'[LAST_COURSE_COMPLETED_DATE])) ,[Total]))
+			
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a7d2c132-b6e7-47bf-9157-4775f01e32f1
+
+	measure 'Failure Tickets' = DISTINCTCOUNT('Failure Tickets'[Asset Failure Key])
+		formatString: 0
+		lineageTag: 7e54d6d7-7c39-46c8-b4d2-6721cdc6f10d
+
+	measure 'Time Code Hrs' =
+			
+			CALCULATE(SUM('Time Info - Last 10 Years'[Time Total Hrs]),USERELATIONSHIP('Failure Tickets'[Failed Date Time Id0],'Time Info - Last 10 Years'[Rpt Date]),USERELATIONSHIP('Time Info - Last 10 Years'[Rpt Date],'Failure Tickets'[Failed Date Time Id0]))
+		lineageTag: 1525a2be-e899-4324-8a11-9c7d00e3b97c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Measures Table' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,49 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Time Info - Last 10 Years","myCoE - SOC Fingerprint","myCoE - Incident KPI's Dataflow","Failure Tickets","Casing Data","myCoE - Ops Data Last 24 Months","myCoE_WorkOrders Dataflow","Asset Certifications","KPI","Measures Table","DirectQuery to AS - Operational KPIs","myCoE Training Compliance","Workspace_ID","Time_Info_Dataflow","SOC_Fingerprint_Dataflow","Incidents_KPI_Dataflow","Training_Compliance_Dataflow","WorkOrders_Dataflow","Ops_Data_Last_24_Month_Dataflow","myCoE - Engine Hours"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.128.1380.0 (24.04)
+
+ref table 'Time Info - Last 10 Years'
+ref table DateTableTemplate_9dd10bf3-0882-4d3f-9db8-825182ec2ee3
+ref table 'myCoE - SOC Fingerprint'
+ref table 'myCoE - Incident KPI''s Dataflow'
+ref table 'Failure Tickets'
+ref table LocalDateTable_3196d981-4579-4190-96ed-e1012405c4d2
+ref table 'Casing Data'
+ref table LocalDateTable_758d2e68-5e21-4008-8912-1e2b884b57f6
+ref table LocalDateTable_93b284f2-65b2-4420-bcf8-fce557ceebd0
+ref table LocalDateTable_63d755d7-b7a3-424e-ba40-0867b052cc3f
+ref table 'myCoE - Ops Data Last 24 Months'
+ref table 'myCoE_WorkOrders Dataflow'
+ref table LocalDateTable_94c77c8b-aaed-43f9-8342-7750c0b80f82
+ref table 'Asset Certifications'
+ref table LocalDateTable_b481521c-10ff-47e2-9035-49a98d0006a9
+ref table LocalDateTable_1c602469-04aa-4aee-bce5-f4fb25d9ee02
+ref table LocalDateTable_ae5951e1-988a-445b-b935-ed5a617dc585
+ref table KPI
+ref table LocalDateTable_75a75c8d-856a-4ff2-80cc-2f04fa30ae8c
+ref table LocalDateTable_4a2bcee2-a7ec-4666-9de0-3ebe276340d9
+ref table LocalDateTable_30856e0b-cf65-41ec-a672-351327d1614d
+ref table LocalDateTable_a75439a2-25b1-4250-9815-d83dfd42168c
+ref table 'Measures Table'
+ref table 'Ops KPIs Measures'
+ref table 'Operations KPI Data'
+ref table LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513
+ref table 'myCoE Training Compliance'
+ref table LocalDateTable_e729b3cb-b566-41d2-a527-09fe6abde2d0
+ref table LocalDateTable_95d8144b-38fa-4b4c-b262-af3e5e31cc08
+ref table DateTable
+ref table LocalDateTable_59e66202-6c46-42e2-966e-30d539cff642
+ref table 'myCoE - Engine Hours'
+
+ref cultureInfo en-US
+

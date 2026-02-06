@@ -1,0 +1,15 @@
+relationship edee11e6-c4e4-4593-9ca0-05c4cddca867
+	fromColumn: 'Operations KPI Data'.Date
+	toColumn: LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513.Date
+
+relationship fb63df15-8b19-403a-9d71-b79fb55076b2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Date.'Calendar Date'
+	toColumn: LocalDateTable_52c34ffe-a232-4153-95e2-9bbdf7aa9bd5.Date
+
+relationship b24f38e9-6e85-dd32-14d1-2126061e9bdb
+	crossFilteringBehavior: bothDirections
+	securityFilteringBehavior: none
+	fromColumn: 'Operations KPI Data'.Date
+	toColumn: Date.'Calendar Date'
+

@@ -1,0 +1,45 @@
+table 'CC Dim'
+	lineageTag: 69d7fec1-e4ff-4b86-ae9a-58d9fcf18625
+
+	column COST_CENTER_KEY
+		dataType: double
+		lineageTag: 761f682e-7cf3-4169-9fa9-3ad2c137aeb9
+		summarizeBy: none
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COST_CENTER
+		dataType: string
+		lineageTag: 7f845db4-fc1a-42f0-b9c7-46db0295a321
+		summarizeBy: none
+		sourceColumn: COST_CENTER
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPS_HX_KEY
+		dataType: double
+		lineageTag: e3174f2e-63d8-416d-b0dd-4451f12e0223
+		summarizeBy: sum
+		sourceColumn: OPS_HX_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'CC Dim' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    Workspace_ID= Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    Dataflow = Workspace_ID{[dataflowId=myCoE_Ops_n_CostCenter_Hierarchy_ID]}[Data],
+				    #"CostCenter Dim_" = Dataflow{[entity="CostCenter Dim",version=""]}[Data]
+				in
+				    #"CostCenter Dim_"
+
+	annotation PBI_ResultType = Table
+

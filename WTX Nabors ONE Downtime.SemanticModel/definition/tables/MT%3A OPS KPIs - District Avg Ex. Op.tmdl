@@ -1,0 +1,43 @@
+table 'MT: OPS KPIs - District Avg Ex. Op'
+	lineageTag: b30c9264-a804-4ed5-938b-2ca5abf3cdb5
+	sourceLineageTag: 56163dc8-e63e-4e14-899d-638865e39a76
+
+	measure 'District Ex. Op Avg. BOP Test' = EXTERNALMEASURE("District Ex. Op Avg. BOP Test", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: f8651d85-b100-457b-a567-7b9cedca9124
+		sourceLineageTag: 09e958a9-7415-4ded-8d2a-2c5849cabdfd
+		dataCategory: Uncategorized
+
+	measure 'District Ex. Op Avg. Casing Speed' = EXTERNALMEASURE("District Ex. Op Avg. Casing Speed", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: 3c67130a-9a32-400a-b4ef-1a0e00003bba
+		sourceLineageTag: d9852131-a852-47d0-8e00-46ef5450abe0
+		dataCategory: Uncategorized
+
+	measure 'District Ex. Op Avg. DT %' = EXTERNALMEASURE("District Ex. Op Avg. DT %", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 4468b75c-013c-4702-93ce-2e0f7536744b
+		sourceLineageTag: 3903ab7c-cd68-4260-8f82-efb37c83bbdb
+		dataCategory: Uncategorized
+
+	measure 'District Ex. Op Avg. RIH Trip CT (CASED)' = EXTERNALMEASURE("District Ex. Op Avg. RIH Trip CT (CASED)", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: 0cd41da6-d6c1-4766-971a-199a7172acca
+		sourceLineageTag: 51d86cd5-a8a8-4049-8a92-cac5a4913cd9
+		dataCategory: Uncategorized
+
+	measure 'District Ex. Op Avg. RIH Trip Speed (CASED)' = EXTERNALMEASURE("District Ex. Op Avg. RIH Trip Speed (CASED)", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: a9151ad9-5c3e-4e20-855c-a9aa412e14e7
+		sourceLineageTag: 72b89151-8adc-4de3-abb4-c66845d04e8e
+		dataCategory: Uncategorized
+
+	measure 'District Ex. Op Avg. StS' = EXTERNALMEASURE("District Ex. Op Avg. StS", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: e47e2ae9-24d5-4b69-bb78-b9e2cb78c19b
+		sourceLineageTag: ff65f002-029c-4bd7-b1c9-dc6175bcf57b
+		dataCategory: Uncategorized
+
+	partition 'MT: OPS KPIs - District Avg Ex. Op' = entity
+		mode: directQuery
+		source
+			entityName: MT: OPS KPIs - District Avg Ex. Op
+			expressionSource: 'DirectQuery to AS - Operational KPIs 2'
+
+	annotation PBI_ResultType = Exception
+

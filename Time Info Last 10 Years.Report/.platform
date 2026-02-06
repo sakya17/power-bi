@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Time Info Last 10 Years"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "df0a4d7e-7a71-847b-4ead-f26f579df746"
+  }
+}

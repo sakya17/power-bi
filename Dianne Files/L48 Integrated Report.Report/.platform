@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "L48 Integrated Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2e407517-c8ff-b2c5-4c08-60af08527886"
+  }
+}

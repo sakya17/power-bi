@@ -1,0 +1,236 @@
+table 'Measures Table'
+	lineageTag: 36f1ece2-087a-491c-906b-47be6f07413b
+	sourceLineageTag: 77f97d58-f6d1-4bee-b826-07df49216d39
+
+	measure 'Total Drilling Days' = EXTERNALMEASURE("Total Drilling Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 6084d25a-0761-4f9e-8d01-37b4b9a98bf2
+		sourceLineageTag: c9498b32-1031-415e-9896-c70f84f05716
+		dataCategory: Uncategorized
+
+	measure 'Total Rig Repair Days' = EXTERNALMEASURE("Total Rig Repair Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 82f6d804-fb4f-4f06-8296-c9de5cfc11b9
+		sourceLineageTag: 18872bd7-2a92-4b0b-9333-75c6f144204f
+		dataCategory: Uncategorized
+
+	measure 'All MISC Days' = EXTERNALMEASURE("All MISC Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 0b789d80-1b60-4a06-9b73-9c0d5035a4f6
+		sourceLineageTag: 738a1471-4788-4cf6-8408-cfb947aa451c
+		dataCategory: Uncategorized
+
+	measure 'Total Tripping Days' = EXTERNALMEASURE("Total Tripping Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: d7a0296d-c997-4bc0-a52e-7b7a97e5b6b2
+		sourceLineageTag: 58353bef-6dc2-4764-92e8-bc1944d559bf
+		dataCategory: Uncategorized
+
+	measure 'Total Test BOP Days' = EXTERNALMEASURE("Total Test BOP Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 23b9b0f2-4818-43f5-9b82-ff95d6e620d2
+		sourceLineageTag: baa39dc0-6fe5-4ccb-8324-62910a720ade
+		dataCategory: Uncategorized
+
+	measure 'Total Skid Days' = EXTERNALMEASURE("Total Skid Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 21433ca9-4b80-4d7b-9201-7202ec77ff96
+		sourceLineageTag: 738c489e-caa0-43e8-a661-1e48bd161b25
+		dataCategory: Uncategorized
+
+	measure 'Total Run Casing Days' = EXTERNALMEASURE("Total Run Casing Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 9ac42ff0-4945-47ef-8c96-e8fbd8142e59
+		sourceLineageTag: 9954d650-918a-4fbe-8544-3beb48f71a11
+		dataCategory: Uncategorized
+
+	measure 'Total P/U L/D Days' = EXTERNALMEASURE("Total P/U L/D Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 618d1c41-ea83-4f13-b6e0-4eecfdab2b8b
+		sourceLineageTag: ff20097e-3996-4a73-864a-931ef84398a8
+		dataCategory: Uncategorized
+
+	measure 'Total Operating Days' = EXTERNALMEASURE("Total Operating Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 2587e53d-58af-4b5d-811f-815abfe4f4e4
+		sourceLineageTag: aac0c9b1-27be-4336-8f24-b9cfd01a4154
+		dataCategory: Uncategorized
+
+	measure 'Total N/U BOP Days' = EXTERNALMEASURE("Total N/U BOP Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: b79d8f5c-17aa-4df2-a818-997d28f1b263
+		sourceLineageTag: 7ccdcaa0-eb7e-4707-8200-8892d2e235ea
+		dataCategory: Uncategorized
+
+	measure 'Total N/D BOP Days' = EXTERNALMEASURE("Total N/D BOP Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 33e4fe93-6b81-47b6-938c-4ff7c7b4a765
+		sourceLineageTag: 27502f4b-b1f7-4d83-bcdf-5a2fec146718
+		dataCategory: Uncategorized
+
+	measure 'Total DT Hours' = EXTERNALMEASURE("Total DT Hours", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 3fc56bc4-5780-4d00-bbe4-e15df4cce1ab
+		sourceLineageTag: eff9dc86-9272-49b0-bf1d-a04528ab44e9
+		dataCategory: Uncategorized
+
+	measure 'Total Downtime Days' = EXTERNALMEASURE("Total Downtime Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: c6f9ed30-ab64-4573-96dc-489f11ca14bb
+		sourceLineageTag: 27af6d50-84f6-41bf-8f22-2ce55a799946
+		dataCategory: Uncategorized
+
+	measure 'Total Code 21 Days' = EXTERNALMEASURE("Total Code 21 Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 30275ec6-4909-4851-bffe-da3eef68cff7
+		sourceLineageTag: 5fbf94de-ae45-4a4b-a89b-babb7ffa2b2a
+		dataCategory: Uncategorized
+
+	measure 'Total Circulating Days' = EXTERNALMEASURE("Total Circulating Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 49a3df1e-c984-442a-8c58-eb301d7ee94b
+		sourceLineageTag: 276a43e2-270a-4f9b-a095-db64c60c0235
+		dataCategory: Uncategorized
+
+	measure 'Total Cementing Days' = EXTERNALMEASURE("Total Cementing Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 6441a557-f06e-4c76-ac45-d551ebc1117f
+		sourceLineageTag: 2758661b-3431-4676-863b-4195c9087e9d
+		dataCategory: Uncategorized
+
+	measure 'Total BOP Days' = EXTERNALMEASURE("Total BOP Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 038b0bf7-89f4-4c7d-a186-e91c7a8d2820
+		sourceLineageTag: 779a1a3e-71cb-4aca-9745-fee8fe496efe
+		dataCategory: Uncategorized
+
+	measure 'Total BHA Handle Days' = EXTERNALMEASURE("Total BHA Handle Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 60ad68b7-fa85-48e6-984f-234d1dfef9cf
+		sourceLineageTag: 770a7e4d-40a4-40b8-883f-d567398ce408
+		dataCategory: Uncategorized
+
+	measure 'All Tripping Days' = EXTERNALMEASURE("All Tripping Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 3ddac01a-cf28-424f-b7db-580ee17a19ea
+		sourceLineageTag: 75c4a3f0-ee6c-45f7-8099-f62e7cd61347
+		dataCategory: Uncategorized
+
+	measure 'All OTHER Days' = EXTERNALMEASURE("All OTHER Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 1edf90ad-3d27-41fc-8247-6ca36c77ca95
+		sourceLineageTag: 5d15f2fe-378b-40f7-a91e-441dc05cb5c9
+		dataCategory: Uncategorized
+
+	measure 'All TOTAL CASING Days' = EXTERNALMEASURE("All TOTAL CASING Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 58dee8ee-40aa-425b-93ba-6d5145f7a9e8
+		sourceLineageTag: 5daa663a-55dc-4226-9443-d3767749647c
+		dataCategory: Uncategorized
+
+	measure 'Total R/U Casing Days' = EXTERNALMEASURE("Total R/U Casing Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: d6055ae6-aac1-47c9-90d6-13c72f2d163b
+		sourceLineageTag: e78ab2f4-2f0a-4331-8d0d-f0edd9e1ac21
+		dataCategory: Uncategorized
+
+	measure 'All - DT RR Days' = EXTERNALMEASURE("All - DT RR Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: d0f33272-fea5-45f3-b8ac-5fb5512d3282
+		sourceLineageTag: 932e999d-182b-4a50-a354-0ce1011b4f2b
+		dataCategory: Uncategorized
+
+	measure 'OP Hours' = EXTERNALMEASURE("OP Hours", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 9b9f5477-c835-49bd-9e75-9b547fbdecf8
+		sourceLineageTag: 17ef00f4-7066-4ed5-918a-3aafca94fab6
+		dataCategory: Uncategorized
+
+	measure MaxTotalDepthPerWell = EXTERNALMEASURE("MaxTotalDepthPerWell", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 77799218-bdec-4090-b762-8d49eee53ec8
+		sourceLineageTag: 19aee868-914f-4806-913c-c1671315ff8a
+		dataCategory: Uncategorized
+
+	measure Ft/Day = EXTERNALMEASURE("Ft/Day", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: ba0b88eb-9896-475b-9cff-5c133bd9a5e2
+		sourceLineageTag: 1e64e0fc-ee09-4af2-a06c-25e36b551188
+		dataCategory: Uncategorized
+
+	measure 'Avg. All Drilling Days Final' = EXTERNALMEASURE("Avg. All Drilling Days Final", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 7b1744d4-29fd-4d4f-885b-1428ab1429dc
+		sourceLineageTag: 94799df0-4f7d-4a0f-977b-56e425bf20c4
+		dataCategory: Uncategorized
+
+	measure 'Well Count' = EXTERNALMEASURE("Well Count", INTEGER, "DirectQuery to AS - Time Info Last 10 Years")
+		formatString: 0
+		lineageTag: 97eb41c6-234a-4c16-9e65-98fbdcb5ce81
+		sourceLineageTag: 26ddf2d3-8e00-4370-9358-5486d7014c96
+		dataCategory: Uncategorized
+
+	measure 'Avg. All DT-RR Final' = EXTERNALMEASURE("Avg. All DT-RR Final", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 6ea0a404-21a8-40e9-8814-b914441a54b5
+		sourceLineageTag: 04c1f330-0f0a-4e20-9f1f-a7b0374cb9fa
+		dataCategory: Uncategorized
+
+	measure 'Avg. All Misc Days Final' = EXTERNALMEASURE("Avg. All Misc Days Final", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: f8ae04b7-d6a0-400c-a24e-3405e1d21008
+		sourceLineageTag: f716f4de-e9af-4320-9d36-edd6243f363d
+		dataCategory: Uncategorized
+
+	measure 'Avg. All Total Casing Days' = EXTERNALMEASURE("Avg. All Total Casing Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 7724bee3-6810-4585-969e-02d5abcd5186
+		sourceLineageTag: bebc0921-a069-4e2a-9ce7-97a2254bf836
+		dataCategory: Uncategorized
+
+	measure 'Avg. All Tripping Days' = EXTERNALMEASURE("Avg. All Tripping Days", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 61074d3b-d3bf-4ed0-8e78-3305af9a3d9f
+		sourceLineageTag: 4d406b99-deb6-43ad-99d5-15c908e34e55
+		dataCategory: Uncategorized
+
+	measure 'Avg. OP Days Final' = EXTERNALMEASURE("Avg. OP Days Final", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 3e9a35a1-6329-439b-9add-08d1fe090cf3
+		sourceLineageTag: 22baaa78-ae94-44b8-af56-3845eefc94fa
+		dataCategory: Uncategorized
+
+	measure 'Avg. Total Other Days Final' = EXTERNALMEASURE("Avg. Total Other Days Final", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: eb0bfb81-f1da-417a-b8bd-edf3ab8cbc8e
+		sourceLineageTag: bb1a371f-54cf-49db-9310-f0034f0b87c2
+		dataCategory: Uncategorized
+
+	measure 'Avg. Depth' = EXTERNALMEASURE("Avg. Depth", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 84bfe279-e967-47c3-8533-dfa6f3fd312b
+		sourceLineageTag: 65f1e32d-1705-4fba-b840-7a7742834d9c
+		dataCategory: Uncategorized
+
+	measure SumMaxDepthsAllWells = EXTERNALMEASURE("SumMaxDepthsAllWells", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: e5bf2caf-5340-469d-a526-0b64a717bb71
+		sourceLineageTag: 31efba18-f656-4e39-800e-5bf1b37e72d8
+		dataCategory: Uncategorized
+
+	measure 'Job Duration' = ```
+			
+			CALCULATE(
+			    SUM('Time Info - Last 10 Years'[Time Total Hrs]),
+			    
+			    ALLEXCEPT('Time Info - Last 10 Years', 'Time Info - Last 10 Years'[Well ID]),ALLEXCEPT('Base Casing Info', 'Base Casing Info'[Well Section]),
+			    
+			    
+			    'Time Info - Last 10 Years'[Time Code] IN {"12.A", "12.B"}
+			)
+			```
+		lineageTag: 51a3b9dc-3b9b-4be6-a632-51e23583c18a
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Speed(Jts/Job Duration)' = ```
+			
+			VAR joints = DIVIDE(CALCULATE(MAX('Time Info - Last 10 Years'[Rpt Total Depth]), ALLEXCEPT('Time Info - Last 10 Years', 'Time Info - Last 10 Years'[Well ID]), ALLEXCEPT('Base Casing Info', 'Base Casing Info'[Well Section]), 'Time Info - Last 10 Years'[Time Code] IN {"12.A","12.B"}), 42)
+			
+			RETURN
+			IF([Job Duration] > 0, joints/[Job Duration], BLANK())
+			
+			```
+		lineageTag: fd780010-24a3-4126-b462-49f5a491587e
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure SpudToTDSum = EXTERNALMEASURE("SpudToTDSum", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 9710a692-30dd-44a7-a809-1bb457e25ed2
+		sourceLineageTag: b8e84144-9316-4b5c-abfd-4cf4d54b48d2
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Spud-TD Ft/Day' = EXTERNALMEASURE("Spud-TD Ft/Day", DOUBLE, "DirectQuery to AS - Time Info Last 10 Years")
+		lineageTag: 8cef1afe-cf6d-4cc9-b39d-75e57a0af3b5
+		sourceLineageTag: bda0781c-0e07-49c6-9f2a-c2948e6fd376
+		dataCategory: Uncategorized
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Measures Table' = entity
+		mode: directQuery
+		source
+			entityName: Measures Table
+			expressionSource: 'DirectQuery to AS - Time Info Last 10 Years'
+

@@ -1,0 +1,14 @@
+expression Workspace_ID = "ba43fc82-2bf9-46ec-98f4-eb6f86e436bd" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: c3f82e95-48ce-4dc8-b771-bebf1a5f2a50
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
+expression Dataflow_ID = "91d6ab8b-ca20-416a-8de6-33003a866c08" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 1ed1dee6-0a89-469d-a041-4096d2c8d097
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

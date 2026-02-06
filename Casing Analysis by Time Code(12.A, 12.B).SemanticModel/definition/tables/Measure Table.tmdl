@@ -1,0 +1,22 @@
+table 'Measure Table'
+	lineageTag: 3ec8d310-0f77-449c-b485-ec5d0ddfed7a
+	sourceLineageTag: c2465207-873b-4206-aa58-7f5fdc9f1b6d
+
+	measure 'Average Casing Connection Time(Mins)' = EXTERNALMEASURE("Average Casing Connection Time(Mins)", DOUBLE, "DirectQuery to AS - Base Casing Info")
+		lineageTag: 98649af4-28a5-4a96-96eb-64471f9548de
+		sourceLineageTag: 093cd6de-4918-445c-9a6f-bb89c649aad5
+		dataCategory: Uncategorized
+
+	measure 'Average Casing Running Speed(Jts/Hr)' = EXTERNALMEASURE("Average Casing Running Speed(Jts/Hr)", DOUBLE, "DirectQuery to AS - Base Casing Info")
+		lineageTag: 0267c15d-b226-40f4-a3a3-32d59b682ad7
+		sourceLineageTag: d075a3b5-47ec-45e4-80a7-ca7d73315130
+		dataCategory: Uncategorized
+
+	partition 'Measure Table' = entity
+		mode: directQuery
+		source
+			entityName: Measure Table
+			expressionSource: 'DirectQuery to AS - Base Casing Info'
+
+	annotation PBI_ResultType = Exception
+

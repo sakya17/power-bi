@@ -1,0 +1,43 @@
+relationship 448cfa8d-1a5c-41f7-8b78-b232d48f9d7b
+	fromColumn: 'Time Info - Last 10 Years'.'Rpt Date'
+	toColumn: LocalDateTable_0ecbc565-50b8-4629-b249-f3284f7cee66.Date
+
+relationship 7a1c3b4f-2aac-47f6-95c0-441facefeaef
+	fromColumn: 'Time Info - Last 10 Years'.Latest_RPT_DATE
+	toColumn: LocalDateTable_eda690a2-333b-4da5-a980-e087510cf556.Date
+
+relationship ad7b4258-957f-4c51-8697-02a6a0e79145
+	fromColumn: 'Time Info - Last 10 Years'.'Cost Center Key'
+	toColumn: 'Cost Center'.COST_CENTER_KEY
+
+relationship 2d362b4c-f471-45db-95f1-2897678ace88
+	fromColumn: 'Time Info - Last 10 Years'.'Ops Hx Key'
+	toColumn: 'OPS Hierarchy'.OPS_HX_KEY
+
+relationship 05df9620-b013-4da5-a1ae-c15dfc85631f
+	fromColumn: 'Base Casing Info'.'Spud Date'
+	toColumn: LocalDateTable_d59f0a9a-7625-492f-8a22-178be89c72cb.Date
+
+relationship 70b8f23d-1d74-4629-b4e7-ebeddf2d06c7
+	fromColumn: 'Base Casing Info'.'Release Date'
+	toColumn: LocalDateTable_c5daf817-3361-4aba-8b19-1b6a8e068da3.Date
+
+relationship 83f44334-4c36-44ae-a31c-577a06a6b45d
+	fromColumn: 'Base Casing Info'.'Rpt Date'
+	toColumn: LocalDateTable_8612ecb7-12bd-4885-9ef2-eea8a629679b.Date
+
+relationship dd3927b4-9cc1-308b-b2a3-58ba9602d75e
+	crossFilteringBehavior: bothDirections
+	securityFilteringBehavior: none
+	toCardinality: many
+	fromColumn: 'Base Casing Info'.'Well Id Nbr'
+	toColumn: 'Time Info - Last 10 Years'.'Well ID'
+
+relationship 731a3427-99e5-400a-b95e-e7386f78c41b
+	fromColumn: 'Time Info - Last 10 Years'.'Event Start Time'
+	toColumn: LocalDateTable_05de9e51-fe71-478f-9771-55d861ee7c8a.Date
+
+relationship b9a75d81-6c27-48e2-afe0-ba2991702b5b
+	fromColumn: 'Time Info - Last 10 Years'.'Event End Time'
+	toColumn: LocalDateTable_d618eb1a-f64c-499a-8e8e-0404aa85e20e.Date
+

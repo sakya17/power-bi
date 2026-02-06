@@ -1,0 +1,15 @@
+relationship f31abe08-dd14-4202-89bf-24de6374a58e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Base Casing Info'.'Spud Date'
+	toColumn: LocalDateTable_d59f0a9a-7625-492f-8a22-178be89c72cb.Date
+
+relationship b68401cf-88e9-4200-862d-4c8fef6d34f2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Base Casing Info'.'Release Date'
+	toColumn: LocalDateTable_c5daf817-3361-4aba-8b19-1b6a8e068da3.Date
+
+relationship 646f8927-6b3c-4ac7-9957-630a95dcd5a7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Base Casing Info'.'Rpt Date'
+	toColumn: LocalDateTable_8612ecb7-12bd-4885-9ef2-eea8a629679b.Date
+

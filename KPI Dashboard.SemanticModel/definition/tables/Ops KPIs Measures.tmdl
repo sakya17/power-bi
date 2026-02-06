@@ -1,0 +1,162 @@
+table 'Ops KPIs Measures'
+	lineageTag: 6f96fb82-4b9f-4a87-93a5-01d1ca8f73ec
+	sourceLineageTag: b2608786-1dd0-4513-91aa-7e49bdbfc0a5
+
+	measure 'Average RIH Trip Speed CASED' = EXTERNALMEASURE("Average RIH Trip Speed CASED", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 91b8f6f9-5a7b-44a1-9605-3be980c6c4d5
+		sourceLineageTag: f6be7306-d90e-41c3-b890-5bc893bd74a3
+		dataCategory: Uncategorized
+
+	measure 'Average POOH Trip Speed CASED' = EXTERNALMEASURE("Average POOH Trip Speed CASED", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 52522c56-797b-46f0-8fb1-1fe9a827289e
+		sourceLineageTag: 88a8551b-0949-4c5f-a3ae-89f806a4050e
+		dataCategory: Uncategorized
+
+	measure 'Average POOH Connection Time' = EXTERNALMEASURE("Average POOH Connection Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: f4edd217-12f1-4d61-8daf-b6b67a8e271f
+		sourceLineageTag: 3f141b7c-5533-4de4-ab6a-392041962d08
+		dataCategory: Uncategorized
+
+	measure 'Average RIH Connection Time' = EXTERNALMEASURE("Average RIH Connection Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 2934b002-9e68-40c7-a9ea-e47e9eeedee4
+		sourceLineageTag: 4eff2d51-b4e1-4864-85eb-bdd5e6631bbd
+		dataCategory: Uncategorized
+
+	measure 'Average Slip To Slip Drilling Connection Time' = EXTERNALMEASURE("Average Slip To Slip Drilling Connection Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		formatString: 0.00
+		lineageTag: 37b20719-015a-4303-bd21-324e855ea6b2
+		sourceLineageTag: 15f6ca7b-c3cf-4b33-9d1c-f61753e01825
+		dataCategory: Uncategorized
+
+	measure 'Average Slip To Weight Drilling Connection Time' = EXTERNALMEASURE("Average Slip To Weight Drilling Connection Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: d06f0a99-571d-4615-a0ca-c650dabc2bf8
+		sourceLineageTag: 000d0d7a-6471-43af-a8e5-205a425ae884
+		dataCategory: Uncategorized
+
+	measure 'Average Weight To Slip Drilling Connection Time' = EXTERNALMEASURE("Average Weight To Slip Drilling Connection Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 0c078cd0-9c1a-40fe-bb4f-6d81897c1eeb
+		sourceLineageTag: 115f6037-5366-402d-94f5-0c341ee34428
+		dataCategory: Uncategorized
+
+	measure 'Downtime Percentage 2' = EXTERNALMEASURE("Downtime Percentage", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 2b9e8079-7a18-428f-8ba8-5c5f900c88c6
+		sourceLineageTag: bc0eefa0-7b18-4042-bcd3-d3c40b42e9b1
+		dataCategory: Uncategorized
+
+	measure 'Average POOH Trip Speed OPEN' = EXTERNALMEASURE("Average POOH Trip Speed OPEN", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 72c0ea60-24ab-41f2-8a07-e7697ad2a128
+		sourceLineageTag: 57fb8608-23fa-4aa7-9beb-cde5a08842e1
+		dataCategory: Uncategorized
+
+	measure 'Average RIH Trip Speed OPEN' = EXTERNALMEASURE("Average RIH Trip Speed OPEN", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: e0456657-1c11-4b36-b3a6-641d207e75e7
+		sourceLineageTag: 275141ee-b11f-4071-b136-2a666e2143dc
+		dataCategory: Uncategorized
+
+	measure 'Average Trip Speed CASED' = EXTERNALMEASURE("Average Trip Speed CASED", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 610ed5d7-e5fa-4738-be11-c55503d14a74
+		sourceLineageTag: a9d76de1-bef0-4165-ab43-82040bdc2b8c
+		dataCategory: Uncategorized
+
+	measure 'Average Trip Connection CASED' = EXTERNALMEASURE("Average Trip Connection CASED", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 4366a0db-4b4b-4b42-b6a1-7ca479ced9ef
+		sourceLineageTag: 50950853-a2ad-4e57-b664-0a7bf7b61b29
+		dataCategory: Uncategorized
+
+	measure 'Trip Connection CASED Rolling 30 Days' = EXTERNALMEASURE("Trip Connection CASED Rolling 30 Days", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: ad744b95-aa90-460b-9a8d-bd957dcdd253
+		sourceLineageTag: 75374d88-4478-4363-b829-ad83a40dbe59
+		dataCategory: Uncategorized
+
+	measure 'Trip Speed CASED Rolling 30 Days' = EXTERNALMEASURE("Trip Speed CASED Rolling 30 Days", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 82993a87-000a-44dd-b1e7-c4bf4fac6f9d
+		sourceLineageTag: 9c1fa429-0488-4eaa-b4ed-728a813556e9
+		dataCategory: Uncategorized
+
+	measure 'Downtime Percentage Rolling 30 Days' = EXTERNALMEASURE("Downtime Percentage Rolling 30 Days", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: f367337d-6bac-417b-b226-e0e41678ce59
+		sourceLineageTag: ee4f271e-fe33-4f0e-a5f0-e540b7d58cec
+		dataCategory: Uncategorized
+
+	measure 'Slip To Slip Drilling Connection Time Rolling 30 days' = EXTERNALMEASURE("Slip To Slip Drilling Connection Time Rolling 30 days", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: dfa26555-9d32-4bd6-9560-f19da032b131
+		sourceLineageTag: 45c87832-40aa-4986-9a31-38b35589f3fa
+		dataCategory: Uncategorized
+
+	measure 'Total Ops Hrs Last 60 days' = EXTERNALMEASURE("Total Ops Hrs Last 60 days", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 1e0588b2-1f69-4d17-ad64-2d05f4b45d2a
+		sourceLineageTag: 5adcc6dc-0ba9-48ab-82cb-afb8f0e90677
+		dataCategory: Uncategorized
+
+	measure 'Average Weight to Weight Drilling Connection Time' = EXTERNALMEASURE("Average Weight to Weight Drilling Connection Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: ff628410-4246-4aa2-a7d9-6d21488b5972
+		sourceLineageTag: 701ddf75-5f20-44e6-8b9b-ae88775d0fcf
+		dataCategory: Uncategorized
+
+	measure 'Average Trip Connection Time' = EXTERNALMEASURE("Average Trip Connection Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 430df64e-39bc-409a-af08-c7a95b7e531f
+		sourceLineageTag: fe5d5dbf-559d-46b6-9dad-05ad737fbbda
+		dataCategory: Uncategorized
+
+	measure 'Average BOP Testing Time' = EXTERNALMEASURE("Average BOP Testing Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: b0342714-b0a3-443e-8c12-afbc40745501
+		sourceLineageTag: feadac44-f251-4709-b2cd-75089ed17f80
+		dataCategory: Uncategorized
+
+	measure 'Average BOP N/U Time' = EXTERNALMEASURE("Average BOP N/U Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 23af6778-f6a8-4aee-bea6-f08635b4b310
+		sourceLineageTag: 06de6ebd-4d42-40f1-ae13-1d28b5fe38f5
+		dataCategory: Uncategorized
+
+	measure 'Average BOP N/D Time' = EXTERNALMEASURE("Average BOP N/D Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 47f07367-437f-4c0a-ac9c-c29dcede9243
+		sourceLineageTag: 257b5f2a-9754-4540-b842-4ea43794de99
+		dataCategory: Uncategorized
+
+	measure 'Average Casing Connection Time' = EXTERNALMEASURE("Average Casing Connection Time", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 9bbd1495-d71d-4bc2-a5dc-00610548cfa6
+		sourceLineageTag: ae71c1e1-b380-4321-9596-18cd45a3751c
+		dataCategory: Uncategorized
+
+	measure 'Average Casing Running Speed' = EXTERNALMEASURE("Average Casing Running Speed", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 23a2d404-bfd0-4ae8-9bcf-95e2f05001b2
+		sourceLineageTag: 552f9e4c-d3e5-45b2-bac0-8dbd8b8df63b
+		dataCategory: Uncategorized
+
+	measure 'Average BOP N/D Time(Min)' = EXTERNALMEASURE("Average BOP N/D Time(Min)", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 94735a53-880f-489b-af02-eb1277443640
+		sourceLineageTag: a7d4f322-2c3a-48e7-b4ec-e9939130540f
+		dataCategory: Uncategorized
+
+	measure 'Average BOP N/U Time(Min)' = EXTERNALMEASURE("Average BOP N/U Time(Min)", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 87a1d03b-7cef-41bd-8796-3938b8f37f21
+		sourceLineageTag: 14ff7187-4a6f-4bd8-9b7c-6ff0504c2190
+		dataCategory: Uncategorized
+
+	measure 'Average BOP Testing Time(Min)' = EXTERNALMEASURE("Average BOP Testing Time(Min)", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: c6536ce1-9205-4ed0-a5ba-2380468f66ef
+		sourceLineageTag: 2ce2abe8-ad2c-4183-8987-6bd6c585334e
+		dataCategory: Uncategorized
+
+	measure 'Average Casing Connection Time(Min)' = EXTERNALMEASURE("Average Casing Connection Time(Min)", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: 16922fd7-f9d0-4079-b97f-42de2cc4377c
+		sourceLineageTag: 72fe8175-a598-4132-a9db-43ab5c4a5265
+		dataCategory: Uncategorized
+
+	measure 'Delta of Actual Depth' = EXTERNALMEASURE("Delta of Actual Depth", DOUBLE, "DirectQuery to AS - Operational KPIs")
+		lineageTag: d2597ed6-409c-4067-bf95-fb7b3bd540de
+		sourceLineageTag: 0a2052a1-e774-4fa8-90d6-e0bc09524c0d
+		dataCategory: Uncategorized
+
+	partition 'Ops KPIs Measures' = entity
+		mode: directQuery
+		source
+			entityName: Measures Table
+			expressionSource: 'DirectQuery to AS - Operational KPIs'
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Exception
+

@@ -1,0 +1,5 @@
+relationship ddd981d2-7f66-4e40-91db-d775fff09b88
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Downtime Detail Report Last 24 Months (Release Date)'.Date
+	toColumn: LocalDateTable_84f72c3a-2826-4f89-ab6c-23ab7d10222f.Date
+

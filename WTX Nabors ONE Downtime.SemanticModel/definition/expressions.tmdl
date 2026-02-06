@@ -1,0 +1,26 @@
+expression 'DirectQuery to AS - Operational KPIs' =
+		let
+		    Source = AnalysisServices.Database("powerbi://api.powerbi.com/v1.0/myorg/myBIT%20-%20Operational%20Metrics", "Operational KPIs"),
+		    Cubes = Table.Combine(Source[Data]),
+		    Cube = Cubes{[Id="Model", Kind="Cube"]}[Data]
+		in
+		    Cube
+	lineageTag: 40c02dc6-0262-426f-9d78-942912f38072
+
+	annotation PBI_IncludeFutureArtifacts = True
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"b2608786-1dd0-4513-91aa-7e49bdbfc0a5"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"423c8aa5-f3e2-4c0e-885b-e7e48f905ca0"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"56163dc8-e63e-4e14-899d-638865e39a76"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"1022bede-f386-4dd6-897c-f28f7a5172d0"}},"objectType":"Table"}]
+
+expression 'DirectQuery to AS - Operational KPIs 2' =
+		let
+		    Source = AnalysisServices.Database("powerbi://api.powerbi.com/v1.0/myorg/myBIT%20-%20Operational%20Metrics", "Operational KPIs"),
+		    Cubes = Table.Combine(Source[Data]),
+		    Cube = Cubes{[Id="Model", Kind="Cube"]}[Data]
+		in
+		    Cube
+	lineageTag: f0994731-23a1-4817-857d-30b2c23581a7
+
+	annotation PBI_IncludeFutureArtifacts = True
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"8002c134-2690-4ce2-be1f-cc3df294fc8a"}},"objectType":"Table"}]
+

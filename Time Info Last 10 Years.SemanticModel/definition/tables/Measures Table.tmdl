@@ -1,0 +1,274 @@
+table 'Measures Table'
+	lineageTag: 77f97d58-f6d1-4bee-b826-07df49216d39
+
+	measure 'Total Drilling Days' = SUM('Time Info - Last 10 Years'[Drilling Hours]) /24
+		lineageTag: c9498b32-1031-415e-9896-c70f84f05716
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Rig Repair Days' = SUM('Time Info - Last 10 Years'[Rig Repair Hours]) / 24
+		lineageTag: 18872bd7-2a92-4b0b-9333-75c6f144204f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'All MISC Days' =
+			
+			[Total Circulating Days] + [Total BOP Days] + [Total Code 21 Days]
+		lineageTag: 738a1471-4788-4cf6-8408-cfb947aa451c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Tripping Days' = SUM('Time Info - Last 10 Years'[Tripping])/24
+		lineageTag: 58353bef-6dc2-4764-92e8-bc1944d559bf
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Test BOP Days' = SUM('Time Info - Last 10 Years'[Test BOP])/24
+		lineageTag: baa39dc0-6fe5-4ccb-8324-62910a720ade
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Skid Days' = SUM('Time Info - Last 10 Years'[SKID])/24
+		lineageTag: 738c489e-caa0-43e8-a661-1e48bd161b25
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Run Casing Days' = SUM('Time Info - Last 10 Years'[Run Casing])/24
+		lineageTag: 9954d650-918a-4fbe-8544-3beb48f71a11
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total P/U L/D Days' = SUM('Time Info - Last 10 Years'[PULD])/24
+		lineageTag: ff20097e-3996-4a73-864a-931ef84398a8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Operating Days' = SUM('Time Info - Last 10 Years'[Operating Hours]) / 24
+		lineageTag: aac0c9b1-27be-4336-8f24-b9cfd01a4154
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total N/U BOP Days' = SUM('Time Info - Last 10 Years'[NU BOP])/24
+		lineageTag: 7ccdcaa0-eb7e-4707-8200-8892d2e235ea
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total N/D BOP Days' = SUM('Time Info - Last 10 Years'[ND BOP])/24
+		lineageTag: 27502f4b-b1f7-4d83-bcdf-5a2fec146718
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total DT Hours' = Sum('Time Info - Last 10 Years'[Downtime Hours])
+		lineageTag: eff9dc86-9272-49b0-bf1d-a04528ab44e9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Downtime Days' = SUM('Time Info - Last 10 Years'[Downtime Hours]) / 24
+		lineageTag: 27af6d50-84f6-41bf-8f22-2ce55a799946
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Code 21 Days' = SUM('Time Info - Last 10 Years'[Code 21]) / 24
+		lineageTag: 5fbf94de-ae45-4a4b-a89b-babb7ffa2b2a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Circulating Days' = SUM('Time Info - Last 10 Years'[Circulating]) / 24
+		lineageTag: 276a43e2-270a-4f9b-a095-db64c60c0235
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Cementing Days' = SUM('Time Info - Last 10 Years'[Cementing]) / 24
+		lineageTag: 2758661b-3431-4676-863b-4195c9087e9d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total BOP Days' = ```
+			
+			SUMX(
+			    'Time Info - Last 10 Years', 
+			    'Time Info - Last 10 Years'[NU BOP] + 'Time Info - Last 10 Years'[ND BOP] + 'Time Info - Last 10 Years'[Test BOP]
+			) / 24
+			```
+		lineageTag: 779a1a3e-71cb-4aca-9745-fee8fe496efe
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total BHA Handle Days' = SUM('Time Info - Last 10 Years'[BHA Handle]) / 24
+		lineageTag: 770a7e4d-40a4-40b8-883f-d567398ce408
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'All Tripping Days' = ```
+			
+			   [Total Tripping Days] + [Total BHA Handle Days] + [Total P/U L/D Days]
+			```
+		lineageTag: 75c4a3f0-ee6c-45f7-8099-f62e7cd61347
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'All OTHER Days' = [Total Operating Days]-[Total Drilling Days]-[All Tripping Days]-[All - DT RR Days]-[All TOTAL CASING Days]-[All MISC Days]
+		lineageTag: 5d15f2fe-378b-40f7-a91e-441dc05cb5c9
+
+	measure 'All TOTAL CASING Days' =
+			
+			[Total Run Casing Days] + [Total Cementing Days] + [Total R/U Casing Days]
+		lineageTag: 5daa663a-55dc-4226-9443-d3767749647c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total R/U Casing Days' = SUM('Time Info - Last 10 Years'[RU Casing])/24
+		lineageTag: e78ab2f4-2f0a-4331-8d0d-f0edd9e1ac21
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'All - DT RR Days' =
+			
+			[Total Downtime Days] + [Total Rig Repair Days]
+		lineageTag: 932e999d-182b-4a50-a354-0ce1011b4f2b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'OP Hours' = SUM('Time Info - Last 10 Years'[Operating Hours])
+		lineageTag: 17ef00f4-7066-4ed5-918a-3aafca94fab6
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MaxTotalDepthPerWell =
+			
+			MAXX(
+			    SUMMARIZE(
+			       'Time Info - Last 10 Years',
+			        'Time Info - Last 10 Years'[Rpt Total Depth],
+			        "MaxDepth", MAX('Time Info - Last 10 Years'[Rpt Total Depth])
+			    ),
+			    [MaxDepth]
+			)
+		lineageTag: 19aee868-914f-4806-913c-c1671315ff8a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Ft/Day = ```
+			[SumMaxDepthsAllWells] / [OP Hours] * 24 
+			```
+		lineageTag: 1e64e0fc-ee09-4af2-a06c-25e36b551188
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. All Drilling Days Final' =
+			
+			DIVIDE([Total Drilling Days], [Well Count])
+		lineageTag: 94799df0-4f7d-4a0f-977b-56e425bf20c4
+
+	measure 'Well Count' = DISTINCTCOUNT('Time Info - Last 10 Years'[Well ID])
+		formatString: 0
+		lineageTag: 26ddf2d3-8e00-4370-9358-5486d7014c96
+
+	measure 'Avg. All DT-RR Final' =
+			
+			DIVIDE([All - DT RR Days], [Well Count])
+		lineageTag: 04c1f330-0f0a-4e20-9f1f-a7b0374cb9fa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. All Misc Days Final' =
+			
+			DIVIDE([All MISC Days],[Well Count])
+		lineageTag: f716f4de-e9af-4320-9d36-edd6243f363d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. All Total Casing Days' =
+			
+			DIVIDE([All TOTAL CASING Days],[Well Count])
+		lineageTag: bebc0921-a069-4e2a-9ce7-97a2254bf836
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. All Tripping Days' =
+			
+			Divide([All Tripping Days],[Well Count])
+		lineageTag: 4d406b99-deb6-43ad-99d5-15c908e34e55
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. OP Days Final' =
+			
+			[Total Operating Days]/[Well Count]
+		lineageTag: 22baaa78-ae94-44b8-af56-3845eefc94fa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Total Other Days Final' = ```
+			
+			 [Avg. OP Days Final] 
+			    - (
+			        [Avg. All Drilling Days Final]
+			        + [Avg. All Tripping Days] 
+			        + [Avg. All DT-RR Final] 
+			        + [Avg. All Misc Days Final] 
+			        + [Avg. All Total Casing Days]
+			    ) 
+			```
+		lineageTag: bb1a371f-54cf-49db-9310-f0034f0b87c2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Depth' =
+			
+			AVERAGEX(
+			    SUMMARIZE(
+			        'Time Info - Last 10 Years',
+			        'Time Info - Last 10 Years'[Well ID],  // Replace with your well identifier column
+			        "MaxDepth", MAX('Time Info - Last 10 Years'[Rpt Total Depth])
+			    ),
+			    [MaxDepth]
+			)
+		lineageTag: 65f1e32d-1705-4fba-b840-7a7742834d9c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure SumMaxDepthsAllWells =
+			
+			SUMX(
+			    SUMMARIZE(
+			        'Time Info - Last 10 Years',
+			        'Time Info - Last 10 Years'[Well ID],  // Replace with your well identifier column
+			        "MaxDepth", MAX('Time Info - Last 10 Years'[Rpt Total Depth])
+			    ),
+			    [MaxDepth]
+			)
+		lineageTag: 31efba18-f656-4e39-800e-5bf1b37e72d8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure SpudToTDSum =
+			
+			SUMX(
+			    FILTER(
+			        'Time Info - Last 10 Years',
+			        'Time Info - Last 10 Years'[Spud-TD Check] = TRUE
+			    ),
+			    'Time Info - Last 10 Years'[Time Total Hrs]
+			)
+		lineageTag: b8e84144-9316-4b5c-abfd-4cf4d54b48d2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Spud-TD Ft/Day' = [SumMaxDepthsAllWells] / [SpudToTDSum] *24
+		lineageTag: bda0781c-0e07-49c6-9f2a-c2948e6fd376
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Measures Table' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

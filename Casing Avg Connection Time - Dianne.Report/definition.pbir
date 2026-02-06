@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=\"powerbi://api.powerbi.com/v1.0/myorg/myBIT - Ops Metrics\";initial catalog=\"Operational KPIs\";integrated security=ClaimsToken;semanticmodelid=7d01ecdb-ec3f-402a-8bed-f5a671f94b90"
+    }
+  }
+}

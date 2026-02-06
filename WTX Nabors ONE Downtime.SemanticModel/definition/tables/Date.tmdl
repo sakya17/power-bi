@@ -1,0 +1,22 @@
+table Date
+	lineageTag: fe8f98f0-fefa-4e20-b93b-db85e5d0324a
+
+	column 'Calendar Date'
+		formatString: General Date
+		lineageTag: b3350a72-285e-4f50-92d6-cd572e5df379
+		summarizeBy: none
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: fb63df15-8b19-403a-9d71-b79fb55076b2
+			defaultHierarchy: LocalDateTable_52c34ffe-a232-4153-95e2-9bbdf7aa9bd5.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date = calculated
+		mode: import
+		source = CALENDAR(DATE(2022, 1, 1), TODAY())
+
+	annotation PBI_Id = 4441c591cdf84e09af6cad372cff390b
+

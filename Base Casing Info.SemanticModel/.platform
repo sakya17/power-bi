@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Base Casing Info"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b4d32987-7fa7-a060-4a0e-4ac4635fa4a4"
+  }
+}

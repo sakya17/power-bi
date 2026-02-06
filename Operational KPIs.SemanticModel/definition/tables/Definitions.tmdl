@@ -1,0 +1,52 @@
+table Definitions
+	isHidden
+	lineageTag: 8002c134-2690-4ce2-be1f-cc3df294fc8a
+
+	column Attribute
+		dataType: string
+		isHidden
+		lineageTag: 68ad28ae-26af-4c36-878e-5058d4422e99
+		summarizeBy: none
+		sourceColumn: Attribute
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Definition
+		dataType: string
+		isHidden
+		lineageTag: 2cbc8c5f-5945-4562-b27b-f00cc108ac10
+		summarizeBy: none
+		sourceColumn: Definition
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Icons
+		dataType: string
+		lineageTag: 33cf4205-5dd4-4a6d-8b89-741c929278db
+		summarizeBy: none
+		sourceColumn: Icons
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Definitions = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(Web.Contents("https://nabors365.sharepoint.com/sites/BIteam/Shared%20Documents/General/5.%20myBIT+%20-%20Deployments/Operational%20Metrics/Operational%20Metrics%20KPI%20Definitions.xlsx"), null, true),
+				    Sheet1_Sheet = Source{[Item="Sheet1",Kind="Sheet"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(Sheet1_Sheet,{{"Column1", type text}, {"Column2", type text}}),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Changed Type", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"Attribute", type text}, {"Definition", type text}})
+				in
+				    #"Changed Type1"
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

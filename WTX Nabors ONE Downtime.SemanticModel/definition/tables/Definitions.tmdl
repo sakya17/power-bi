@@ -1,0 +1,35 @@
+table Definitions
+	isHidden
+	lineageTag: c850567f-734b-4227-adb4-a056857baa95
+	sourceLineageTag: 8002c134-2690-4ce2-be1f-cc3df294fc8a
+
+	column Attribute
+		dataType: string
+		isHidden
+		lineageTag: 2a35a899-3e88-46a7-a526-c846057b84fe
+		sourceLineageTag: 68ad28ae-26af-4c36-878e-5058d4422e99
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Attribute
+
+		annotation SummarizationSetBy = User
+
+	column Definition
+		dataType: string
+		isHidden
+		lineageTag: 54341149-42f3-49ce-a03c-c7356eb8d72b
+		sourceLineageTag: 2cbc8c5f-5945-4562-b27b-f00cc108ac10
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Definition
+
+		annotation SummarizationSetBy = User
+
+	partition Definitions = entity
+		mode: directQuery
+		source
+			entityName: Definitions
+			expressionSource: 'DirectQuery to AS - Operational KPIs'
+
+	annotation PBI_ResultType = Exception
+

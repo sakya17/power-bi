@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Casing Analysis by Time Code(12.A, 12.B)"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "586be8c0-81bb-a0bf-4c95-116de2ce76ba"
+  }
+}

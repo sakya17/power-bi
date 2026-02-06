@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Downtime Test"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d9330c96-8643-af8f-4a25-cc88f95c5e6f"
+  }
+}

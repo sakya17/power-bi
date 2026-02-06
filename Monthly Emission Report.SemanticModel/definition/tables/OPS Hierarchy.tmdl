@@ -1,0 +1,222 @@
+table 'OPS Hierarchy'
+	lineageTag: 70352ab3-ca20-45aa-9216-805fa9aca367
+
+	column DISTRICT_UID
+		dataType: string
+		isHidden
+		lineageTag: d18e7291-9e14-4c7e-b7d2-b3859f482c12
+		summarizeBy: none
+		sourceColumn: DISTRICT_UID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRICT_CODE
+		dataType: string
+		isHidden
+		lineageTag: c61e0ce8-ed46-431b-add3-4e1a4b351d3c
+		summarizeBy: none
+		sourceColumn: DISTRICT_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPANY_DESC
+		dataType: string
+		isHidden
+		lineageTag: 04d35fdd-2f75-474f-9706-6f2dc06bf504
+		summarizeBy: none
+		sourceColumn: COMPANY_DESC
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPANY_ID
+		dataType: string
+		isHidden
+		lineageTag: 58043bcd-edec-4aaf-a65a-5b44612d5096
+		summarizeBy: none
+		sourceColumn: COMPANY_ID
+
+		changedProperty = DataType
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIVISION_CODE
+		dataType: string
+		isHidden
+		lineageTag: 59e07311-1c45-4b76-98d0-ca56eacfa342
+		summarizeBy: none
+		sourceColumn: DIVISION_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_CODE
+		dataType: string
+		isHidden
+		lineageTag: 0b0ab66b-7218-4c17-8f6b-36f48d9500df
+		summarizeBy: none
+		sourceColumn: REGION_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_NAME
+		dataType: string
+		isHidden
+		lineageTag: 2060ba87-f226-4efb-a599-a8f600dddff6
+		summarizeBy: none
+		sourceColumn: WELL_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_JOB_NAME
+		dataType: string
+		isHidden
+		lineageTag: a955ca1f-f9b8-4ca5-ae61-367947239bc2
+		summarizeBy: none
+		sourceColumn: WELL_JOB_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_ID_NBR_KEY
+		dataType: string
+		isHidden
+		lineageTag: 284cded0-fc2e-4c54-97d9-6cdb83d3c810
+		summarizeBy: none
+		sourceColumn: WELL_ID_NBR_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'New District' = ```
+			
+			var DistrictWithNewName = 
+			CALCULATETABLE(
+			    VALUES('OPS Hierarchy'[DISTRICT_UID])
+			    , ALLEXCEPT('OPS Hierarchy', 'OPS Hierarchy'[Area])
+			    )
+			var Position = RANKX(DistrictWithNewName, 'OPS Hierarchy'[DISTRICT_UID])
+			return 'OPS Hierarchy'[Area] & REPT( UNICHAR( 8204 ) , Position)
+			```
+		isHidden
+		lineageTag: 36500ef4-fad1-4058-b3be-7de29e74a0e3
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Average  %' =
+			
+			var D = DIVIDE(SUM('Emission Results'[average_engine_load]), COUNT('Emission Results'[average_engine_load]))
+			var N = Calculate(COUNT('OPS Hierarchy'[Cost Center Name]),ALLEXCEPT('OPS Hierarchy','OPS Hierarchy'[Cost Center Name],'OPS Hierarchy'[Area]))
+			return N
+		isHidden
+		formatString: 0
+		lineageTag: aba614c1-eda5-4bd6-a69f-2466b20f3eed
+		summarizeBy: sum
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: string
+		lineageTag: 13426716-8186-4b44-9d99-e67068011cde
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Business Unit'
+		dataType: string
+		lineageTag: 9ab5e5e2-ea16-416c-a826-1433d928a3c7
+		summarizeBy: none
+		sourceColumn: Business Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center Name'
+		dataType: string
+		lineageTag: 5e80eb0e-192c-4704-a5b3-cf55692ee68c
+		summarizeBy: none
+		sourceColumn: Cost Center Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Division ID'
+		dataType: string
+		lineageTag: 68c2f11c-91c4-468c-a7d0-07ae6fbbe11d
+		summarizeBy: none
+		sourceColumn: Division ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Division Desc'
+		dataType: string
+		lineageTag: 32fe79c2-4c7d-4b70-8202-a507879f92d7
+		summarizeBy: none
+		sourceColumn: Division Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region ID'
+		dataType: string
+		lineageTag: f5942646-09f0-4924-a5a9-5fcbbc72b892
+		summarizeBy: none
+		sourceColumn: Region ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Desc'
+		dataType: string
+		lineageTag: 0dedf81f-6688-44b0-bd80-3fc44a923203
+		summarizeBy: none
+		sourceColumn: Region Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Job Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: 2174120e-8f8b-4adb-adf2-c1a7759fdfb0
+		summarizeBy: none
+		sourceColumn: Well Job Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Well ID Nbr'
+		dataType: string
+		lineageTag: f1c236b9-a770-4b54-bf73-dae45a5597c4
+		summarizeBy: none
+		sourceColumn: Well ID Nbr
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'OPS Hierarchy-70c4afcb-5025-41cb-897e-15a8fcace4d0' = m
+		mode: import
+		source =
+				let
+				    Source = Oracle.Database(Oracledatabase, [HierarchicalNavigation=true, Query="select a14.DISTRICT_UID  DISTRICT_UID,#(lf)a14.DISTRICT_DESC  DISTRICT_DESC,#(lf)a14.DISTRICT_CODE  DISTRICT_CODE,#(lf)a17.COMPANY_UID  COMPANY_UID,#(lf)a17.COMPANY_DESC  COMPANY_DESC,#(lf)a17.COMPANY_ID  COMPANY_ID,#(lf)a12.COST_CENTER  COST_CENTER,#(lf)a16.DIVISION_UID  DIVISION_UID,#(lf)a16.DIVISION_DESC  DIVISION_DESC,#(lf)a16.DIVISION_CODE  DIVISION_CODE,#(lf)a15.REGION_UID  REGION_UID,#(lf)a15.REGION_DESC  REGION_DESC,#(lf)a15.REGION_CODE  REGION_CODE,#(lf)a11.WELL_JOB_KEY  WELL_JOB_KEY,#(lf)a11.WELL_NAME  WELL_NAME,#(lf)(a11.WELL_NAME || ' ' || a11.WELL_ID_NBR)  Well_JOB_NAME,#(lf)a11.WELL_ID_NBR  WELL_ID_NBR,#(lf)a11.WELL_ID_NBR  WELL_ID_NBR_KEY #(lf)from MWPBIRPT.WELL_NBR_DIM_V a11#(lf)join MWPBIRPT.COST_CENTER_DIM_V a12#(lf)  on  (a11.COST_CENTER_KEY = a12.COST_CENTER_KEY)#(lf)join MWPBIRPT.OPS_HX_DIM_V a13#(lf)  on  (a12.OPS_HX_KEY = a13.OPS_HX_KEY)#(lf)join MWPBIRPT.OPS_HX_DISTRICT_DIM_V a14#(lf)  on  (a13.OPS_HX_DISTRICT_KEY = a14.OPS_HX_DISTRICT_KEY)#(lf)join MWPBIRPT.OPS_HX_REGION_DIM_V a15#(lf)  on  (a14.OPS_HX_REGION_KEY = a15.OPS_HX_REGION_KEY)#(lf)join MWPBIRPT.OPS_HX_DIVISION_DIM_V a16#(lf)  on  (a15.OPS_HX_DIVISION_KEY = a16.OPS_HX_DIVISION_KEY)#(lf)join MWPBIRPT.OPS_HX_COMPANY_DIM_V a17#(lf)  on  (a16.OPS_HX_COMPANY_KEY = a17.OPS_HX_COMPANY_KEY)", CommandTimeout=#duration(0, 1, 40, 0)]),
+				    #"Renamed Columns" = Table.RenameColumns(Source,{{"DISTRICT_DESC", "Area"}, {"COMPANY_UID", "Business Unit"}, {"COST_CENTER", "Cost Center Name"}, {"REGION_UID", "Region ID"}, {"REGION_DESC", "Region Desc"}, {"DIVISION_UID", "Division ID"}, {"DIVISION_DESC", "Division Desc"}, {"WELL_JOB_KEY", "Well Job Key"}, {"WELL_ID_NBR", "Well ID Nbr"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,212 @@
+table 'myCoE - Incident KPI''s Dataflow'
+	lineageTag: 6f5fd9d0-1be7-4bb8-8f0a-978c3d3fd00a
+
+	column 'Cost Center Key'
+		dataType: double
+		isHidden
+		lineageTag: f09d7265-3e67-4c5e-bde5-9d945e5f1b81
+		summarizeBy: count
+		sourceColumn: Cost Center Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: 61bd8ba4-68a7-4e8e-bc6e-55f32e1eb181
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ops Hx Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: 036dc731-3a2d-455b-a2e9-bf584bc6b223
+		summarizeBy: count
+		sourceColumn: Ops Hx Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Id'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f71f8ada-14a2-4b84-8914-d9083f4767de
+		summarizeBy: none
+		sourceColumn: Date Id
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Employee Key'
+		dataType: double
+		isHidden
+		lineageTag: 764a8fa0-75a9-49ff-9e59-d5f76074285f
+		summarizeBy: count
+		sourceColumn: Employee Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Manhours
+		dataType: double
+		lineageTag: 3bb918cf-f005-422a-8c23-cf94f9f2f96d
+		summarizeBy: sum
+		sourceColumn: Manhours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Incidents'
+		dataType: int64
+		formatString: 0
+		lineageTag: 72361ebf-ff95-4da3-ac0a-0c943d92f6a4
+		summarizeBy: sum
+		sourceColumn: Total Incidents
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nearmiss
+		dataType: int64
+		formatString: 0
+		lineageTag: 45d3ceb7-77fa-42d0-8fc2-e59a2407febb
+		summarizeBy: sum
+		sourceColumn: Nearmiss
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SIF Nearmiss'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f6f7f94-727d-4167-b814-e98dcda7a215
+		summarizeBy: sum
+		sourceColumn: SIF Nearmiss
+
+		annotation SummarizationSetBy = Automatic
+
+	column MTO
+		dataType: int64
+		formatString: 0
+		lineageTag: 08f37fe4-fd8f-4e35-ac67-de6102ab9fe3
+		summarizeBy: sum
+		sourceColumn: MTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column FTL
+		dataType: int64
+		formatString: 0
+		lineageTag: 503ea327-a6dd-4933-94db-a60c89025c0c
+		summarizeBy: sum
+		sourceColumn: FTL
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tpaftl
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b1fd7a4-b3dc-45ce-9193-d602860fdc9b
+		summarizeBy: sum
+		sourceColumn: Tpaftl
+
+		annotation SummarizationSetBy = Automatic
+
+	column RWC
+		dataType: int64
+		formatString: 0
+		lineageTag: a5e85d80-96db-4bfa-beda-774f0792fae7
+		summarizeBy: sum
+		sourceColumn: RWC
+
+		annotation SummarizationSetBy = Automatic
+
+	column LTI
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a97f6f7-0793-4008-af5b-c0e9d26c6285
+		summarizeBy: sum
+		sourceColumn: LTI
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SIF Inc'
+		dataType: int64
+		formatString: 0
+		lineageTag: c52d0eda-aad8-420f-bdf8-21b73ea59bd5
+		summarizeBy: sum
+		sourceColumn: SIF Inc
+
+		annotation SummarizationSetBy = Automatic
+
+	column FAC
+		dataType: int64
+		formatString: 0
+		lineageTag: ed18f58d-4b03-4cdd-996c-b21bd2808c35
+		summarizeBy: sum
+		sourceColumn: FAC
+
+		annotation SummarizationSetBy = Automatic
+
+	column VIC
+		dataType: int64
+		formatString: 0
+		lineageTag: 21360d79-7ea8-4865-89b0-6ebbaf593665
+		summarizeBy: sum
+		sourceColumn: VIC
+
+		annotation SummarizationSetBy = Automatic
+
+	column ENV
+		dataType: int64
+		formatString: 0
+		lineageTag: 50586622-2071-4e70-9fbd-3e135c77a68f
+		summarizeBy: sum
+		sourceColumn: ENV
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prop MVI'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ba6ecf3-f30b-49b5-a961-4a62c2ef1d89
+		summarizeBy: sum
+		sourceColumn: Prop MVI
+
+		annotation SummarizationSetBy = Automatic
+
+	column MVIS
+		dataType: int64
+		formatString: 0
+		lineageTag: 847bce30-10e1-4a9b-a3b6-75cf17976ff3
+		summarizeBy: sum
+		sourceColumn: MVIS
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'myCoE - Incident KPI''s Dataflow' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"W_ID" = Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    #"D_ID" = #"W_ID"{[dataflowId=Incidents_KPI_Dataflow]}[Data],
+				    #"myCoE - Incident KPI's Dataflow_" = #"D_ID"{[entity="myCoE - Incident KPI's Dataflow",version=""]}[Data],
+				    Renamed_columns = Table.TransformColumnNames(  #"myCoE - Incident KPI's Dataflow_", each Text.Replace(_, "_", " ")),
+				    Renamed_columns1 = Table.TransformColumnNames(Renamed_columns, each Text.Proper(_)),
+				    #"Renamed Columns" = Table.RenameColumns(Renamed_columns1,{{"Env", "ENV"}, {"Fac", "FAC"}, {"Ftl", "FTL"}, {"Lti", "LTI"}, {"Mto", "MTO"}, {"Mvis", "MVIS"}, {"Rwc", "RWC"}, {"Sif Inc", "SIF Inc"}, {"Sif Nearmiss", "SIF Nearmiss"}, {"Totalinc", "Total Incidents"}, {"Vic", "VIC"}, {"Propmvi", "Prop MVI"}}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Renamed Columns",{{"Date Id", type text}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Changed Type",{{"Date Id", type date}})
+				in
+				     #"Changed Type1"
+
+	annotation PBI_ResultType = Table
+

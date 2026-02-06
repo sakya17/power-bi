@@ -1,0 +1,102 @@
+table Date
+	lineageTag: 849d5174-d865-4ca4-88ff-8c7bb7040fe7
+
+	measure Today = TODAY()
+		formatString: mm/dd/yy
+		lineageTag: dc32a85d-9d62-4899-84c5-2b2857e096b2
+
+		changedProperty = FormatString
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	measure 'Date Filter' = DATESBETWEEN('Emission Results'[Emission Date], DATEADD('Emission Results'[Emission Date],-9, MONTH), TODAY())
+		formatString: General Date
+		isHidden
+		lineageTag: 06c17eed-c734-4f49-a77b-416374364274
+
+		changedProperty = IsHidden
+
+	column CX_DATE_ID
+		dataType: double
+		isHidden
+		lineageTag: 3e284bee-fd5b-4193-98ec-bff27c225627
+		summarizeBy: count
+		sourceColumn: CX_DATE_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DATE_KEY_KEY
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 57c0bc8e-5062-4157-b440-b6aa63473fbd
+		summarizeBy: none
+		sourceColumn: DATE_KEY_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DATE_KEY
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 3e76371e-c73f-4066-929b-4436c5dd450a
+		summarizeBy: none
+		sourceColumn: DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CALENDAR_MONTH0
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 29399ece-8f42-4474-a622-170e29943c3c
+		summarizeBy: sum
+		sourceColumn: CALENDAR_MONTH0
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: string
+		lineageTag: 2f827000-4ee9-42b9-9976-1d4950f42532
+		summarizeBy: none
+		sourceColumn: Date
+		sortByColumn: CALENDAR_MONTH0
+
+		changedProperty = SortByColumn
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Rvrse Nbr'
+		dataType: int64
+		formatString: 0
+		lineageTag: 9e344310-2336-4711-a104-adc3dafc3816
+		summarizeBy: sum
+		sourceColumn: Month Rvrse Nbr
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date-2661b0dd-e310-4c32-979f-496a2bda8def = m
+		mode: import
+		source =
+				let
+				    Source = Oracle.Database(Oracledatabase, [HierarchicalNavigation=true, Query="select a11.CX_DATE_ID  CX_DATE_ID,#(lf)a11.DATE_VALUE  DATE_KEY_Key,  #(lf)a11.DATE_VALUE  DATE_KEY, #(lf)a11.CALENDAR_MONTH  CALENDAR_MONTH0,#(lf)a11.CALENDAR_MONTH_NAME  CALENDAR_MONTH_NAME, #(lf)a11.MONTH_RVRSE_NBR MONTH_RVRSE_NBR#(lf)from MWPBIRPT.DATE_DIM_V a11", CommandTimeout=#duration(0, 1, 40, 0)]),
+				    #"Renamed Columns" = Table.RenameColumns(Source,{{"CALENDAR_MONTH_NAME", "Date"}, {"MONTH_RVRSE_NBR", "Month Rvrse Nbr"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

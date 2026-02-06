@@ -1,0 +1,1900 @@
+table 'Time Info - Last 10 Years'
+	lineageTag: 2b9f889a-477c-451f-b62b-598a808a41eb
+
+	measure MaxTotalDepthPerWell =
+			
+			MAXX(
+			    SUMMARIZE(
+			       'Time Info - Last 10 Years',
+			        'Time Info - Last 10 Years'[RPT_TOTAL_DEPTH],
+			        "MaxDepth", MAX('Time Info - Last 10 Years'[RPT_TOTAL_DEPTH])
+			    ),
+			    [MaxDepth]
+			)
+		lineageTag: 47f9ce86-5879-47e6-b27c-35d3271cb010
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'OP Hours' = SUM('Time Info - Last 10 Years'[0. Operating Hours])
+		lineageTag: b27488a9-b353-421b-ab3c-94a822ffb625
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Ft/Day = ```
+			[MaxTotalDepthPerWell] / [OP Hours] * 24 
+			```
+		lineageTag: 302e1f71-7cc1-461e-9471-49bdbee30de8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'WellStatus 2' = ```
+			
+			IF(
+			    [Maxtotaldepthperwell] >= 14000, 
+			    "Complete", 
+			    "Incomplete"
+			)
+			```
+		lineageTag: ce07939a-2682-4f82-a4e5-9dfceddb9014
+
+	measure '1.  Total Drilling Days' = SUM('Time Info - Last 10 Years'[0. Drilling Hours])
+		lineageTag: 6fe3cd15-2808-4206-af6e-09171af16d3f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1.  Total Rig Repair Days' = SUM('Time Info - Last 10 Years'[0. Rig Repair Hours]) / 24
+		lineageTag: 19ab2f06-128e-423f-a639-66b4959d126f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total BHA Handle Days' = SUM('Time Info - Last 10 Years'[0. BHA Handle]) / 24
+		lineageTag: 9939da15-0511-487b-8452-1c451ecdc8c0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Cementing Days' = SUM('Time Info - Last 10 Years'[0. Cementing]) / 24
+		lineageTag: 8d06ce65-79ab-49b5-bb43-32488fab5e9f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Circulating Days' = SUM('Time Info - Last 10 Years'[0. Circulating]) / 24
+		lineageTag: 44016e0f-df27-48ee-b3cf-48b3ded0c66f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Code 21 Days' = SUM('Time Info - Last 10 Years'[0. Code 21]) / 24
+		lineageTag: 01e82ae0-aa68-42f1-9a95-c0a7acfcdbec
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Downtime Days' = SUM('Time Info - Last 10 Years'[0. Downtime Hours]) / 24
+		lineageTag: 02d995bb-2ecf-453d-8ee6-fd129b6daaf9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total N/D BOP Days' = SUM('Time Info - Last 10 Years'[0. N/D BOP])/24
+		lineageTag: a645b895-eb89-4c7c-a43d-e4e14fd84e7c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total N/U BOP Days' = SUM('Time Info - Last 10 Years'[0. N/U BOP])/24
+		lineageTag: 806e850b-723d-44f7-ae8f-0cbce32f71c4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Operating Days' = SUM('Time Info - Last 10 Years'[0. Operating Hours]) / 24
+		lineageTag: 02569329-7e61-438d-815b-07275d82e555
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total P/U L/D Days' = SUM('Time Info - Last 10 Years'[0. P/U, L/D])/24
+		lineageTag: 3108645c-3333-4460-b2f5-7950b0277824
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total R/U Casing Days' = SUM('Time Info - Last 10 Years'[0. R/U Casing])/24
+		lineageTag: 61144b1e-7b3f-4fc7-99a1-94e7e17831c1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Run Casing Days' = SUM('Time Info - Last 10 Years'[0. Run Casing])/24
+		lineageTag: 7afb590f-c9c7-4f54-9dc5-02e86f826d8d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Skid Days' = SUM('Time Info - Last 10 Years'[0. SKID])/24
+		lineageTag: c82ea665-51b4-4ce1-877d-2b54f211f4ae
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Test BOP Days' = SUM('Time Info - Last 10 Years'[0.  Test BOP])/24
+		lineageTag: b43d60f0-fb20-478d-b782-e1b97a7f42f8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total Tripping Days' = SUM('Time Info - Last 10 Years'[0. Tripping])/24
+		lineageTag: 5443e8f0-269c-46cc-bcfa-02495261246d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total BOP Days' = ```
+			
+			SUMX(
+			    'Time Info - Last 10 Years', 
+			    'Time Info - Last 10 Years'[0. N/U BOP] + 'Time Info - Last 10 Years'[0. N/D BOP] + 'Time Info - Last 10 Years'[0.  Test BOP]
+			) / 24
+			```
+		lineageTag: 1b60a7b8-c88a-4186-8dd4-427418218a94
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Well Count' = DISTINCTCOUNT('Time Info - Last 10 Years'[WELL_ID_NBR])
+		formatString: 0
+		lineageTag: 609171bb-0b9e-4113-9202-43a34225b589
+
+	measure '3. Avg. All Drilling Days Final' =
+			
+			DIVIDE([1.  Total Drilling Days], [Well Count])
+		lineageTag: fe91259f-05fa-42c8-8527-6b91461fe904
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. All - DT RR Days' = ```
+			
+			SUMX(
+			    'Time Info - Last 10 Years', 
+			    'Time Info - Last 10 Years'[1. Total Downtime Days] + 'Time Info - Last 10 Years'[1.  Total Rig Repair Days] 
+			)
+			```
+		lineageTag: 78ba75f9-03ac-457d-abd6-4f90f47afdbe
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. All MISC Days' = ```
+			
+			SUMX(
+			    'Time Info - Last 10 Years', 
+			    'Time Info - Last 10 Years'[1. Total Circulating Days] + 'Time Info - Last 10 Years'[1. Total BOP Days] + 'Time Info - Last 10 Years'[1. Total Code 21 Days]
+			)
+			```
+		lineageTag: 87793f03-1418-4f3d-9268-6f1325c66826
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. All TOTAL CASING Days' = ```
+			
+			SUMX(
+			    'Time Info - Last 10 Years', 
+			    'Time Info - Last 10 Years'[1. Total Run Casing Days] + 'Time Info - Last 10 Years'[1. Total Cementing Days] + 'Time Info - Last 10 Years'[1. Total R/U Casing Days]
+			)
+			```
+		lineageTag: 46270977-2c8b-4396-9b0e-361d9f0cdd18
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. All Tripping Days' = ```
+			
+			SUMX(
+			    'Time Info - Last 10 Years', 
+			    'Time Info - Last 10 Years'[1. Total Tripping Days] + 'Time Info - Last 10 Years'[1. Total BHA Handle Days] + 'Time Info - Last 10 Years'[1. Total P/U L/D Days]
+			)
+			```
+		lineageTag: 4098e583-2b68-471e-8cc2-2c954f8ef32b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. All OTHER Days' = 'Time Info - Last 10 Years'[1. Total Operating Days]-'Time Info - Last 10 Years'[1.  Total Drilling Days]-'Time Info - Last 10 Years'[1. All Tripping Days]-'Time Info - Last 10 Years'[1. All - DT RR Days]-'Time Info - Last 10 Years'[1. All TOTAL CASING Days]-'Time Info - Last 10 Years'[1. All MISC Days]
+		lineageTag: 0fab11d4-c935-4118-b702-80fcf8714735
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '3. Avg. All DT-RR Final' =
+			
+			DIVIDE([1. All - DT RR Days], [Well Count])
+		lineageTag: a329b178-d9c6-4e11-98f1-3e7468ffd32e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '3. Avg. All Misc Days Final' =
+			
+			DIVIDE('Time Info - Last 10 Years'[1. All MISC Days],[Well Count])
+		lineageTag: 7e329858-7492-43cd-bb5c-1d921dcfe1f4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '3. Avg. All Total Casing Days' =
+			
+			DIVIDE([1. All TOTAL CASING Days],[Well Count])
+		lineageTag: 553c351d-c101-4c60-ad53-7bef05c7a64c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '3. Avg. All Tripping Days' =
+			
+			Divide('Time Info - Last 10 Years'[1. All Tripping Days],[Well Count])
+		lineageTag: fced7757-2bc0-46e5-bfea-83d478d266eb
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '3. Avg. OP Days Final' = ```
+			
+			 'Time Info - Last 10 Years'[1. Total Operating Days]/[Well Count]
+			```
+		formatString: 0.0
+		lineageTag: f5c3b5c9-5fcd-4f40-8b95-0ed7f7069a6b
+
+	measure '3. Avg. Total Other Days Final' = ```
+			
+			 'Time Info - Last 10 Years'[3. Avg. OP Days Final] 
+			    - (
+			        'Time Info - Last 10 Years'[3. Avg. All Drilling Days Final]
+			        + 'Time Info - Last 10 Years'[3. Avg. All Tripping Days] 
+			        + 'Time Info - Last 10 Years'[3. Avg. All DT-RR Final] 
+			        + 'Time Info - Last 10 Years'[3. Avg. All Misc Days Final] 
+			        + 'Time Info - Last 10 Years'[3. Avg. All Total Casing Days]
+			    ) 
+			```
+		lineageTag: 40748eab-d4ac-40d4-9d1e-6acd5396ad8c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure SumTotalDTTime = SUM('Time Info - Last 10 Years'[0. Downtime Hours])
+		lineageTag: 3722c1e5-e934-481d-b1f1-273ddd03927e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1.  Total FT/Day Test 1' = DIVIDE([MaxTotalDepthPerWell],24)
+		lineageTag: d2a4af73-8dab-4499-90e4-abb76014815c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1.  Total FT/Day Test 2' = DIVIDE([1.  Total FT/Day Test 1],[Well Count])
+		lineageTag: 8d87b3fd-c42e-4900-a064-cfe295bf0656
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1. Total DT Hours' = Sum('Time Info - Last 10 Years'[0. Downtime Hours])
+		lineageTag: b7afe79e-899f-476c-9922-a1a80f331355
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Time Info DT%' = DIVIDE('Time Info - Last 10 Years'[1. Total DT Hours], 'Time Info - Last 10 Years'[1. Total Op Hours])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 8f30a988-766e-448a-af15-516b13440ae2
+
+	measure '1. Total Op Hours' = SUM('Time Info - Last 10 Years'[0. Operating Hours])
+		lineageTag: a017c92a-89d4-41eb-9d03-2cf884243bd0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure SumMaxDepthsAllWells = ```
+			
+			SUMX(
+			    SUMMARIZE(
+			        'Time Info - Last 10 Years',
+			        'Time Info - Last 10 Years'[WELL_ID_NBR],  // Replace with your well identifier column
+			        "MaxDepth", MAX('Time Info - Last 10 Years'[RPT_TOTAL_DEPTH])
+			    ),
+			    [MaxDepth]
+			)
+			
+			```
+		lineageTag: b35b7933-dbcb-47bb-8d35-baa7fbc81229
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Ft/Day 2' = ```
+			[SumMaxDepthsAllWells] / [OP Hours] * 24 
+			```
+		lineageTag: 02acb2e1-88ab-42f8-a6dd-89231a9398f8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Avg. Depth' =
+			
+			AVERAGEX(
+			    SUMMARIZE(
+			        'Time Info - Last 10 Years',
+			        'Time Info - Last 10 Years'[WELL_ID_NBR],  // Replace with your well identifier column
+			        "MaxDepth", MAX('Time Info - Last 10 Years'[RPT_TOTAL_DEPTH])
+			    ),
+			    [MaxDepth]
+			)
+		lineageTag: 5e2fbbde-a120-477e-bc7d-6c9588717be8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CONT_NME
+		dataType: string
+		lineageTag: ebcde45f-cbe6-4266-91c6-c32ace7ec571
+		summarizeBy: none
+		sourceColumn: CONT_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPER_NME
+		dataType: string
+		lineageTag: 50280c12-8122-4c41-a8ed-9e010b5c4d41
+		summarizeBy: none
+		sourceColumn: OPER_NME
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"OPER_NME (EOG WTX QPR)","ObjectType":4},"LinkType":"UsedInGroup"},{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"OPER_NME (groups)","ObjectType":4},"LinkType":"UsedInGroup"},{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"OPER_NME (1876 QPR)","ObjectType":4},"LinkType":"UsedInGroup"},{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"OPER_NME (BPX Comparison)","ObjectType":4},"LinkType":"UsedInGroup"},{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"OPER_NME (Jane OP Comparison))","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column DISTRICT_DESC
+		dataType: string
+		lineageTag: 1c2258f0-aef0-4614-9793-0d84667766e2
+		summarizeBy: none
+		sourceColumn: DISTRICT_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"DISTRICT_DESC (groups)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column RIG_NBR_NME
+		dataType: string
+		lineageTag: 0436ee85-2276-4173-a261-11b84e299ce7
+		summarizeBy: none
+		sourceColumn: RIG_NBR_NME
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"RIG_NBR_NME (HUNT QPR)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column RPT_DATE
+		dataType: dateTime
+		formatString: yyyy-mm
+		lineageTag: e938d34d-e331-46c6-9ee8-6a165756315f
+		summarizeBy: none
+		sourceColumn: RPT_DATE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column TIME_FROM
+		dataType: string
+		lineageTag: bb307974-fae2-4958-8d6f-81c138e766b6
+		summarizeBy: none
+		sourceColumn: TIME_FROM
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIME_TO
+		dataType: string
+		lineageTag: 017251e5-45c8-480f-8ad4-3b362c63ac8b
+		summarizeBy: none
+		sourceColumn: TIME_TO
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOUR_NBR
+		dataType: int64
+		formatString: 0
+		lineageTag: 34ae76db-d772-4465-bd27-cb23ce28b98e
+		summarizeBy: sum
+		sourceColumn: TOUR_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIME_CDE
+		dataType: string
+		lineageTag: 985e9844-a4e4-44b1-bfd9-b30f35ecd016
+		summarizeBy: none
+		sourceColumn: TIME_CDE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"TIME_CDE (CLASSIFICATION)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column TIME_DESC
+		dataType: string
+		lineageTag: d9681234-82a0-4c14-8aca-08e35f6e2528
+		summarizeBy: none
+		sourceColumn: TIME_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_ID_NBR
+		dataType: string
+		lineageTag: b2f74b39-f56f-47e1-ac6f-e1bf977c27c3
+		summarizeBy: none
+		sourceColumn: WELL_ID_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIME_TOTAL_HRS
+		dataType: double
+		lineageTag: 21f590bf-cdb1-4279-997f-4572f3618fa3
+		summarizeBy: sum
+		sourceColumn: TIME_TOTAL_HRS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RPT_TOTAL_DEPTH
+		dataType: double
+		lineageTag: de05803c-13ca-416d-b435-68870dbb4538
+		summarizeBy: sum
+		sourceColumn: RPT_TOTAL_DEPTH
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'DISTRICT_DESC (groups)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[DISTRICT_DESC]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[DISTRICT_DESC] IN {"E. TEXASN. LOUISIANA",
+					"EAST TEXAS"},
+				"EAST TEXAS",
+				'Time Info - Last 10 Years'[DISTRICT_DESC] IN {"NORTH DAKOTA"},
+				"NORTH DAKOTA",
+				'Time Info - Last 10 Years'[DISTRICT_DESC] IN {"238",
+					"NORTH EAST",
+					"NORTHEAST"},
+				"NORTHEAST",
+				'Time Info - Last 10 Years'[DISTRICT_DESC] IN {"SOUTH TEXAS"},
+				"SOUTH TEXAS",
+				'Time Info - Last 10 Years'[DISTRICT_DESC] IN {"WEST TEXAS"},
+				"WEST TEXAS",
+				'Time Info - Last 10 Years'[DISTRICT_DESC] IN {"WYOMING"},
+				"WYOMING",
+				"Other"
+			)
+		lineageTag: 7200a1aa-f625-45d1-8d38-c4a01788b271
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "DISTRICT_DESC"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"DISTRICT_DESC"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"EAST TEXAS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"DISTRICT_DESC"}}],"Values":[[{"Literal":{"Value":"'E. TEXASN. LOUISIANA'"}}],[{"Literal":{"Value":"'EAST TEXAS'"}}]]}}},{"DisplayName":"NORTH DAKOTA","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"DISTRICT_DESC"}}],"Values":[[{"Literal":{"Value":"'NORTH DAKOTA'"}}]]}}},{"DisplayName":"NORTHEAST","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"DISTRICT_DESC"}}],"Values":[[{"Literal":{"Value":"'238'"}}],[{"Literal":{"Value":"'NORTH EAST'"}}],[{"Literal":{"Value":"'NORTHEAST'"}}]]}}},{"DisplayName":"SOUTH TEXAS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"DISTRICT_DESC"}}],"Values":[[{"Literal":{"Value":"'SOUTH TEXAS'"}}]]}}},{"DisplayName":"WEST TEXAS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"DISTRICT_DESC"}}],"Values":[[{"Literal":{"Value":"'WEST TEXAS'"}}]]}}},{"DisplayName":"WYOMING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"DISTRICT_DESC"}}],"Values":[[{"Literal":{"Value":"'WYOMING'"}}]]}}},{"DisplayName":"Other"}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column WellStatus = ```
+			
+			IF(
+			    [Maxtotaldepthperwell] >= 14000, 
+			    "Complete", 
+			    "Incomplete"
+			)
+			```
+		lineageTag: 2cdf6353-16a2-4c69-8ba3-9cd2d5caa158
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column '0.  Test BOP' = ```
+			
+			IF(
+			    'Time Info - Last 10 Years'[TIME_CDE] = "15.A",
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			) 
+			```
+		lineageTag: 7faa1c51-d488-4c0f-a966-55b78113621d
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Operating Hours' =
+			
+			IF(
+			    MID('Time Info - Last 10 Years'[TIME_CDE], 1, 2) <> "1.",
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: 1f781f7c-0926-4047-80a1-333fb5321899
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Latest_RPT_DATE =
+			
+			CALCULATE(
+			    MAX('Time Info - Last 10 Years'[RPT_DATE]),
+			    ALLEXCEPT('Time Info - Last 10 Years', 'Time Info - Last 10 Years'[WELL_ID_NBR])
+			)
+		formatString: Short Date
+		lineageTag: ea19fb72-3186-44e4-934e-1547db0278ca
+		summarizeBy: none
+
+		variation Variation
+			isDefault
+			relationship: c71881ce-9aac-4a59-9dfb-66ca146fa1ae
+			defaultHierarchy: LocalDateTable_8348181c-eb9a-4bf9-9726-fe7828b8a4ab.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"Latest_RPT_DATE (groups) 2","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column '0. BHA Handle' =
+			
+			IF(
+			    OR(
+			        'Time Info - Last 10 Years'[TIME_CDE] = "6.C",
+			        'Time Info - Last 10 Years'[TIME_CDE] = "6.D"
+			    ),
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: 38f07b50-f997-4a83-9078-b22bb3534721
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Cementing' =
+			
+			IF(OR('Time Info - Last 10 Years'[TIME_CDE] = "12.C",'Time Info - Last 10 Years'[TIME_CDE] = "13.A"),'Time Info - Last 10 Years'[TIME_TOTAL_HRS],0)
+		lineageTag: 72a69d57-ec4f-4ca5-9a37-663ef7ca961d
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Circulating' =
+			
+			IF(
+			    MID('Time Info - Last 10 Years'[TIME_CDE], 1, 2) = "5.",
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: a36a7468-9896-4360-82ca-78a715971b9a
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Code 21' =
+			
+			IF(
+			    MID('Time Info - Last 10 Years'[TIME_CDE], 1, 2) = "21",
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: 06f1ec1b-bf16-479c-8d21-bd70327d9d28
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Downtime Hours' =
+			
+			IF(
+			    MID('Time Info - Last 10 Years'[TIME_CDE], 1, 2) = "8.",
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: d9171d67-43e5-49fc-add9-05d83ebf2fe4
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Drilling Hours' = (IF(MID('Time Info - Last 10 Years'[TIME_CDE], 1, 2) = "2.",'Time Info - Last 10 Years'[TIME_TOTAL_HRS],0))/24
+		lineageTag: d34fca04-c483-427f-97ee-cba35d6ef73d
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. N/D BOP' = ```
+			
+			IF(
+			    'Time Info - Last 10 Years'[TIME_CDE] = "14.B",
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			) 
+			```
+		lineageTag: d17a17b4-5ac8-4e43-ac34-9bb251400c42
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. N/U BOP' =
+			
+			IF(
+			    OR(
+			        'Time Info - Last 10 Years'[TIME_CDE] = "14.A",
+			        'Time Info - Last 10 Years'[TIME_CDE] = "24.J"
+			    ),
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: 5d53ad28-3e72-4592-bb78-f80d524a76ef
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. P/U, L/D' =
+			
+			IF(
+			    OR(
+			        'Time Info - Last 10 Years'[TIME_CDE] = "6.E",
+			        'Time Info - Last 10 Years'[TIME_CDE] = "6.F"
+			    ),
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: a1454193-83bf-4abc-9ea5-e8ea3e140380
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. R/U Casing' = ```
+			IF('Time Info - Last 10 Years'[TIME_CDE] = "12.A",'Time Info - Last 10 Years'[TIME_TOTAL_HRS],0) 
+			```
+		lineageTag: 76629cd0-fdec-49ec-8f19-ff22106a540e
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Rig Repair Hours' =
+			
+			IF(
+			    MID('Time Info - Last 10 Years'[TIME_CDE], 1, 2) = "7.",
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: cf809c9e-92c0-4c19-aca2-0ddebedc3678
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Run Casing' =
+			
+			IF(
+			    OR(
+			        'Time Info - Last 10 Years'[TIME_CDE] = "12.B",
+			        OR(
+			            'Time Info - Last 10 Years'[TIME_CDE] = "12.P",
+			            OR(
+			                'Time Info - Last 10 Years'[TIME_CDE] = "12.N",
+			                OR(
+			                    'Time Info - Last 10 Years'[TIME_CDE] = "24.G",
+			                    OR(
+			                        'Time Info - Last 10 Years'[TIME_CDE] = "24.F",
+			                        'Time Info - Last 10 Years'[TIME_CDE] = "24.B"
+			                    )
+			                )
+			            )
+			        )
+			    ),
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: 323b6a75-4235-404b-a9f3-adcdf5f15ca4
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. SKID' = ```
+			IF('Time Info - Last 10 Years'[TIME_CDE] = "1.F",'Time Info - Last 10 Years'[TIME_TOTAL_HRS],0) 
+			```
+		lineageTag: 6e4a4db7-6995-452b-a48f-c863ec010821
+		summarizeBy: count
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '0. Tripping' =
+			
+			IF(
+			    OR(
+			        'Time Info - Last 10 Years'[TIME_CDE] = "6.A",
+			        'Time Info - Last 10 Years'[TIME_CDE] = "6.B"
+			    ),
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+		lineageTag: a0e20c72-9c55-49e7-b340-cbe36605cffa
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'OPER_NME (EOG WTX QPR)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[OPER_NME]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"EOG RESOURCES INC"},
+				"EOG RESOURCES INC",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CONOCOPHILLIPS"},
+				"OP A",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"X T O ENERGY INC"},
+				"OP B",
+				'Time Info - Last 10 Years'[OPER_NME]
+			)
+		lineageTag: a6dcb23d-07a9-4814-ac56-038b84ff13c2
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "OPER_NME"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"EOG RESOURCES INC","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'EOG RESOURCES INC'"}}]]}}},{"DisplayName":"OP A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CONOCOPHILLIPS'"}}]]}}},{"DisplayName":"OP B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'X T O ENERGY INC'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column FormattedRptDate = FORMAT([RPT_DATE], "MM/YY")
+		lineageTag: da52b0ad-2aad-42a9-b51a-3ae5618e3d7e
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Time_Code_Description = ```
+			
+			IF(
+			    [TIME_CDE] = "8.A", "8.A - INSTRUMENTATION",
+			    IF(
+			        [TIME_CDE] = "8.B", "8.B - TOP DRIVE",
+			        IF(
+			            [TIME_CDE] = "8.C", "8.C - MUD PUMP",
+			            IF(
+			                [TIME_CDE] = "8.D", "8.D - ENGINES",
+			                IF(
+			                    [TIME_CDE] = "8.E", "8.E - SCR/ELECTRICAL",
+			                    IF(
+			                        [TIME_CDE] = "8.F", "8.F - DRAWWORKS",
+			                        IF(
+			                            [TIME_CDE] = "8.G", "8.G - MUD SYSTEM",
+			                            IF(
+			                                [TIME_CDE] = "8.H", "8.H - BOP/CHOKE",
+			                                IF(
+			                                    [TIME_CDE] = "8.I", "8.I - HOISTING/LIFTING",
+			                                    IF(
+			                                        [TIME_CDE] = "8.J", "8.J - CRANE",
+			                                        IF(
+			                                            [TIME_CDE] = "8.K", "8.K - WAITING ON CREWS",
+			                                            IF(
+			                                                [TIME_CDE] = "8.L", "8.L - HOISTING/LIFTING/CRANE",
+			                                                IF(
+			                                                    [TIME_CDE] = "8.M", 
+			                                                    IF(
+			                                                        SEARCH("OPS/CONTRACT ISSUES", [Time_DESC], 1, 0) > 0, 
+			                                                        "OPS/CONTRACT ISSUES", 
+			                                                        IF(
+			                                                            SEARCH("POWERED WRENCH", [Time_DESC], 1, 0) > 0, 
+			                                                            "POWERED WRENCH",
+			                                                            "8.M - UNKNOWN"
+			                                                        )
+			                                                    ),
+			                                                    IF(
+			                                                        [TIME_CDE] = "8.N", "8.N - POWER GENERATOR",
+			                                                        IF(
+			                                                            [TIME_CDE] = "8.O", "8.O - ELECTRIC MOTOR",
+			                                                            IF(
+			                                                                [TIME_CDE] = "8.P", "8.L/8.P - POWERED CATWALK",
+			                                                                IF(
+			                                                                    [TIME_CDE] = "8.R", 
+			                                                                    IF(
+			                                                                        SEARCH("Tubulars", [Time_DESC], 1, 0) > 0, 
+			                                                                        "8.R - TUBULARS", 
+			                                                                        IF(
+			                                                                            SEARCH("Injector Head", [Time_DESC], 1, 0) > 0, 
+			                                                                            "8.R - INJECTOR HEAD",
+			                                                                            "8.R - UNKNOWN"
+			                                                                        )
+			                                                                    ),
+			                                                                    IF(
+			                                                                        [TIME_CDE] = "8.S", "8.S - TRIPPING",
+			                                                                        IF(
+			                                                                            [TIME_CDE] = "8.T", "8.T - FISHING",
+			                                                                            IF(
+			                                                                                [TIME_CDE] = "8.U", "8.U - STUCK PIPE",
+			                                                                                IF(
+			                                                                                    [TIME_CDE] = "8.V", "8.V - OPERATOR ERROR",
+			                                                                                    IF(
+			                                                                                        [TIME_CDE] = "8.W", "8.W - WAITING ON PARTS",
+			                                                                                        IF(
+			                                                                                            [TIME_CDE] = "8.YY", "8.YY - CASING RUNNING TOOL",
+			                                                                                            IF(
+			                                                                                                [TIME_CDE] = "8.ZZ", "8.ZZ - BOP TESTING",
+			                                                                                                BLANK()
+			                                                                                            )
+			                                                                                        )
+			                                                                                    )
+			                                                                                )
+			                                                                            )
+			                                                                        )
+			                                                                    )
+			                                                                )
+			                                                            )
+			                                                        )
+			                                                    )
+			                                                )
+			                                            )
+			                                        )
+			                                    )
+			                                )
+			                            )
+			                        )
+			                    )
+			                )
+			            )
+			        )
+			    )
+			)
+			
+			```
+		lineageTag: 367e3a2f-9a25-45b4-a713-60533e25099c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latest_RPT_DATE_Overall =
+			
+			MAX('Time Info - Last 10 Years'[RPT_DATE])
+		formatString: General Date
+		lineageTag: 91f0364b-d394-41b6-ad51-1506e1295b92
+		summarizeBy: none
+
+		variation Variation
+			isDefault
+			relationship: 99c41e38-a209-41ec-82dc-f137bebcd3dd
+			defaultHierarchy: LocalDateTable_d901dbd3-a001-457a-a8e0-cd2a6f02403d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Latest_RPT_DATE (groups) 2' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[Latest_RPT_DATE]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[Latest_RPT_DATE] IN {DATE(2024, 1, 1),
+					DATE(2024, 1, 2),
+					DATE(2024, 1, 3),
+					DATE(2024, 1, 4),
+					DATE(2024, 1, 5),
+					DATE(2024, 1, 6),
+					DATE(2024, 1, 7),
+					DATE(2024, 1, 8),
+					DATE(2024, 1, 9),
+					DATE(2024, 1, 10),
+					DATE(2024, 1, 11),
+					DATE(2024, 1, 12),
+					DATE(2024, 1, 13),
+					DATE(2024, 1, 14),
+					DATE(2024, 1, 15),
+					DATE(2024, 1, 16),
+					DATE(2024, 1, 17),
+					DATE(2024, 1, 18),
+					DATE(2024, 1, 19),
+					DATE(2024, 1, 20),
+					DATE(2024, 1, 21),
+					DATE(2024, 1, 22),
+					DATE(2024, 1, 23),
+					DATE(2024, 1, 24),
+					DATE(2024, 1, 25),
+					DATE(2024, 1, 26),
+					DATE(2024, 1, 27),
+					DATE(2024, 1, 28),
+					DATE(2024, 1, 29),
+					DATE(2024, 1, 30),
+					DATE(2024, 1, 31),
+					DATE(2024, 2, 1),
+					DATE(2024, 2, 2),
+					DATE(2024, 2, 3),
+					DATE(2024, 2, 4),
+					DATE(2024, 2, 5),
+					DATE(2024, 2, 6),
+					DATE(2024, 2, 7),
+					DATE(2024, 2, 8),
+					DATE(2024, 2, 9),
+					DATE(2024, 2, 10),
+					DATE(2024, 2, 11),
+					DATE(2024, 2, 12),
+					DATE(2024, 2, 13),
+					DATE(2024, 2, 14),
+					DATE(2024, 2, 15),
+					DATE(2024, 2, 16),
+					DATE(2024, 2, 17),
+					DATE(2024, 2, 18),
+					DATE(2024, 2, 19),
+					DATE(2024, 2, 20),
+					DATE(2024, 2, 21),
+					DATE(2024, 2, 22),
+					DATE(2024, 2, 23),
+					DATE(2024, 2, 24),
+					DATE(2024, 2, 25),
+					DATE(2024, 2, 26),
+					DATE(2024, 2, 27),
+					DATE(2024, 2, 28),
+					DATE(2024, 2, 29),
+					DATE(2024, 3, 1),
+					DATE(2024, 3, 2),
+					DATE(2024, 3, 3),
+					DATE(2024, 3, 4),
+					DATE(2024, 3, 5),
+					DATE(2024, 3, 6),
+					DATE(2024, 3, 7),
+					DATE(2024, 3, 8),
+					DATE(2024, 3, 9),
+					DATE(2024, 3, 10),
+					DATE(2024, 3, 11),
+					DATE(2024, 3, 12),
+					DATE(2024, 3, 13),
+					DATE(2024, 3, 14),
+					DATE(2024, 3, 15),
+					DATE(2024, 3, 16),
+					DATE(2024, 3, 17),
+					DATE(2024, 3, 18),
+					DATE(2024, 3, 19),
+					DATE(2024, 3, 20),
+					DATE(2024, 3, 21),
+					DATE(2024, 3, 22),
+					DATE(2024, 3, 23),
+					DATE(2024, 3, 24),
+					DATE(2024, 3, 25),
+					DATE(2024, 3, 26),
+					DATE(2024, 3, 27),
+					DATE(2024, 3, 28),
+					DATE(2024, 3, 29),
+					DATE(2024, 3, 30),
+					DATE(2024, 3, 31)},
+				"Q1-24",
+				'Time Info - Last 10 Years'[Latest_RPT_DATE] IN {DATE(2024, 4, 1),
+					DATE(2024, 4, 2),
+					DATE(2024, 4, 3),
+					DATE(2024, 4, 4),
+					DATE(2024, 4, 5),
+					DATE(2024, 4, 6),
+					DATE(2024, 4, 7),
+					DATE(2024, 4, 8),
+					DATE(2024, 4, 9),
+					DATE(2024, 4, 10),
+					DATE(2024, 4, 11),
+					DATE(2024, 4, 12),
+					DATE(2024, 4, 13),
+					DATE(2024, 4, 14),
+					DATE(2024, 4, 15),
+					DATE(2024, 4, 16),
+					DATE(2024, 4, 17),
+					DATE(2024, 4, 18),
+					DATE(2024, 4, 19),
+					DATE(2024, 4, 20),
+					DATE(2024, 4, 21),
+					DATE(2024, 4, 22),
+					DATE(2024, 4, 23),
+					DATE(2024, 4, 24),
+					DATE(2024, 4, 25),
+					DATE(2024, 4, 26),
+					DATE(2024, 4, 27),
+					DATE(2024, 4, 28),
+					DATE(2024, 4, 29),
+					DATE(2024, 4, 30),
+					DATE(2024, 5, 1),
+					DATE(2024, 5, 2),
+					DATE(2024, 5, 3),
+					DATE(2024, 5, 4),
+					DATE(2024, 5, 5),
+					DATE(2024, 5, 6),
+					DATE(2024, 5, 7),
+					DATE(2024, 5, 8),
+					DATE(2024, 5, 9),
+					DATE(2024, 5, 10),
+					DATE(2024, 5, 11),
+					DATE(2024, 5, 12),
+					DATE(2024, 5, 13),
+					DATE(2024, 5, 14),
+					DATE(2024, 5, 15),
+					DATE(2024, 5, 16),
+					DATE(2024, 5, 17),
+					DATE(2024, 5, 18),
+					DATE(2024, 5, 19),
+					DATE(2024, 5, 20),
+					DATE(2024, 5, 21),
+					DATE(2024, 5, 22),
+					DATE(2024, 5, 23),
+					DATE(2024, 5, 24),
+					DATE(2024, 5, 25),
+					DATE(2024, 5, 26),
+					DATE(2024, 5, 27),
+					DATE(2024, 5, 28),
+					DATE(2024, 5, 29),
+					DATE(2024, 5, 30),
+					DATE(2024, 5, 31),
+					DATE(2024, 6, 1),
+					DATE(2024, 6, 2),
+					DATE(2024, 6, 3),
+					DATE(2024, 6, 4),
+					DATE(2024, 6, 5),
+					DATE(2024, 6, 6),
+					DATE(2024, 6, 7),
+					DATE(2024, 6, 8),
+					DATE(2024, 6, 9),
+					DATE(2024, 6, 10),
+					DATE(2024, 6, 11),
+					DATE(2024, 6, 12),
+					DATE(2024, 6, 13),
+					DATE(2024, 6, 14),
+					DATE(2024, 6, 15),
+					DATE(2024, 6, 16),
+					DATE(2024, 6, 17),
+					DATE(2024, 6, 18),
+					DATE(2024, 6, 19),
+					DATE(2024, 6, 20),
+					DATE(2024, 6, 21),
+					DATE(2024, 6, 22),
+					DATE(2024, 6, 23),
+					DATE(2024, 6, 24),
+					DATE(2024, 6, 25),
+					DATE(2024, 6, 26),
+					DATE(2024, 6, 27),
+					DATE(2024, 6, 28),
+					DATE(2024, 6, 29),
+					DATE(2024, 6, 30),
+					DATE(2024, 7, 1),
+					DATE(2024, 7, 2),
+					DATE(2024, 7, 3),
+					DATE(2024, 7, 4),
+					DATE(2024, 7, 5),
+					DATE(2024, 7, 6),
+					DATE(2024, 7, 7),
+					DATE(2024, 7, 8),
+					DATE(2024, 7, 9),
+					DATE(2024, 7, 10),
+					DATE(2024, 7, 11),
+					DATE(2024, 7, 12),
+					DATE(2024, 7, 13),
+					DATE(2024, 7, 14),
+					DATE(2024, 7, 15),
+					DATE(2024, 7, 16),
+					DATE(2024, 7, 17),
+					DATE(2024, 7, 18),
+					DATE(2024, 7, 19),
+					DATE(2024, 7, 20),
+					DATE(2024, 7, 21),
+					DATE(2024, 7, 22),
+					DATE(2024, 7, 23),
+					DATE(2024, 7, 24),
+					DATE(2024, 7, 25),
+					DATE(2024, 7, 26),
+					DATE(2024, 7, 27),
+					DATE(2024, 7, 28),
+					DATE(2024, 7, 29),
+					DATE(2024, 7, 30),
+					DATE(2024, 7, 31),
+					DATE(2024, 8, 1),
+					DATE(2024, 8, 2),
+					DATE(2024, 8, 3),
+					DATE(2024, 8, 4),
+					DATE(2024, 8, 5),
+					DATE(2024, 8, 6),
+					DATE(2024, 8, 7),
+					DATE(2024, 8, 8),
+					DATE(2024, 8, 9),
+					DATE(2024, 8, 10),
+					DATE(2024, 8, 11),
+					DATE(2024, 8, 12),
+					DATE(2024, 8, 13),
+					DATE(2024, 8, 14),
+					DATE(2024, 8, 15),
+					DATE(2024, 8, 16),
+					DATE(2024, 8, 17),
+					DATE(2024, 8, 18),
+					DATE(2024, 8, 19),
+					DATE(2024, 8, 20),
+					DATE(2024, 8, 21),
+					DATE(2024, 8, 22),
+					DATE(2024, 8, 23),
+					DATE(2024, 8, 24),
+					DATE(2024, 8, 25),
+					DATE(2024, 8, 26),
+					DATE(2024, 8, 27)},
+				"Q2-24 + July & Aug",
+				"Other"
+			)
+		formatString: Short Date
+		lineageTag: fd2ee18f-0af7-4d11-999c-78817544ed21
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "Latest_RPT_DATE"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Latest_RPT_DATE"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"Q1-24","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Latest_RPT_DATE"}}],"Values":[[{"Literal":{"Value":"datetime'2024-01-01T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-02T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-03T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-04T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-05T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-06T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-07T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-08T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-09T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-10T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-11T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-12T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-13T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-14T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-15T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-16T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-17T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-18T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-19T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-20T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-21T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-22T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-23T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-24T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-25T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-26T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-27T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-28T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-29T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-30T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-01-31T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-01T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-02T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-03T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-04T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-05T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-06T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-07T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-08T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-09T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-10T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-11T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-12T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-13T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-14T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-15T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-16T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-17T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-18T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-19T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-20T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-21T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-22T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-23T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-24T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-25T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-26T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-27T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-28T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-02-29T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-01T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-02T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-03T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-04T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-05T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-06T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-07T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-08T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-09T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-10T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-11T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-12T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-13T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-14T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-15T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-16T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-17T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-18T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-19T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-20T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-21T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-22T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-23T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-24T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-25T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-26T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-27T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-28T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-29T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-30T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-03-31T00:00:00'"}}]]}}},{"DisplayName":"Q2-24 + July & Aug","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Latest_RPT_DATE"}}],"Values":[[{"Literal":{"Value":"datetime'2024-04-01T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-02T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-03T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-04T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-05T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-06T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-07T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-08T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-09T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-10T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-11T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-12T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-13T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-14T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-15T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-16T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-17T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-18T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-19T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-20T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-21T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-22T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-23T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-24T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-25T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-26T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-27T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-28T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-29T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-04-30T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-01T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-02T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-03T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-04T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-05T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-06T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-07T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-08T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-09T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-10T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-11T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-12T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-13T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-14T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-15T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-16T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-17T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-18T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-19T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-20T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-21T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-22T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-23T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-24T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-25T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-26T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-27T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-28T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-29T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-30T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-05-31T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-01T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-02T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-03T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-04T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-05T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-06T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-07T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-08T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-09T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-10T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-11T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-12T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-13T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-14T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-15T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-16T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-17T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-18T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-19T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-20T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-21T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-22T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-23T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-24T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-25T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-26T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-27T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-28T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-29T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-06-30T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-01T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-02T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-03T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-04T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-05T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-06T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-07T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-08T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-09T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-10T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-11T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-12T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-13T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-14T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-15T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-16T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-17T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-18T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-19T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-20T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-21T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-22T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-23T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-24T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-25T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-26T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-27T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-28T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-29T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-30T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-07-31T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-01T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-02T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-03T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-04T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-05T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-06T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-07T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-08T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-09T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-10T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-11T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-12T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-13T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-14T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-15T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-16T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-17T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-18T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-19T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-20T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-21T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-22T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-23T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-24T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-25T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-26T00:00:00'"}}],[{"Literal":{"Value":"datetime'2024-08-27T00:00:00'"}}]]}}},{"DisplayName":"Other"}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RIG_NBR_NME (HUNT QPR)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[RIG_NBR_NME]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[RIG_NBR_NME] IN {"B23"},
+				"OP A",
+				'Time Info - Last 10 Years'[RIG_NBR_NME] IN {"B18"},
+				"OP B",
+				'Time Info - Last 10 Years'[RIG_NBR_NME] IN {"B26"},
+				"OP C",
+				'Time Info - Last 10 Years'[RIG_NBR_NME]
+			)
+		lineageTag: 45c2d8f3-2734-4320-81a9-3284250bb6fe
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "RIG_NBR_NME"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"RIG_NBR_NME"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"OP A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"RIG_NBR_NME"}}],"Values":[[{"Literal":{"Value":"'B23'"}}]]}}},{"DisplayName":"OP B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"RIG_NBR_NME"}}],"Values":[[{"Literal":{"Value":"'B18'"}}]]}}},{"DisplayName":"OP C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"RIG_NBR_NME"}}],"Values":[[{"Literal":{"Value":"'B26'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'OPER_NME (groups)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[OPER_NME]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"OASIS PETROLEUM NORTH AMERICA LLC"},
+				"Chord",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"KRAKEN OPERATING LLC"},
+				"OP A",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"HESS CORPORATION"},
+				"OP B",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"SILVER HILL ENERGY OPERATING",
+					"SILVER HILL ENERGY OPERATING LLC"},
+				"OP C",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"GRAYSON MILL OPERATING LLC"},
+				"OP D",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"SLAWSON EXPLORATION COMPANY"},
+				"OP E",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"ROCKPORT ENERGY SOLUTIONS LLC"},
+				"OP F",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CONOCOPHILLIPS"},
+				"OP G",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"HUNT OIL COMPANY"},
+				"OP H",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CONTINENTAL RESOURCES INC"},
+				"OP I",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"PRIMA EXPLORATION"},
+				"OP J",
+				'Time Info - Last 10 Years'[OPER_NME]
+			)
+		lineageTag: 1493ca23-ba92-43d1-af0f-8ac744c8620b
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "OPER_NME"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"Chord","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'OASIS PETROLEUM NORTH AMERICA LLC'"}}]]}}},{"DisplayName":"OP A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'KRAKEN OPERATING LLC'"}}]]}}},{"DisplayName":"OP B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'HESS CORPORATION'"}}]]}}},{"DisplayName":"OP C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'SILVER HILL ENERGY OPERATING'"}}],[{"Literal":{"Value":"'SILVER HILL ENERGY OPERATING LLC'"}}]]}}},{"DisplayName":"OP D","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'GRAYSON MILL OPERATING LLC'"}}]]}}},{"DisplayName":"OP E","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'SLAWSON EXPLORATION COMPANY'"}}]]}}},{"DisplayName":"OP F","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'ROCKPORT ENERGY SOLUTIONS LLC'"}}]]}}},{"DisplayName":"OP G","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CONOCOPHILLIPS'"}}]]}}},{"DisplayName":"OP H","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'HUNT OIL COMPANY'"}}]]}}},{"DisplayName":"OP I","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CONTINENTAL RESOURCES INC'"}}]]}}},{"DisplayName":"OP J","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'PRIMA EXPLORATION'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'TIME_CDE (CLASSIFICATION)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[TIME_CDE]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.A"},
+				"8.A - INSTRUMENTATION",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.B"},
+				"8.B - TOP DRIVE",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.C"},
+				"8.C - MUD PUMP",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.D"},
+				"8.D - ENGINES",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.E"},
+				"8.E - SCR/ELECTRICAL",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.F"},
+				"8.F - DRAWWORKS",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.G"},
+				"8.G - MUD SYSTEM",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.H"},
+				"8.H - BOP/CHOKE",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.I"},
+				"8.I - HOISTING/LIFTING",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.J"},
+				"8.J - CRANE",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.K"},
+				"8.K - WAITING ON CREWS",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.L"},
+				"8.L - HOISTING/LIFTING/CRANE",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.M"},
+				"8.M - OPS/CONTRACT ISSUES & POWERED WRENCH",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.N"},
+				"8.N - POWER GENERATOR",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.O"},
+				"8.O - ELECTRIC MOTOR",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.P"},
+				"8.P - POWERED CATWALK",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.Q"},
+				"8.Q",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.R"},
+				"8.R - INJECTOR HEAD & TUBULARS",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.S"},
+				"8.S - TRIPPING",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.T"},
+				"8.T - FISHING",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.U"},
+				"8.U - STUCK PIPE",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.V"},
+				"8.V - OPERATOR ERROR",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.W"},
+				"8.W - WAITING ON PARTS",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.YY"},
+				"8.YY - CASING RUNNING TOOL",
+				'Time Info - Last 10 Years'[TIME_CDE] IN {"8.ZZ"},
+				"8.ZZ - BOP TESTING",
+				'Time Info - Last 10 Years'[TIME_CDE]
+			)
+		lineageTag: 2d2fd8d9-81eb-44d9-b5f0-f3861438f01a
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "TIME_CDE"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"8.A - INSTRUMENTATION","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.A'"}}]]}}},{"DisplayName":"8.B - TOP DRIVE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.B'"}}]]}}},{"DisplayName":"8.C - MUD PUMP","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.C'"}}]]}}},{"DisplayName":"8.D - ENGINES","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.D'"}}]]}}},{"DisplayName":"8.E - SCR/ELECTRICAL","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.E'"}}]]}}},{"DisplayName":"8.F - DRAWWORKS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.F'"}}]]}}},{"DisplayName":"8.G - MUD SYSTEM","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.G'"}}]]}}},{"DisplayName":"8.H - BOP/CHOKE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.H'"}}]]}}},{"DisplayName":"8.I - HOISTING/LIFTING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.I'"}}]]}}},{"DisplayName":"8.J - CRANE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.J'"}}]]}}},{"DisplayName":"8.K - WAITING ON CREWS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.K'"}}]]}}},{"DisplayName":"8.L - HOISTING/LIFTING/CRANE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.L'"}}]]}}},{"DisplayName":"8.M - OPS/CONTRACT ISSUES & POWERED WRENCH","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.M'"}}]]}}},{"DisplayName":"8.N - POWER GENERATOR","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.N'"}}]]}}},{"DisplayName":"8.O - ELECTRIC MOTOR","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.O'"}}]]}}},{"DisplayName":"8.P - POWERED CATWALK","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.P'"}}]]}}},{"DisplayName":"8.Q","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.Q'"}}]]}}},{"DisplayName":"8.R - INJECTOR HEAD & TUBULARS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.R'"}}]]}}},{"DisplayName":"8.S - TRIPPING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.S'"}}]]}}},{"DisplayName":"8.T - FISHING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.T'"}}]]}}},{"DisplayName":"8.U - STUCK PIPE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.U'"}}]]}}},{"DisplayName":"8.V - OPERATOR ERROR","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.V'"}}]]}}},{"DisplayName":"8.W - WAITING ON PARTS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.W'"}}]]}}},{"DisplayName":"8.YY - CASING RUNNING TOOL","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.YY'"}}]]}}},{"DisplayName":"8.ZZ - BOP TESTING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"TIME_CDE"}}],"Values":[[{"Literal":{"Value":"'8.ZZ'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operating Hours MyCoE' = ```
+			
+			IF(
+			    NOT(
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.0" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.01" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.02" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.03" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.04" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.05" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.06" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.07" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.08" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.09" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.1" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.10" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.11" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.A" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.AA" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.AB" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.AC" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.AD" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.AE" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.AF" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.AG" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.AH" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.B" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.C" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.D" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.E" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.F" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.G" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.H" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.I" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.J" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.K" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.L" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.M" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.N" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.O" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.P" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.Q" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.R" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.S" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.T" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.U" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.V" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.W" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.X" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.Y" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "1.Z" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "22.0" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "22.A" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "22.B" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "22.C" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "22.D" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "22.E" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "22.F" ||
+			        MID('Time Info - Last 10 Years'[TIME_CDE], 1, 3) = "22.G"
+			    ),
+			    'Time Info - Last 10 Years'[TIME_TOTAL_HRS],
+			    0
+			)
+			
+			```
+		lineageTag: 8b8531cf-6c6c-455d-b92a-9e342ea535d4
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'OPER_NME (1876 QPR)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[OPER_NME]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"1876 RESOURCES LLC"},
+				"1876 RESOURCES LLC",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"GUNNISON ENERGY LLC"},
+				"OP A",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"HILCORP ENERGY COMPANY"},
+				"OP B",
+				'Time Info - Last 10 Years'[OPER_NME]
+			)
+		lineageTag: 43c9a66a-a59d-4f9a-9788-ae5c1e179e76
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "OPER_NME"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"1876 RESOURCES LLC","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'1876 RESOURCES LLC'"}}]]}}},{"DisplayName":"OP A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'GUNNISON ENERGY LLC'"}}]]}}},{"DisplayName":"OP B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'HILCORP ENERGY COMPANY'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'OPER_NME (BPX Comparison)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[OPER_NME]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"BPX PRODUCTION OBO BPX OPERATING CO"},
+				"BPX",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CONOCOPHILLIPS"},
+				"OP A",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"TITUS OIL AND GAS PRODUCTION LLC"},
+				"OP B",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"DIAMONDBACK E & P LLC",
+					"ENDEAVOR ENERGY RES LP"},
+				"OP C",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"X T O ENERGY INC"},
+				"OP D",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CONTINENTAL RESOURCES INC"},
+				"OP E",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"APACHE CORPORATION",
+					"CALLON PETROLEUM OPERATING CO"},
+				"OP F",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CIVITAS PERMIAN OPERATING LLC"},
+				"OP G",
+				'Time Info - Last 10 Years'[OPER_NME]
+			)
+		lineageTag: d53d3ac7-4d6c-451b-9fd2-46d5929d90c7
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "OPER_NME"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"BPX","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'BPX PRODUCTION OBO BPX OPERATING CO'"}}]]}}},{"DisplayName":"OP A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CONOCOPHILLIPS'"}}]]}}},{"DisplayName":"OP B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'TITUS OIL AND GAS PRODUCTION LLC'"}}]]}}},{"DisplayName":"OP C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'DIAMONDBACK E & P LLC'"}}],[{"Literal":{"Value":"'ENDEAVOR ENERGY RES LP'"}}]]}}},{"DisplayName":"OP D","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'X T O ENERGY INC'"}}]]}}},{"DisplayName":"OP E","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CONTINENTAL RESOURCES INC'"}}]]}}},{"DisplayName":"OP F","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'APACHE CORPORATION'"}}],[{"Literal":{"Value":"'CALLON PETROLEUM OPERATING CO'"}}]]}}},{"DisplayName":"OP G","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CIVITAS PERMIAN OPERATING LLC'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'OPER_NME (Jane OP Comparison))' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[OPER_NME]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CONOCOPHILLIPS"},
+				"COP",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"MARATHON OIL EF LLC"},
+				"Marathon",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"BPX PRODUCTION OBO BPX OPERATING CO"},
+				"OP A",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"ROSEWOOD RESOURCES INC",
+					"ROSEWOOD RESOURCES INC."},
+				"OP A2",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"TITUS OIL AND GAS PRODUCTION LLC"},
+				"OP B",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"LEWIS PETRO PROPERTIES INC"},
+				"OP B2",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"DIAMONDBACK E & P LLC",
+					"ENDEAVOR ENERGY RES LP"},
+				"OP C",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"BLACKBRUSH OIL & GAS LLC"},
+				"OP C2",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"X T O ENERGY INC"},
+				"OP D",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"KIMMERIDGE TEXAS GAS LLC"},
+				"OP D2",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CONTINENTAL RESOURCES INC"},
+				"OP E",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"RIDGEMAR EAGLE FORD LLC"},
+				"OP E2",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"APACHE CORPORATION",
+					"CALLON PETROLEUM OPERATING CO"},
+				"OP F",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"HILCORP ENERGY COMPANY"},
+				"OP F2",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"CIVITAS PERMIAN OPERATING LLC"},
+				"OP G",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"EOG RESOURCES INC"},
+				"OP H",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"VTX ENERGY PARTNERS LLC"},
+				"OP I",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"ENERPLUS RESOURCES (USA) CORP"},
+				"OP J",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"LARIO OIL & GAS CO"},
+				"OP K",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"NESET CONSULTING SERVICE INC"},
+				"OP L",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"SILVER HILL ENERGY OPERATING",
+					"SILVER HILL ENERGY OPERATING LLC"},
+				"OP M",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"IRON OIL OPERATING LLC"},
+				"OP N",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"PRIMA EXPLORATION"},
+				"OP O",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"SLAWSON EXPLORATION COMPANY"},
+				"OP P",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"WHITE ROCK OIL & GAS LLC"},
+				"OP Q",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"ROCKPORT ENERGY SOLUTIONS LLC"},
+				"OP R",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"GRAYSON MILL OPERATING LLC"},
+				"OP S",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"EMEP OPERATING LLC"},
+				"OP T",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"FORMENTERA OPERATIONS LLC"},
+				"OP U",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"HUNT OIL COMPANY"},
+				"OP V",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"LIBERTY RESOURCES II LLC"},
+				"OP W",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"HESS CORPORATION"},
+				"OP X",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"OASIS PETROLEUM NORTH AMERICA LLC"},
+				"OP Y",
+				'Time Info - Last 10 Years'[OPER_NME] IN {"KRAKEN OPERATING LLC"},
+				"OP Z",
+				'Time Info - Last 10 Years'[OPER_NME]
+			)
+		lineageTag: bbcf765e-a08c-450d-acde-5a5658b25482
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "OPER_NME"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"COP","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CONOCOPHILLIPS'"}}]]}}},{"DisplayName":"Marathon","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'MARATHON OIL EF LLC'"}}]]}}},{"DisplayName":"OP A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'BPX PRODUCTION OBO BPX OPERATING CO'"}}]]}}},{"DisplayName":"OP A2","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'ROSEWOOD RESOURCES INC'"}}],[{"Literal":{"Value":"'ROSEWOOD RESOURCES INC.'"}}]]}}},{"DisplayName":"OP B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'TITUS OIL AND GAS PRODUCTION LLC'"}}]]}}},{"DisplayName":"OP B2","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'LEWIS PETRO PROPERTIES INC'"}}]]}}},{"DisplayName":"OP C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'DIAMONDBACK E & P LLC'"}}],[{"Literal":{"Value":"'ENDEAVOR ENERGY RES LP'"}}]]}}},{"DisplayName":"OP C2","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'BLACKBRUSH OIL & GAS LLC'"}}]]}}},{"DisplayName":"OP D","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'X T O ENERGY INC'"}}]]}}},{"DisplayName":"OP D2","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'KIMMERIDGE TEXAS GAS LLC'"}}]]}}},{"DisplayName":"OP E","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CONTINENTAL RESOURCES INC'"}}]]}}},{"DisplayName":"OP E2","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'RIDGEMAR EAGLE FORD LLC'"}}]]}}},{"DisplayName":"OP F","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'APACHE CORPORATION'"}}],[{"Literal":{"Value":"'CALLON PETROLEUM OPERATING CO'"}}]]}}},{"DisplayName":"OP F2","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'HILCORP ENERGY COMPANY'"}}]]}}},{"DisplayName":"OP G","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'CIVITAS PERMIAN OPERATING LLC'"}}]]}}},{"DisplayName":"OP H","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'EOG RESOURCES INC'"}}]]}}},{"DisplayName":"OP I","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'VTX ENERGY PARTNERS LLC'"}}]]}}},{"DisplayName":"OP J","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'ENERPLUS RESOURCES (USA) CORP'"}}]]}}},{"DisplayName":"OP K","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'LARIO OIL & GAS CO'"}}]]}}},{"DisplayName":"OP L","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'NESET CONSULTING SERVICE INC'"}}]]}}},{"DisplayName":"OP M","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'SILVER HILL ENERGY OPERATING'"}}],[{"Literal":{"Value":"'SILVER HILL ENERGY OPERATING LLC'"}}]]}}},{"DisplayName":"OP N","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'IRON OIL OPERATING LLC'"}}]]}}},{"DisplayName":"OP O","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'PRIMA EXPLORATION'"}}]]}}},{"DisplayName":"OP P","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'SLAWSON EXPLORATION COMPANY'"}}]]}}},{"DisplayName":"OP Q","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'WHITE ROCK OIL & GAS LLC'"}}]]}}},{"DisplayName":"OP R","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'ROCKPORT ENERGY SOLUTIONS LLC'"}}]]}}},{"DisplayName":"OP S","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'GRAYSON MILL OPERATING LLC'"}}]]}}},{"DisplayName":"OP T","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'EMEP OPERATING LLC'"}}]]}}},{"DisplayName":"OP U","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'FORMENTERA OPERATIONS LLC'"}}]]}}},{"DisplayName":"OP V","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'HUNT OIL COMPANY'"}}]]}}},{"DisplayName":"OP W","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'LIBERTY RESOURCES II LLC'"}}]]}}},{"DisplayName":"OP X","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'HESS CORPORATION'"}}]]}}},{"DisplayName":"OP Y","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'OASIS PETROLEUM NORTH AMERICA LLC'"}}]]}}},{"DisplayName":"OP Z","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"OPER_NME"}}],"Values":[[{"Literal":{"Value":"'KRAKEN OPERATING LLC'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column COUNTRY_DESC
+		dataType: string
+		lineageTag: faa5d1dd-96a7-4f6d-aa0c-1ee887924536
+		summarizeBy: none
+		sourceColumn: COUNTRY_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_DIV_NME
+		dataType: string
+		lineageTag: 4c3ed321-1065-461a-86d5-e430d5c96a14
+		summarizeBy: none
+		sourceColumn: WELL_DIV_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column EVENT_START_TIME
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c4b13dc0-3c5d-4c06-977f-28ad80d1c44f
+		summarizeBy: none
+		sourceColumn: EVENT_START_TIME
+
+		variation Variation
+			isDefault
+			relationship: c2a2c7b7-4641-4a46-b554-c72e2a0efeec
+			defaultHierarchy: LocalDateTable_13925026-aaf8-4751-94f8-588aedffef43.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column EVENT_END_TIME
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7a3b2a8f-a702-4916-abd5-9974043c9d92
+		summarizeBy: none
+		sourceColumn: EVENT_END_TIME
+
+		variation Variation
+			isDefault
+			relationship: 6bf06cf6-1811-4630-b73e-7e5f4c4cb7c5
+			defaultHierarchy: LocalDateTable_042f0557-1aa3-4923-967d-73d817178858.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_JOB_KEY
+		dataType: int64
+		formatString: 0
+		lineageTag: 4399b7ad-0e8b-46e1-9760-03bdba2ac260
+		summarizeBy: sum
+		sourceColumn: WELL_JOB_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER_KEY
+		dataType: double
+		lineageTag: fe5af943-028f-4abb-a51b-9d458b6eb857
+		summarizeBy: sum
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OPS_HX_KEY
+		dataType: double
+		lineageTag: 3130bad2-3b88-4daf-bf89-decf227b1bdc
+		summarizeBy: sum
+		sourceColumn: OPS_HX_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TEST_BOP
+		dataType: double
+		lineageTag: 98bee7f8-17a6-4ba5-ae42-5f3b5b980e64
+		summarizeBy: sum
+		sourceColumn: TEST_BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BHA_HANDLE
+		dataType: double
+		lineageTag: f4b09d9f-7864-4f4f-9210-572abcde7027
+		summarizeBy: sum
+		sourceColumn: BHA_HANDLE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CEMENTING
+		dataType: double
+		lineageTag: f3036351-f591-45c3-acd3-938dae34068c
+		summarizeBy: sum
+		sourceColumn: CEMENTING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CIRCULATING
+		dataType: double
+		lineageTag: fb1234ea-b448-43e4-bccd-61c1671a8114
+		summarizeBy: sum
+		sourceColumn: CIRCULATING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CODE_21
+		dataType: double
+		lineageTag: bc2d81af-a2d4-426a-8551-4e9ac522621d
+		summarizeBy: sum
+		sourceColumn: CODE_21
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DOWNTIME_HOURS
+		dataType: double
+		lineageTag: 313790d5-c345-46ff-a60d-3262607011a3
+		summarizeBy: sum
+		sourceColumn: DOWNTIME_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DRILLING_HOURS
+		dataType: double
+		lineageTag: ce4a0a7a-c8f9-4d19-8d87-9a042282a504
+		summarizeBy: sum
+		sourceColumn: DRILLING_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column N_D_BOP
+		dataType: double
+		lineageTag: 208a804c-dcc7-4d6a-8328-1c2670284e9c
+		summarizeBy: sum
+		sourceColumn: N_D_BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column N_U_BOP
+		dataType: double
+		lineageTag: 5590db6b-76ef-4cfd-bd5a-7221db4b7724
+		summarizeBy: sum
+		sourceColumn: N_U_BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OPERATING_HOURS
+		dataType: double
+		lineageTag: 61132cd7-89fa-472b-8186-8e731e3ab8e1
+		summarizeBy: sum
+		sourceColumn: OPERATING_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column P_U_L_D
+		dataType: double
+		lineageTag: 553661d2-2150-47d6-a252-ec399b972af1
+		summarizeBy: sum
+		sourceColumn: P_U_L_D
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column R_U_CASING
+		dataType: double
+		lineageTag: 215d7940-9c5c-43c3-8583-6d065d6c762d
+		summarizeBy: sum
+		sourceColumn: R_U_CASING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RIG_REPAIR_HOURS
+		dataType: double
+		lineageTag: df857684-818f-45c9-87d6-410d647d6815
+		summarizeBy: sum
+		sourceColumn: RIG_REPAIR_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RUN_CASING
+		dataType: double
+		lineageTag: a27da536-4d0a-48d4-89a0-575fdb7b2681
+		summarizeBy: sum
+		sourceColumn: RUN_CASING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SKID
+		dataType: double
+		lineageTag: 472272af-3870-4337-b51f-c8ef5095b162
+		summarizeBy: count
+		sourceColumn: SKID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TRIPPING
+		dataType: double
+		lineageTag: 499a8564-6172-4d02-97a7-d4dc20a32dd8
+		summarizeBy: sum
+		sourceColumn: TRIPPING
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_CONTROL
+		dataType: double
+		lineageTag: a4d7d6c8-8f5f-485b-aa90-31a5672f7967
+		summarizeBy: sum
+		sourceColumn: WELL_CONTROL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_NAME
+		dataType: string
+		lineageTag: 880a91c2-3c88-4723-bcbc-72ba71cf1612
+		summarizeBy: none
+		sourceColumn: WELL_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column COUNTY_NME
+		dataType: string
+		lineageTag: c68c6771-7442-4e6b-984b-78f53c55ba49
+		summarizeBy: none
+		sourceColumn: COUNTY_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOM_DRILLCODE_DESCRIPTION
+		dataType: string
+		lineageTag: 098a48f3-1bd6-4a14-9dfc-6ca462a7e588
+		summarizeBy: none
+		sourceColumn: CUSTOM_DRILLCODE_DESCRIPTION
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPERATOR_GROUP
+		dataType: string
+		lineageTag: 81f45bb2-49e8-4f78-a409-3f42c24016fc
+		summarizeBy: none
+		sourceColumn: OPERATOR_GROUP
+
+		annotation SummarizationSetBy = Automatic
+
+	column Basin
+		dataType: string
+		lineageTag: ca39ee3a-6569-45fa-a04b-fb402c71f81d
+		summarizeBy: none
+		sourceColumn: Basin
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Time Info - Last 10 Years' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    Workspace_ID= Workspaces{[workspaceId=Workspace_ID]}[Data],
+				     Dataflow = Workspace_ID{[dataflowId=TimeInfo_Last_10_Years_Dataflow_ID]}[Data],
+				    #"Time Info - Last 10 Years_" = Dataflow{[entity="Time Info - Last 10 Years",version=""]}[Data]
+				in
+				    #"Time Info - Last 10 Years_"
+
+	annotation PBI_ResultType = Table
+

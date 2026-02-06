@@ -1,0 +1,911 @@
+table 'Time Info - Last 10 Years'
+	lineageTag: 3b005b8f-7522-4cbf-962d-e3dc4bab6cc2
+	sourceLineageTag: dec099c4-21cb-4ecc-982e-50eca744f247
+
+	column 'Contractor Name'
+		dataType: string
+		lineageTag: 58f8c6a4-97a0-40fd-b326-d0cba64fe4c1
+		sourceLineageTag: f2c59dc0-0857-4a4f-a925-7c9f272e62e1
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Contractor Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Operator Name'
+		dataType: string
+		lineageTag: 4a33e007-4140-428d-ac57-7882242643c4
+		sourceLineageTag: 2a624652-09d5-457a-9588-1106eba65bfd
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Operator Name
+
+		annotation SummarizationSetBy = User
+
+	column 'District Desc'
+		dataType: string
+		isHidden
+		lineageTag: 349f97b6-0879-48cc-9cde-5f73e535dc0d
+		sourceLineageTag: ae322832-15d4-4511-b07b-613dbbd7896a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: District Desc
+
+		annotation SummarizationSetBy = User
+
+	column 'Rig Name'
+		dataType: string
+		lineageTag: 3288a2fe-bf1a-498f-89ff-f775b219704e
+		sourceLineageTag: 32bcb75b-92bd-4a46-9b08-749d8fa17fd7
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Rig Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Rpt Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 906c2d9c-affa-43d2-80a3-c9d5b91526c4
+		sourceLineageTag: 8cbf4f68-ccfd-4893-b587-ca9995c31472
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Rpt Date
+
+		variation Variation
+			isDefault
+			relationship: 448cfa8d-1a5c-41f7-8b78-b232d48f9d7b
+			defaultHierarchy: LocalDateTable_0ecbc565-50b8-4629-b249-f3284f7cee66.'Date Hierarchy'
+
+		annotation SummarizationSetBy = User
+
+	column 'Time From'
+		dataType: string
+		lineageTag: 7176b860-4226-423f-8380-74ad9e919b8e
+		sourceLineageTag: 20bade5a-bc77-4a73-bc38-b6ef6db6ead5
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Time From
+
+		annotation SummarizationSetBy = User
+
+	column 'Time To'
+		dataType: string
+		lineageTag: eaaa1832-bf0b-45f2-a284-35dc96de838c
+		sourceLineageTag: 431d0e7b-ec1c-4345-8df7-181fc4bf8a96
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Time To
+
+		annotation SummarizationSetBy = User
+
+	column 'Tour Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: 44b49332-2004-4c64-befb-ca588aa9ee02
+		sourceLineageTag: e016f803-a186-40ef-84ad-4a970eb33f29
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Tour Number
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Code'
+		dataType: string
+		lineageTag: df705c48-6ab6-4065-a5fa-1d0ad772b33b
+		sourceLineageTag: 16f743f9-db34-4b8b-baeb-c301d09f65e6
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Time Code
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Desc'
+		dataType: string
+		lineageTag: 0c0e9add-3665-47c7-9d9e-bc94964c9ce3
+		sourceLineageTag: 5d90031d-fee3-4433-b3de-d0f70f430d40
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Time Desc
+
+		annotation SummarizationSetBy = User
+
+	column 'Well ID'
+		dataType: string
+		lineageTag: 826e2858-a41b-4075-9987-378afda90167
+		sourceLineageTag: 00540e03-a4a6-45cc-9f01-c359b1d487a3
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well ID
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Total Hrs'
+		dataType: double
+		lineageTag: 89e7a31b-9696-4bf5-8ee6-76cf0fa98dce
+		sourceLineageTag: 428d534d-c29c-411f-9144-82ea492fc15a
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Time Total Hrs
+
+		annotation SummarizationSetBy = User
+
+	column 'Rpt Total Depth'
+		dataType: double
+		lineageTag: 02ea4af4-30b7-4993-8cb8-1cf1716d3d98
+		sourceLineageTag: 20ae425b-1ba2-487c-8512-eacc05bf463a
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Rpt Total Depth
+
+		annotation SummarizationSetBy = User
+
+	column 'Test BOP'
+		dataType: double
+		lineageTag: ffc8420a-ee4d-4534-8e22-65e9a9489412
+		sourceLineageTag: 169f80ad-1e61-4604-bfdc-2728c89634fc
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Test BOP
+
+		annotation SummarizationSetBy = User
+
+	column 'BHA Handle'
+		dataType: double
+		lineageTag: fe9095b2-8067-46ea-b669-c68fb0e886c8
+		sourceLineageTag: 847a8a6f-4b9f-4337-8268-f5a9086b38d9
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: BHA Handle
+
+		annotation SummarizationSetBy = User
+
+	column Cementing
+		dataType: double
+		lineageTag: 87123ead-b7fb-4570-b0a0-b2cc728b57dc
+		sourceLineageTag: d82b1deb-51a9-487e-a9f2-3d91f6026174
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Cementing
+
+		annotation SummarizationSetBy = User
+
+	column Circulating
+		dataType: double
+		lineageTag: 6debda81-cbad-49b0-88e2-9c8d40c04c12
+		sourceLineageTag: 157190e5-d157-4940-97b2-484e3e3774cb
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Circulating
+
+		annotation SummarizationSetBy = User
+
+	column 'Code 21'
+		dataType: double
+		lineageTag: edbc92ea-1040-4e9b-9d37-a98e4eed0f21
+		sourceLineageTag: 0d048738-99c5-4381-9632-75d5b40f01d8
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Code 21
+
+		annotation SummarizationSetBy = User
+
+	column 'Downtime Hours'
+		dataType: double
+		lineageTag: f388c604-1c8f-4a90-806d-deacdcacac9d
+		sourceLineageTag: d7868f0b-671b-4845-8856-16207bf1eb50
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Downtime Hours
+
+		annotation SummarizationSetBy = User
+
+	column 'Drilling Hours'
+		dataType: double
+		lineageTag: c344c342-631e-4636-8d4b-64e3662a08a7
+		sourceLineageTag: c7d8dba0-27a6-4bdd-8d66-cb1de05aa19f
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Drilling Hours
+
+		annotation SummarizationSetBy = User
+
+	column 'ND BOP'
+		dataType: double
+		lineageTag: b1096281-b252-4985-bc19-c36394a40d57
+		sourceLineageTag: 45aca2ed-e4e9-4dfc-9b06-d344a0f33d60
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: ND BOP
+
+		annotation SummarizationSetBy = User
+
+	column 'NU BOP'
+		dataType: double
+		lineageTag: 02266cd7-96a5-4ecd-93ff-5d8ccadc6026
+		sourceLineageTag: 81987d3d-0055-43da-82fc-2a7049efb65e
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: NU BOP
+
+		annotation SummarizationSetBy = User
+
+	column 'Operating Hours'
+		dataType: double
+		lineageTag: 89456a32-ad37-4a15-a405-737edee62ab2
+		sourceLineageTag: 301c97db-f2ce-4da4-8554-098cd2995541
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Operating Hours
+
+		annotation SummarizationSetBy = User
+
+	column PULD
+		dataType: double
+		lineageTag: c75586b8-f313-417d-92e3-53bae8f4b919
+		sourceLineageTag: dc62a467-bdc9-4535-9ff7-49a1d83390b0
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: PULD
+
+		annotation SummarizationSetBy = User
+
+	column 'RU Casing'
+		dataType: double
+		lineageTag: 419cf517-1cee-4933-8bfa-932715f18153
+		sourceLineageTag: ae7e088a-a5c2-499d-ab00-0d21515531a1
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: RU Casing
+
+		annotation SummarizationSetBy = User
+
+	column 'Rig Repair Hours'
+		dataType: double
+		lineageTag: c3655a1f-ece3-48b6-9547-34b16fb96a5d
+		sourceLineageTag: 360ee21f-c29c-4bbe-bca6-e775e1d0f62e
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Rig Repair Hours
+
+		annotation SummarizationSetBy = User
+
+	column 'Run Casing'
+		dataType: double
+		lineageTag: 95c01373-1aea-4c62-b000-b9925daa382f
+		sourceLineageTag: 07ea2397-aee0-4078-8f2c-2fb27eadc782
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Run Casing
+
+		annotation SummarizationSetBy = User
+
+	column Skid
+		dataType: double
+		lineageTag: e80c04a1-daaa-478c-a09b-55386fa19a4c
+		sourceLineageTag: d4336459-6e62-4e6f-932a-ec0010664898
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Skid
+
+		annotation SummarizationSetBy = User
+
+	column Tripping
+		dataType: double
+		lineageTag: 08b8aab2-ccb3-434e-ac84-83b0f1f5575a
+		sourceLineageTag: 2789a6d3-33bc-4572-863a-5c6cb7295b9c
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Tripping
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Name'
+		dataType: string
+		lineageTag: 19ad8ed8-72de-4a27-8287-db8d83491bcf
+		sourceLineageTag: 2ecb4110-9eeb-442a-a4d1-fed56c01677a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Name
+
+		annotation SummarizationSetBy = User
+
+	column 'County Name'
+		dataType: string
+		lineageTag: fb113c78-5bb4-4ffa-8b5b-e60afc1336cc
+		sourceLineageTag: aec705ce-b7a0-4663-8d84-41779b2eec31
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: County Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Code (CLASSIFICATION)'
+		dataType: string
+		lineageTag: 70791899-6a60-47db-9aca-8c5e3644a042
+		sourceLineageTag: 907ba371-e60a-4b96-87bf-c39fe66b5c63
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Time Code (CLASSIFICATION)
+
+		annotation SummarizationSetBy = User
+
+	column Latest_RPT_DATE
+		dataType: dateTime
+		formatString: General Number
+		lineageTag: 743b7dc6-17ab-4a0a-b705-444e6038ec94
+		sourceLineageTag: d5398ac9-34b0-44f9-8193-484d675c0116
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Latest_RPT_DATE
+
+		variation Variation
+			isDefault
+			relationship: 7a1c3b4f-2aac-47f6-95c0-441facefeaef
+			defaultHierarchy: LocalDateTable_eda690a2-333b-4da5-a980-e087510cf556.'Date Hierarchy'
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Job Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 60f7df0d-7b36-4482-917e-d0a97379d4dd
+		sourceLineageTag: 579854e1-dd72-4440-9090-d9ec637af168
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Job Key
+
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost Center Key'
+		dataType: double
+		isHidden
+		lineageTag: 5decffe8-38df-42af-a4ee-9afea1f176f3
+		sourceLineageTag: 46387b7c-b519-4dd1-b21e-556aa5d9e53b
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Cost Center Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Ops Hx Key'
+		dataType: double
+		isHidden
+		lineageTag: cdb68c39-4bd9-456f-affe-6d4371a17e70
+		sourceLineageTag: bcdc6825-961f-44b8-8179-679207be1033
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Ops Hx Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Control'
+		dataType: double
+		lineageTag: ac926513-c756-44e2-ac8f-c129f714ceab
+		sourceLineageTag: 261a462a-5fe8-42a2-bc91-d6788c3fba80
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Well Control
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Country
+		dataType: string
+		lineageTag: c2763fc5-bdbd-4e0d-bd23-6b51a9eed0a2
+		sourceLineageTag: 8e5ea417-de21-4c41-9ed5-512a92db1ea0
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Div Nme'
+		dataType: string
+		lineageTag: 20fd617d-27e7-4dc7-8dbc-7c47ff547c6c
+		sourceLineageTag: 31d14106-c13e-487c-a6ab-1dd160dfc22b
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Div Nme
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Code Classification'
+		dataType: string
+		lineageTag: 3fe37967-646c-49b8-916e-179461756c61
+		sourceLineageTag: 159c269d-abf3-407f-960b-15008586287a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Time Code Classification
+
+		annotation SummarizationSetBy = User
+
+	column Basin
+		dataType: string
+		lineageTag: 80ed4e8f-3cd5-4cef-a915-5d228e887db8
+		sourceLineageTag: 45991ad4-00c5-4538-ad40-8dd5f8840655
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Basin
+
+		annotation SummarizationSetBy = User
+
+	column 'Event Start Time'
+		dataType: dateTime
+		formatString: General Number
+		lineageTag: 623e7aec-5ad2-4d99-9a70-d93af4660d59
+		sourceLineageTag: 2d87d27e-7e66-4300-bdae-868a84107db5
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Event Start Time
+
+		variation Variation
+			isDefault
+			relationship: 731a3427-99e5-400a-b95e-e7386f78c41b
+			defaultHierarchy: LocalDateTable_05de9e51-fe71-478f-9771-55d861ee7c8a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = User
+
+	column 'Event End Time'
+		dataType: dateTime
+		formatString: General Number
+		lineageTag: 30fdbc3b-de07-4613-8624-2ee4e5cb19f9
+		sourceLineageTag: 4a6093de-9c7d-4a91-bbba-f4308f2785ef
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Event End Time
+
+		variation Variation
+			isDefault
+			relationship: b9a75d81-6c27-48e2-afe0-ba2991702b5b
+			defaultHierarchy: LocalDateTable_d618eb1a-f64c-499a-8e8e-0404aa85e20e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = User
+
+	column 'Operator Group'
+		dataType: string
+		lineageTag: 2a742300-9bba-4661-bc2f-db49a0f4599c
+		sourceLineageTag: 9c856f44-5a38-4299-93cb-3788584a5f2d
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Operator Group
+
+		annotation SummarizationSetBy = User
+
+	column 'Spud-TD Check'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 089643fe-1df7-4a91-94fe-4d70edb257e0
+		sourceLineageTag: 5118860e-3c3b-4d94-9623-509dfaf7cf5d
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Spud-TD Check
+
+		annotation SummarizationSetBy = User
+
+	column 'Start Depth'
+		dataType: double
+		lineageTag: 4e50e20d-6646-4b83-9f15-de3823325c28
+		sourceLineageTag: f9fc4f39-2577-4845-91b0-c527bb6e5ba4
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Start Depth
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'End Depth'
+		dataType: double
+		lineageTag: 8989d0df-e020-4caf-b90e-84f8d26480f0
+		sourceLineageTag: 0d97e7ca-330c-4792-b507-459319a91aae
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: End Depth
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Activity Status'
+		dataType: string
+		lineageTag: 405f2474-dfcc-4c74-92cd-752b3be08bbf
+		sourceLineageTag: a6bb900b-7ec8-42e8-8b15-38ca114aafba
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Activity Status
+
+		annotation SummarizationSetBy = User
+
+	column Section
+		dataType: string
+		lineageTag: 2fadc257-f248-4a65-8f50-21cd2bf5040e
+		sourceLineageTag: 21c1f126-56b0-4f32-b27b-9ad889289819
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Section
+
+		annotation SummarizationSetBy = User
+
+	column Bit
+		dataType: string
+		lineageTag: 217c25f3-4727-4a85-8b47-349bca610a25
+		sourceLineageTag: c78a0c7c-f9cd-4b05-8a01-8efca7aadb5a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Bit
+
+		annotation SummarizationSetBy = User
+
+	column Casing
+		dataType: string
+		lineageTag: 91d5464b-0a01-4abc-8a8a-10d0a360fb93
+		sourceLineageTag: 61932150-4ead-404c-98c3-1277eca9bbe8
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Casing
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Seq Nbr'
+		dataType: int64
+		formatString: 0
+		lineageTag: dc1c5297-9367-48b0-9ae1-004163f35ad6
+		sourceLineageTag: 885245e6-ddda-49bf-a6a5-f73e86207cb2
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Time Seq Nbr
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Phase'
+		dataType: string
+		lineageTag: 2b90c4f7-3274-4f20-af59-18ee91cbc2e5
+		sourceLineageTag: 67974225-50e1-496e-b279-87839109db92
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Time Phase
+
+		annotation SummarizationSetBy = User
+
+	column 'Phase Desc'
+		dataType: string
+		lineageTag: 56dea463-70d0-440d-9c52-c2aed3807ec2
+		sourceLineageTag: c008550d-1307-4a41-b178-65a6b8d97a4c
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Phase Desc
+
+		annotation SummarizationSetBy = User
+
+	column 'Drill Pipe Sizes'
+		dataType: string
+		lineageTag: 5209d5ee-c7f1-4d51-a51c-2ec46c3c0fd1
+		sourceLineageTag: 33b261f8-0cd3-43ef-a7df-4af00a73cc52
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Drill Pipe Sizes
+
+		annotation SummarizationSetBy = User
+
+	column 'Drill Pipe Conn Types'
+		dataType: string
+		lineageTag: 25e05daa-b9ab-4e08-afed-328ef2c1c2d0
+		sourceLineageTag: f7eeb6e7-758e-4bc3-a318-654bed1004f5
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Drill Pipe Conn Types
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Control1'
+		dataType: double
+		isHidden
+		lineageTag: 1a2786df-aa84-410c-886b-93ae05e36e03
+		sourceLineageTag: d8181995-4563-43ed-8a92-586689a89f85
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Well Control1
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Rig Up/Down'
+		dataType: double
+		lineageTag: 4dd815b4-d68b-4ef3-beae-9599ee063fdd
+		sourceLineageTag: a2479095-7ffb-4423-821f-80136dc0d9e2
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Rig Up/Down
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Drilling
+		dataType: double
+		lineageTag: daef8436-ba2c-4d7a-a527-a045eb027515
+		sourceLineageTag: ecf3b294-9641-46fc-870c-46cfb32dfcd0
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Drilling
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Reaming
+		dataType: double
+		lineageTag: 5287192e-dd29-4f86-8ac0-95c8fdc5f587
+		sourceLineageTag: 4b705c3f-6438-4d4f-a87f-349b74f6a4b7
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Reaming
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Coring
+		dataType: double
+		lineageTag: 50d00327-d499-482f-ac76-0be49244959c
+		sourceLineageTag: 5a9f7e8a-f317-41f7-92b3-ec63413e5104
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Coring
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Circulate & Condition'
+		dataType: double
+		lineageTag: b6b38f38-5f8b-4080-8f23-c0a51b07e8ea
+		sourceLineageTag: af42b2d2-8338-408d-b0d9-7c3ac40282f5
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Circulate & Condition
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Tripping (Iadc)'
+		dataType: double
+		lineageTag: 2d5d38c4-27b1-4b2a-9515-6d5cbe940403
+		sourceLineageTag: f4359324-e1bd-48ea-8af9-57d29f5f8cf0
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Tripping (Iadc)
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Service Rig'
+		dataType: double
+		lineageTag: 7db83d2f-7f1c-46d2-8187-2860b0df1d54
+		sourceLineageTag: 46ed04f5-737a-49dc-9500-17d5ca747d3c
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Service Rig
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Downtime (Iadc)'
+		dataType: double
+		lineageTag: b08e37ed-36bc-4bd9-9227-1e03b25d55c2
+		sourceLineageTag: f3367b00-5225-4c38-8d09-1eba7fc75d38
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Downtime (Iadc)
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Cut Off Drilling Line'
+		dataType: double
+		lineageTag: c0f050f8-937b-4ccd-b4a7-234ab916f02a
+		sourceLineageTag: b710680f-a8b4-41b2-9bda-caa50b5d7174
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Cut Off Drilling Line
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Deviation Survey'
+		dataType: double
+		lineageTag: 1b0cadff-a94a-49ed-ae2e-1b8c9c3ec856
+		sourceLineageTag: 8eb0ce8a-50c4-4f0c-aa0f-13b1cf8ae2fb
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Deviation Survey
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Logging
+		dataType: double
+		lineageTag: d5e62977-8d77-4988-a2b2-262d38f4007b
+		sourceLineageTag: 696093c4-d122-4eba-8b4b-46d866752796
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Logging
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Run Casing & Cement'
+		dataType: double
+		lineageTag: 3fcac1dd-d99e-4d1a-af7f-dba5fcdd6ca0
+		sourceLineageTag: 9cc694a4-ff62-4e28-a7a1-6c95e272c560
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Run Casing & Cement
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Wait On Cement'
+		dataType: double
+		lineageTag: 82dda68a-eb58-4505-8ec1-36d20a556af4
+		sourceLineageTag: c3081cf8-6f29-4619-b048-3cab4591d2f4
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Wait On Cement
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'N/U Bop (Iadc)'
+		dataType: double
+		lineageTag: 198e4168-c69b-4c16-a599-97d44a8d0349
+		sourceLineageTag: 4be99853-bcbf-4963-b299-638d565fc0bd
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: N/U Bop (Iadc)
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Test Bop (Iadc)'
+		dataType: double
+		lineageTag: 9be9ee13-fef9-4625-b835-8c1a2cda38bf
+		sourceLineageTag: e5c8db97-9dd2-4f8f-a298-dc5d6165d0c0
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Test Bop (Iadc)
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Drill Stem Test'
+		dataType: double
+		lineageTag: b3d6d669-4ffa-443b-982b-7e24ec1276ad
+		sourceLineageTag: 3b79da65-6172-4554-9fd2-a8ccf5568dbf
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Drill Stem Test
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Plug Back'
+		dataType: double
+		lineageTag: f9b2b6e6-9d64-4309-ab1d-9fb1a7a6cd73
+		sourceLineageTag: faf4598e-4ddf-47ff-8fe8-8f2bbec6ecd0
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Plug Back
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Squeeze Cement'
+		dataType: double
+		lineageTag: 2805dfe0-4696-49ce-8158-ef82e08bf45d
+		sourceLineageTag: 5bbd3a67-0abc-473b-8a13-1aae423a3a40
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Squeeze Cement
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Fishing
+		dataType: double
+		lineageTag: 8c9f1629-b708-455e-96ab-e32a7f52afce
+		sourceLineageTag: 64c63abe-0e53-4acd-b771-295fcdf17764
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Fishing
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Directional Work'
+		dataType: double
+		lineageTag: 6cf41ba4-4bc6-4dfa-9328-c37c97bae4f5
+		sourceLineageTag: 4509b817-f015-4cc9-a40f-478d2c421abc
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Directional Work
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Waiting Time'
+		dataType: double
+		lineageTag: 7d8d30fc-ef0d-4438-8a86-abb75e1f4185
+		sourceLineageTag: d3dfbdec-edb7-42cc-837d-7b8cef44246b
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Waiting Time
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Meetings
+		dataType: double
+		lineageTag: 29b22ecf-29ca-4fad-9996-4246a46e56a6
+		sourceLineageTag: cc024c35-c1cf-4117-aa1e-54f0385c0b7b
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Meetings
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Completion
+		dataType: double
+		lineageTag: 001991ff-8b4a-437d-8ba9-e9d1714095ce
+		sourceLineageTag: 714bd3f0-6fc1-442a-8aa5-2cd99147e9c0
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Completion
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Completion Standby'
+		dataType: double
+		lineageTag: 64b066f7-dc13-4fce-bfbc-df560576495b
+		sourceLineageTag: 6f6fec6f-9a89-47ca-93f2-3095003f9623
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Completion Standby
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Time Info - Last 10 Years' = entity
+		mode: directQuery
+		source
+			entityName: Time Info - Last 10 Years
+			expressionSource: 'DirectQuery to AS - Time Info Last 10 Years'
+

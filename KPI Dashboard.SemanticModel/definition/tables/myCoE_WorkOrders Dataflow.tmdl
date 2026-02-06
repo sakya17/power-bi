@@ -1,0 +1,269 @@
+table 'myCoE_WorkOrders Dataflow'
+	lineageTag: 43d2d2c6-286e-4a55-8134-fddcbbf2a000
+
+	column WO_CREATED_MONTH
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b926b6c-0604-49b9-9f4e-82d71c726197
+		summarizeBy: sum
+		sourceColumn: WO_CREATED_MONTH
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'WO Created Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 11e3bbab-ddcf-4bc5-bb29-e60ad12312a7
+		summarizeBy: none
+		sourceColumn: WO Created Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column WO_CREATED_DATE_ID
+		dataType: double
+		lineageTag: 482bb3c3-0cdc-4280-a076-049b5db7dd96
+		summarizeBy: count
+		sourceColumn: WO_CREATED_DATE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'WO Due Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 34074faf-6712-48b4-b3a3-ac0b50a67d6e
+		summarizeBy: none
+		sourceColumn: WO Due Date
+
+		variation Variation
+			isDefault
+			relationship: 85fa2c04-e417-4310-bc09-0ff1200b7cb9
+			defaultHierarchy: LocalDateTable_94c77c8b-aaed-43f9-8342-7750c0b80f82.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column WO_DUE_DATE_ID
+		dataType: double
+		lineageTag: cd11ecf3-61d5-421d-9404-cc557cd726cf
+		summarizeBy: count
+		sourceColumn: WO_DUE_DATE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BU
+		dataType: string
+		lineageTag: c5224206-7b7e-4e89-9256-3cca8dcfcde1
+		summarizeBy: none
+		sourceColumn: BU
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIVISION_UID
+		dataType: string
+		lineageTag: e89906b0-7a89-41b7-91cc-b4dfb8653bbd
+		summarizeBy: none
+		sourceColumn: DIVISION_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: f381decc-c8a7-4a87-b8f1-53806d6eca18
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_UID
+		dataType: string
+		lineageTag: a3173be7-ead1-49ec-875a-cc5ffcdfeb41
+		summarizeBy: none
+		sourceColumn: REGION_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Geo Market'
+		dataType: string
+		lineageTag: 2d267745-a717-49cb-8d10-bb331f772789
+		summarizeBy: none
+		sourceColumn: Geo Market
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRICT_UID
+		dataType: string
+		lineageTag: f9d0f3b4-b8c5-4b64-822b-00ee4930bcf6
+		summarizeBy: none
+		sourceColumn: DISTRICT_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: string
+		lineageTag: d9bbd26d-a4cb-4c02-832d-6fb292108339
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: 0eeff656-6859-4261-a896-c99dd38e1b9d
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPS_HX_KEY
+		dataType: double
+		lineageTag: ff46960f-93be-4064-a3bb-4ac6b1e09a0d
+		summarizeBy: sum
+		sourceColumn: OPS_HX_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'WO Status'
+		dataType: string
+		lineageTag: 3dc115f9-d128-47e8-8356-216d9f8431b9
+		summarizeBy: none
+		sourceColumn: WO Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Due Bucket'
+		dataType: double
+		lineageTag: 73b4d095-1c66-4602-a8a4-5fa96ade566b
+		summarizeBy: sum
+		sourceColumn: Due Bucket
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unplanned Flag'
+		dataType: string
+		lineageTag: 009a7069-4d96-4e6c-b6c6-d4c3f1df898d
+		summarizeBy: none
+		sourceColumn: Unplanned Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER_KEY
+		dataType: double
+		lineageTag: cc1e24b7-927a-4577-8160-686937140c7e
+		summarizeBy: sum
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Asset Category Code'
+		dataType: string
+		lineageTag: d40a1d37-abba-4caf-95ae-fcb05ca0c599
+		summarizeBy: none
+		sourceColumn: Asset Category Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Asset Category'
+		dataType: string
+		lineageTag: bf27db17-f15c-4d77-a525-7eb27dcf7371
+		summarizeBy: none
+		sourceColumn: Asset Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Work Order Number'
+		dataType: string
+		lineageTag: 0bf69eb8-eaf6-445d-ab66-80b46c48dbb1
+		summarizeBy: none
+		sourceColumn: Work Order Number
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'WO Count'
+		dataType: double
+		lineageTag: a362e75a-3b20-4541-92ac-6ddc5fcd1ba2
+		summarizeBy: sum
+		sourceColumn: WO Count
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Past Due'
+		dataType: string
+		lineageTag: 4eba5e8a-b07a-4928-9d28-bc73bf60ef20
+		summarizeBy: none
+		sourceColumn: Past Due
+
+		annotation SummarizationSetBy = Automatic
+
+	column WO_PROCEDURE_ID
+		dataType: double
+		lineageTag: b461b0db-2c26-4029-8514-7aa6f8105b8a
+		summarizeBy: count
+		sourceColumn: WO_PROCEDURE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WO_PROCEDURE_DESC
+		dataType: string
+		lineageTag: bcbd94c6-b2c4-46f9-bebc-50c7c81ddfff
+		summarizeBy: none
+		sourceColumn: WO_PROCEDURE_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column ROOT_PARENT_ID
+		dataType: string
+		lineageTag: bf3924f7-1fa1-41f3-a935-8b81f5ab3200
+		summarizeBy: none
+		sourceColumn: ROOT_PARENT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROC_RESOURCE_JOB_CODE
+		dataType: string
+		lineageTag: 78941ac8-9cc1-4024-8321-8e6f4bc57279
+		summarizeBy: none
+		sourceColumn: PROC_RESOURCE_JOB_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRIMARY
+		dataType: string
+		lineageTag: 9d10d8e8-abad-4b93-8097-3bd4f6231563
+		summarizeBy: none
+		sourceColumn: PRIMARY
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'myCoE_WorkOrders Dataflow' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"W_ID" = Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    #"D_ID" = #"W_ID"{[dataflowId=WorkOrders_Dataflow]}[Data],
+				    #"myCoE_WorkOrders Dataflow_" = #"D_ID"{[entity="myCoE_WorkOrders Dataflow",version=""]}[Data]
+				in
+				    #"myCoE_WorkOrders Dataflow_"
+
+	annotation PBI_ResultType = Table
+

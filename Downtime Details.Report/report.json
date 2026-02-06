@@ -1,0 +1,234 @@
+{
+  "config": "{\"version\":\"5.60\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.60\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"visible\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    },
+    {
+      "resourcePackage": {
+        "items": [
+          {
+            "name": "Operational_Metrics_Copilot_La2464909711137755.png",
+            "path": "Operational_Metrics_Copilot_La2464909711137755.png",
+            "type": 100
+          },
+          {
+            "name": "Ops_Metrics2561446927052987.png",
+            "path": "Ops_Metrics2561446927052987.png",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"60L\"}}}}}]}}",
+      "displayName": "Analytics Dashboard",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "1e6db6eccbcbe3b56615",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"5c57303305975d2ab308\",\"layouts\":[{\"id\":0,\"position\":{\"x\":19.988613257421715,\"y\":411.76543310288736,\"z\":3000,\"width\":407.767710451403,\"height\":285.1708824725498,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Contractor Name\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\",\"NativeReferenceName\":\"Sum of Downtime_Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Contractor\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Contractor Name\",\"NativeReferenceName\":\"Contractor\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}}}}],\"legend\":[{\"properties\":{\"position\":{\"expr\":{\"Literal\":{\"Value\":\"'RightCenter'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Downtime Hours by Contractor'\"}}}}}]}},\"howCreated\":\"Copilot\"}",
+          "filters": "[{\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\"}},\"Property\":\"Contractor\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"subquery\",\"Expression\":{\"Subquery\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Contractor\"},\"Name\":\"field\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}],\"Top\":5}}},\"Type\":2},{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Contractor\"}}],\"Table\":{\"SourceRef\":{\"Source\":\"subquery\"}}}}}]},\"type\":\"TopN\",\"howCreated\":0,\"isHiddenInViewMode\":false}]",
+          "height": 285.17,
+          "width": 407.77,
+          "x": 19.99,
+          "y": 411.77,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"605197e805b67d942456\",\"layouts\":[{\"id\":0,\"position\":{\"x\":837.8181818181819,\"y\":420.07272727272726,\"z\":1000,\"width\":422.4,\"height\":276.94545454545454,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Rig Name\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\",\"NativeReferenceName\":\"Sum of Downtime_Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Rig Name\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Rig Name\",\"NativeReferenceName\":\"Rig Name\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Downtime Hours by Rig Name'\"}}}}}]}},\"howCreated\":\"Copilot\"}",
+          "filters": "[{\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\"}},\"Property\":\"Rig Name\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"subquery\",\"Expression\":{\"Subquery\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Rig Name\"},\"Name\":\"field\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}],\"Top\":5}}},\"Type\":2},{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Rig Name\"}}],\"Table\":{\"SourceRef\":{\"Source\":\"subquery\"}}}}}]},\"type\":\"TopN\",\"howCreated\":0,\"isHiddenInViewMode\":false}]",
+          "height": 276.95,
+          "width": 422.40,
+          "x": 837.82,
+          "y": 420.07,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"68f0a3a20991ba006c88\",\"layouts\":[{\"id\":0,\"position\":{\"x\":19.78181818181818,\"y\":70.98181818181818,\"z\":5000,\"width\":598.1090909090909,\"height\":91.92727272727272,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\",\"NativeReferenceName\":\"Downtime Hours\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\":{\"displayName\":\"Downtime Hours\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"accentBar\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#118DFF'\"}}}}}},\"selector\":{\"metadata\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}}],\"layout\":[{\"properties\":{\"maxTiles\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}},\"cellPadding\":{\"expr\":{\"Literal\":{\"Value\":\"4L\"}}}}}],\"label\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Segoe UI Semibold'\"}}}},\"selector\":{\"id\":\"default\"}}],\"spacing\":[{\"properties\":{\"verticalSpacing\":{\"expr\":{\"Literal\":{\"Value\":\"4L\"}}}},\"selector\":{\"id\":\"default\"}}],\"value\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Segoe UI Semibold'\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}},\"selector\":{\"metadata\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}}],\"padding\":[{\"properties\":{\"paddingSelection\":{\"expr\":{\"Literal\":{\"Value\":\"'Custom'\"}}},\"topMargin\":{\"expr\":{\"Literal\":{\"Value\":\"12L\"}}},\"leftMargin\":{\"expr\":{\"Literal\":{\"Value\":\"12L\"}}},\"rightMargin\":{\"expr\":{\"Literal\":{\"Value\":\"12L\"}}},\"bottomMargin\":{\"expr\":{\"Literal\":{\"Value\":\"12L\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Downtime Hours'\"}}}}}]}},\"howCreated\":\"Copilot\"}",
+          "filters": "[]",
+          "height": 91.93,
+          "width": 598.11,
+          "x": 19.78,
+          "y": 70.98,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"6a7239d17beb30b5b401\",\"layouts\":[{\"id\":0,\"position\":{\"x\":449.1636363636364,\"y\":420.07272727272726,\"z\":2000,\"width\":364.2181818181818,\"height\":276.94545454545454,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Country Desc\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\",\"NativeReferenceName\":\"Sum of Downtime_Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Country\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Country Desc\",\"NativeReferenceName\":\"Country\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Downtime Hours by Country'\"}}}}}]}},\"howCreated\":\"Copilot\"}",
+          "filters": "[{\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\"}},\"Property\":\"Country\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"subquery\",\"Expression\":{\"Subquery\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Country\"},\"Name\":\"field\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}],\"Top\":5}}},\"Type\":2},{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Country\"}}],\"Table\":{\"SourceRef\":{\"Source\":\"subquery\"}}}}}]},\"type\":\"TopN\",\"howCreated\":0,\"isHiddenInViewMode\":false}]",
+          "height": 276.95,
+          "width": 364.22,
+          "x": 449.16,
+          "y": 420.07,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"7764f1ba5d24627d7a0c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":10,\"height\":28,\"width\":28,\"tabOrder\":6000,\"z\":7000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"Literal\":{\"Value\":\"'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0nMjAnIGhlaWdodD0nMjAnIHZpZXdCb3g9JzAgMCAyMCAyMCcgZmlsbD0nbm9uZScgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJz48cGF0aCBkPSdNMTIgNC41QzEyIDMuNjcxNTcgMTEuMzI4NCAzIDEwLjUgM0g5LjVDOC42NzE1NyAzIDggMy42NzE1NyA4IDQuNVYxN0gxMlY0LjVaTTEzIDZWMTdIMTYuNUMxNi43NzYxIDE3IDE3IDE2Ljc3NjEgMTcgMTYuNVY4QzE3IDYuODk1NDMgMTYuMTA0NiA2IDE1IDZIMTNaTTUgOUg3VjE3SDMuNUMzLjIyMzg2IDE3IDMgMTYuNzc2MSAzIDE2LjVWMTFDMyA5Ljg5NTQzIDMuODk1NDMgOSA1IDlaJyBmaWxsPSd3aGl0ZScvPjwvc3ZnPgo='\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#118DFF'\"}}}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#118DFF'\"}}}}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4L\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"2L\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"4L\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"3L\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}]}},\"howCreated\":\"Copilot\"}",
+          "filters": "[]",
+          "height": 28.00,
+          "width": 28.00,
+          "x": 20.00,
+          "y": 10.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"c21fd0b521688a449b5d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":515.7062220414803,\"y\":177.23237088247254,\"z\":4000,\"width\":744.9089873932493,\"height\":226.53761691744612,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}],\"Category\":[{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Date.Variation.Date Hierarchy.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\",\"NativeReferenceName\":\"Sum of Downtime_Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Date.Variation.Date Hierarchy.Year\",\"NativeReferenceName\":\"Date Year\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}}],\"lineStyles\":[{\"properties\":{\"strokeWidth\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}},\"strokeLineJoin\":{\"expr\":{\"Literal\":{\"Value\":\"'round'\"}}},\"lineStyle\":{\"expr\":{\"Literal\":{\"Value\":\"'solid'\"}}},\"lineChartType\":{\"expr\":{\"Literal\":{\"Value\":\"'linear'\"}}},\"interpolationSmooth\":{\"expr\":{\"Literal\":{\"Value\":\"'cardinal'\"}}},\"interpolationSmoothParam\":{\"expr\":{\"Literal\":{\"Value\":\"59D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Downtime Hours Over Time'\"}}}}}]}},\"howCreated\":\"Copilot\"}",
+          "filters": "[{\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\"}},\"Property\":\"Date\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Between\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}},\"LowerBound\":{\"DateSpan\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"Now\":{}},\"Amount\":1,\"TimeUnit\":0}},\"Amount\":-2,\"TimeUnit\":3}},\"TimeUnit\":0}},\"UpperBound\":{\"DateSpan\":{\"Expression\":{\"Now\":{}},\"TimeUnit\":0}}}}}]},\"type\":\"RelativeDate\",\"howCreated\":0,\"isHiddenInViewMode\":false}]",
+          "height": 226.54,
+          "width": 744.91,
+          "x": 515.71,
+          "y": 177.23,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"cf744a8cde1b0a52253b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":60,\"y\":6,\"height\":40,\"width\":228,\"tabOrder\":5000,\"z\":6000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Analytics Dashboard\",\"textStyle\":{\"fontFamily\":\"Segoe UI\",\"fontSize\":\"14pt\",\"fontWeight\":\"bold\"}}]}]}}]},\"vcObjects\":{}},\"howCreated\":\"Copilot\"}",
+          "filters": "[]",
+          "height": 40.00,
+          "width": 228.00,
+          "x": 60.00,
+          "y": 6.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"d6243d4250dc34652780\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"height\":48,\"width\":1280,\"tabOrder\":-1000,\"z\":0}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"dropShadow\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A6ADC6'\"}}}}},\"preset\":{\"expr\":{\"Literal\":{\"Value\":\"'Custom'\"}}},\"shadowSpread\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"shadowBlur\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}},\"angle\":{\"expr\":{\"Literal\":{\"Value\":\"90L\"}}},\"shadowDistance\":{\"expr\":{\"Literal\":{\"Value\":\"4L\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"85L\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E0E0E0'\"}}}}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4L\"}}}}}]}},\"howCreated\":\"Copilot\"}",
+          "filters": "[]",
+          "height": 48.00,
+          "width": 1280.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"d68e002fc238408bbb3d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":651.6363636363636,\"y\":70.98181818181818,\"z\":9000,\"width\":608.5818181818182,\"height\":91.92727272727272,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total_Operating_Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total_Operating_Hours)\",\"NativeReferenceName\":\"Total Operating Hours\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total_Operating_Hours)\":{\"displayName\":\"Total Operating Hours\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"layout\":[{\"properties\":{\"maxTiles\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}},\"cellPadding\":{\"expr\":{\"Literal\":{\"Value\":\"4L\"}}}}}],\"label\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Segoe UI Semibold'\"}}}},\"selector\":{\"id\":\"default\"}}],\"spacing\":[{\"properties\":{\"verticalSpacing\":{\"expr\":{\"Literal\":{\"Value\":\"4L\"}}}},\"selector\":{\"id\":\"default\"}}],\"value\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20L\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Segoe UI Semibold'\"}}}},\"selector\":{\"id\":\"default\"}}],\"padding\":[{\"properties\":{\"paddingSelection\":{\"expr\":{\"Literal\":{\"Value\":\"'Custom'\"}}},\"topMargin\":{\"expr\":{\"Literal\":{\"Value\":\"12L\"}}},\"leftMargin\":{\"expr\":{\"Literal\":{\"Value\":\"12L\"}}},\"rightMargin\":{\"expr\":{\"Literal\":{\"Value\":\"12L\"}}},\"bottomMargin\":{\"expr\":{\"Literal\":{\"Value\":\"12L\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"left\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Operating Hours'\"}}}}}]}},\"howCreated\":\"Copilot\"}",
+          "filters": "[]",
+          "height": 91.93,
+          "width": 608.58,
+          "x": 651.64,
+          "y": 70.98,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"ded4c5609b74692b028c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":19.78181818181818,\"y\":176.87272727272727,\"z\":8000,\"width\":468.94545454545454,\"height\":226.9090909090909,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"pieChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total_Operating_Hours)\"},{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total_Operating_Hours)\",\"NativeReferenceName\":\"Total Operating Hours\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\",\"NativeReferenceName\":\"Downtime Hours\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total_Operating_Hours)\":{\"displayName\":\"Total Operating Hours\"},\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime_Hours)\":{\"displayName\":\"Downtime Hours\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"position\":{\"expr\":{\"Literal\":{\"Value\":\"'TopCenter'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Downtime vs Operating hours'\"}}}}}]}}}",
+          "filters": "[{\"name\":\"9712826262028e72bc25\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\"}},\"Property\":\"Date\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Between\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}},\"LowerBound\":{\"DateSpan\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"Now\":{}},\"Amount\":1,\"TimeUnit\":0}},\"Amount\":-6,\"TimeUnit\":3}},\"TimeUnit\":0}},\"UpperBound\":{\"DateSpan\":{\"Expression\":{\"Now\":{}},\"TimeUnit\":0}}}}}]},\"type\":\"RelativeDate\",\"howCreated\":1}]",
+          "height": 226.91,
+          "width": 468.95,
+          "x": 19.78,
+          "y": 176.87,
+          "z": 8000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Architecture",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "3a337fb7055c4a5212a5",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"5f25314c025480854e1a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":9.605521030503024,\"y\":0,\"z\":0,\"width\":1270.6732106065429,\"height\":720.4140772877269,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Ops_Metrics2561446927052987.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 720.41,
+          "width": 1270.67,
+          "x": 9.61,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Copilot",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "46b684e20a2ac6e3a067",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"9c8b3ff5592e1400ebc2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":0,\"width\":1280,\"height\":719.7568389057751,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Operational_Metrics_Copilot_La2464909711137755.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 719.76,
+          "width": 1280.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"visibility\":1}",
+      "displayName": "Definitions",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "674c7b051cc7b93ddc68",
+      "ordinal": 4,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"e0ebc861053d01963652\",\"layouts\":[{\"id\":0,\"position\":{\"x\":14.589665653495441,\"y\":50.577507598784194,\"z\":0,\"width\":765.4711246200608,\"height\":194.52887537993922,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Definitions:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"16pt\",\"color\":\"#e66c37\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"DT%\",\"textStyle\":{\"fontSize\":\"14pt\",\"color\":\"#12239e\"}},{\"value\":\" - Downtime Percentage is calculated for downtime hours over total operating hours.\",\"textStyle\":{\"fontSize\":\"14pt\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"Customer -\",\"textStyle\":{\"fontSize\":\"14pt\",\"color\":\"#12239e\"}},{\"value\":\" Also known as Operator\",\"textStyle\":{\"fontSize\":\"14pt\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"Well Job Name\",\"textStyle\":{\"fontSize\":\"14pt\",\"color\":\"#12239e\"}},{\"value\":\" - Well Job Name is the combination of Well Name and Well ID\",\"textStyle\":{\"fontSize\":\"14pt\"}}]},{\"textRuns\":[{\"value\":\"\"}]}]}}]}}}",
+          "filters": "[]",
+          "height": 194.53,
+          "width": 765.47,
+          "x": 14.59,
+          "y": 50.58,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Data Explorer",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "be1609113cafcd9153ac",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"22e017fa63de285da14c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":57.54028837998303,\"z\":0,\"width\":1280,\"height\":662.25614927905,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).BU\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Geo Market\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Country\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Region\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Area\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Rig Name\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Well Job Key\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Well Job Name\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Contractor\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Customer\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Drill Code\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Drill Subreporting Name\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Event Type\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Date\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Month Name\"},{\"queryRef\":\"Downtime Detail Report Last 24 Months (Release Date).Tour Name\"},{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total Operating Hours)\"},{\"queryRef\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime Hours)\"},{\"queryRef\":\"Measures Table.DT%\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"BU\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).BU\",\"NativeReferenceName\":\"BU\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Area\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Area\",\"NativeReferenceName\":\"Area\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Rig Name\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Country\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Country\",\"NativeReferenceName\":\"Country\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Well Job Key\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Well Job Key\",\"NativeReferenceName\":\"Well Job Key\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Well Job Name\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Well Job Name\",\"NativeReferenceName\":\"Well Job Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Geo Market\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Geo Market\",\"NativeReferenceName\":\"Geo Market\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Contractor\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Contractor\",\"NativeReferenceName\":\"Contractor\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Drill Code\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Drill Code\",\"NativeReferenceName\":\"Drill Code\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Drill Subreporting Name\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Drill Subreporting Name\",\"NativeReferenceName\":\"Drill Subreporting Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Region\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Region\",\"NativeReferenceName\":\"Region\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Event Type\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Event Type\",\"NativeReferenceName\":\"Event Type\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Date\",\"NativeReferenceName\":\"Date\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month Name\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Month Name\",\"NativeReferenceName\":\"Month Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Tour Name\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Tour Name\",\"NativeReferenceName\":\"Tour Name\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total Operating Hours)\",\"NativeReferenceName\":\"Total Operating Hours\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Downtime Detail Report Last 24 Months (Release Date).Downtime Hours)\",\"NativeReferenceName\":\"Sum of Downtime Hours\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DT%\"},\"Name\":\"Measures Table.DT%\",\"NativeReferenceName\":\"DT%\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Customer\"},\"Name\":\"Downtime Detail Report Last 24 Months (Release Date).Customer\",\"NativeReferenceName\":\"Customer\"}]},\"columnProperties\":{\"Sum(Downtime Detail Report Last 24 Months (Release Date).Total Operating Hours)\":{\"displayName\":\"Total Operating Hours\"}},\"drillFilterOtherVisuals\":true}}",
+          "filters": "[{\"name\":\"bf49a6c261f409ce7228\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\"}},\"Property\":\"Well ID\"}},\"type\":\"Categorical\",\"howCreated\":1},{\"name\":\"0da5c6ba63663b05403d\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\"}},\"Property\":\"Well Name\"}},\"type\":\"Categorical\",\"howCreated\":1},{\"name\":\"48b6b9a3ef2cddd88f78\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Downtime Detail Report Last 24 Months (Release Date)\"}},\"Property\":\"Cost Center\"}},\"type\":\"Categorical\",\"howCreated\":1}]",
+          "height": 662.26,
+          "width": 1280.00,
+          "x": 0.00,
+          "y": 57.54,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"591bb443d9c4441ff29a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":1000,\"width\":282.2731128074639,\"height\":57.54028837998303,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"All Data View\",\"textStyle\":{\"fontSize\":\"20pt\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 57.54,
+          "width": 282.27,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 1000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

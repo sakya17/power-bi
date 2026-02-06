@@ -1,0 +1,51 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.60\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":0,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Depth Drilled",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "efab7760aa68921a2570",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"4066be0b4366e60a193c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":12.774495365156373,\"y\":0,\"z\":1000,\"width\":1267.5138178982934,\"height\":59.61431170406307,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Depth Drilled Report \",\"textStyle\":{\"fontSize\":\"20pt\",\"color\":\"#ffffff\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":3,\"Percent\":0}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 59.61,
+          "width": 1267.51,
+          "x": 12.77,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"56d4450c44e388472abd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":12.228325770241224,\"y\":70.92428946739909,\"z\":0,\"width\":1268.0773823740149,\"height\":649.3240983998089,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Operations KPI Data.Rig Name\"},{\"queryRef\":\"Operations KPI Data.Operator Name\"},{\"queryRef\":\"Operations KPI Data.Well Name\"},{\"queryRef\":\"Operations KPI Data.Well Number\"},{\"queryRef\":\"Operations KPI Data.Date\"},{\"queryRef\":\"Sum(Operations KPI Data.Total Operating Hours)\"},{\"queryRef\":\"Sum(Operations KPI Data.Actual Depth)\"},{\"queryRef\":\"Measures Table.Delta of Actual Depth\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0},{\"Name\":\"m1\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Well Name\"},\"Name\":\"Operations KPI Data.Well Name\",\"NativeReferenceName\":\"Well Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Well Number\"},\"Name\":\"Operations KPI Data.Well Number\",\"NativeReferenceName\":\"Well Number\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Rig Name\"},\"Name\":\"Operations KPI Data.Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Operator Name\"},\"Name\":\"Operations KPI Data.Operator Name\",\"NativeReferenceName\":\"Operator Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Actual Depth\"},\"Name\":\"Sum(Operations KPI Data.Actual Depth)\",\"NativeReferenceName\":\"Actual Depth\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Total Operating Hours)\",\"NativeReferenceName\":\"Total Operating Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Date\"},\"Name\":\"Operations KPI Data.Date\",\"NativeReferenceName\":\"Date\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Delta of Actual Depth\"},\"Name\":\"Measures Table.Delta of Actual Depth\",\"NativeReferenceName\":\"Delta of Actual Depth1\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Date\"}}}]},\"columnProperties\":{\"Sum(Operations KPI Data.Total Operating Hours)\":{\"displayName\":\"Total Operating Hours\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"163.42042796500044D\"}}}},\"selector\":{\"metadata\":\"Operations KPI Data.Operator Name\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"289.7112470944821D\"}}}},\"selector\":{\"metadata\":\"Operations KPI Data.Well Name\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"120.64593259984406D\"}}}},\"selector\":{\"metadata\":\"Operations KPI Data.Well Number\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"153.29186519968812D\"}}}},\"selector\":{\"metadata\":\"Sum(Operations KPI Data.Actual Depth)\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"91.67755349562505D\"}}}},\"selector\":{\"metadata\":\"Operations KPI Data.Rig Name\"}}],\"columnHeaders\":[{\"properties\":{\"backColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":3,\"Percent\":0}}}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Center'\"}}}}}],\"total\":[{\"properties\":{\"totals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[{\"name\":\"c42986bc7b3779ebf16e\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Operations KPI Data\"}},\"Property\":\"Rig Name\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Rig Name\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'891'\"}}],[{\"Literal\":{\"Value\":\"'B02'\"}}],[{\"Literal\":{\"Value\":\"'B06'\"}}],[{\"Literal\":{\"Value\":\"'B20'\"}}],[{\"Literal\":{\"Value\":\"'X04'\"}}],[{\"Literal\":{\"Value\":\"'X05'\"}}],[{\"Literal\":{\"Value\":\"'X08'\"}}],[{\"Literal\":{\"Value\":\"'X09'\"}}],[{\"Literal\":{\"Value\":\"'X31'\"}}],[{\"Literal\":{\"Value\":\"'X39'\"}}],[{\"Literal\":{\"Value\":\"'X46'\"}}],[{\"Literal\":{\"Value\":\"'X48'\"}}],[{\"Literal\":{\"Value\":\"'X03'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false},{\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Operations KPI Data\"}},\"Property\":\"Date\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Date\"}},\"Right\":{\"DateSpan\":{\"Expression\":{\"Literal\":{\"Value\":\"datetime'2025-01-01T00:00:00'\"}},\"TimeUnit\":5}}}}}]},\"type\":\"Advanced\",\"howCreated\":0,\"isHiddenInViewMode\":false}]",
+          "height": 649.32,
+          "width": 1268.08,
+          "x": 12.23,
+          "y": 70.92,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

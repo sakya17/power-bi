@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Time Info Last 10 Years"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "506e812b-bf42-bdf1-4c93-19ed9622b563"
+  }
+}

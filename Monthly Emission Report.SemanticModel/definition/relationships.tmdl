@@ -1,0 +1,12 @@
+relationship 34cc1f8d-8593-43b5-8b17-f3afe9ccbb4c
+	fromColumn: 'Emission Results'.'Emission Date'
+	toColumn: Date.DATE_KEY_KEY
+
+relationship f5737232-8413-44c7-b4aa-a59d080d2c8c
+	fromColumn: 'Emission Results'.'Well ID Nbr'
+	toColumn: 'OPS Hierarchy'.'Well ID Nbr'
+
+relationship ea6b35e5-efda-445a-9343-c2c1353158a7
+	fromColumn: 'Emission Event Result'.'Well ID Nbr'
+	toColumn: 'OPS Hierarchy'.'Well ID Nbr'
+

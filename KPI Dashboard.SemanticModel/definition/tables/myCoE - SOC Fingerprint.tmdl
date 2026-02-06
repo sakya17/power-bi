@@ -1,0 +1,123 @@
+table 'myCoE - SOC Fingerprint'
+	lineageTag: 6fa7dd3f-72d8-46c0-9189-2996fa990522
+
+	column 'Business Unit'
+		dataType: string
+		lineageTag: e5a7a88f-8502-4039-b795-4f48837dac5e
+		summarizeBy: none
+		sourceColumn: Business Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: d42f2a07-b968-4eb1-a47e-0350c3b16fb3
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Employee Number'
+		dataType: string
+		lineageTag: b0a8a5a0-2d8e-48aa-8175-1a54e7cdada9
+		summarizeBy: none
+		sourceColumn: Employee Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Employee Name'
+		dataType: string
+		lineageTag: 1e99b66f-6d11-4b99-bfb7-e7f24fcfc958
+		summarizeBy: none
+		sourceColumn: Employee Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: bc8da38e-4cfb-4982-9396-c0812dcc252c
+		summarizeBy: count
+		sourceColumn: Date ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 64422e2a-0b91-4c87-8d6b-c5164b892b3c
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Job Group'
+		dataType: string
+		lineageTag: 1d737ef6-3115-48d9-a16c-c1892c2d5969
+		summarizeBy: none
+		sourceColumn: Job Group
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Man Hours'
+		dataType: double
+		lineageTag: d682d250-537d-44a3-bd51-545e1e8ecedb
+		summarizeBy: sum
+		sourceColumn: Man Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'SOC Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: fae63908-7d20-4151-abf0-b1f0f9127a38
+		summarizeBy: sum
+		sourceColumn: SOC Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Safety Observation ID'
+		dataType: double
+		lineageTag: fe48e9ae-5d56-4d50-9a5b-c99b1631ad8e
+		summarizeBy: count
+		sourceColumn: Safety Observation ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OPS_HX_KEY
+		dataType: int64
+		formatString: 0
+		lineageTag: 98057c42-3712-48c4-b854-f33c9b68419d
+		summarizeBy: sum
+		sourceColumn: OPS_HX_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER_KEY
+		dataType: double
+		lineageTag: 599bbd3e-d56d-41be-9753-ca813750537b
+		summarizeBy: sum
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'myCoE - SOC Fingerprint' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"W_ID" = Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    #"D_ID" = #"W_ID"{[dataflowId=SOC_Fingerprint_Dataflow]}[Data],
+				    #"myCoE - SOC Fingerprint_" = #"D_ID"{[entity="myCoE - SOC Fingerprint",version=""]}[Data]
+				in
+				    #"myCoE - SOC Fingerprint_"
+
+	annotation PBI_ResultType = Table
+

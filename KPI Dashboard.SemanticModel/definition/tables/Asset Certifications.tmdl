@@ -1,0 +1,305 @@
+table 'Asset Certifications'
+	lineageTag: 8894c912-299e-40aa-858b-c7f69681b682
+
+	column 'Asset Key'
+		dataType: string
+		lineageTag: 33156013-b55b-404a-9556-864cae170adf
+		summarizeBy: none
+		sourceColumn: Asset Key
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Category Key'
+		dataType: string
+		isHidden
+		lineageTag: 087b3d0e-d39d-4e9b-a14e-221f4c12518d
+		summarizeBy: none
+		sourceColumn: Category Key
+
+		changedProperty = IsHidden
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Asset Equipment Key'
+		dataType: double
+		isHidden
+		lineageTag: 1fae95b3-e203-4d96-8273-04ad706c3f88
+		summarizeBy: count
+		sourceColumn: Asset Equipment Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Make Key'
+		dataType: double
+		isHidden
+		lineageTag: 54857371-2858-4a86-8a28-efd4f67c76d1
+		summarizeBy: count
+		sourceColumn: Make Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Model Key'
+		dataType: double
+		isHidden
+		lineageTag: 50a27813-978f-493e-8aba-779c5d5b08de
+		summarizeBy: count
+		sourceColumn: Model Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Asset Condition Key'
+		dataType: double
+		isHidden
+		lineageTag: f9547cd5-f5b4-4378-ae0c-245648e74316
+		summarizeBy: count
+		sourceColumn: Asset Condition Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Al Ops Hx Key'
+		dataType: double
+		isHidden
+		lineageTag: 17859f49-385c-4e81-b441-e3e44260dc4b
+		summarizeBy: count
+		sourceColumn: Al Ops Hx Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Al Cost Center Key'
+		dataType: double
+		isHidden
+		lineageTag: 9e75f596-13ea-448b-ab6b-a136bf710de6
+		summarizeBy: count
+		sourceColumn: Al Cost Center Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Pl Ops Hx Key'
+		dataType: double
+		isHidden
+		lineageTag: bef39e7c-54be-43aa-9376-9c291df3054b
+		summarizeBy: count
+		sourceColumn: Pl Ops Hx Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Pl Cost Center Key'
+		dataType: double
+		isHidden
+		lineageTag: 3e81791f-ad59-4a5b-ab89-8479455bd92c
+		summarizeBy: count
+		sourceColumn: Pl Cost Center Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Asset Condition Code'
+		dataType: string
+		lineageTag: d1cbfd44-5de8-4ace-9433-c048e74fc6e4
+		summarizeBy: none
+		sourceColumn: Asset Condition Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 3aa249e1-9827-4d44-815d-6eb13ebf531b
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Status Code'
+		dataType: string
+		lineageTag: d92a1f20-ae33-4769-bf18-3173d8bf1482
+		summarizeBy: none
+		sourceColumn: Status Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Status Key'
+		dataType: double
+		isHidden
+		lineageTag: adb8fd13-e811-4d97-ab50-192cd48d2a2f
+		summarizeBy: count
+		sourceColumn: Status Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Criticality
+		dataType: string
+		lineageTag: e27fb7bf-07f2-41ac-91ac-5ca311aeddd8
+		summarizeBy: none
+		sourceColumn: Criticality
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Asset Certification Key'
+		dataType: double
+		isHidden
+		lineageTag: 3a96a46d-e214-4b86-8db9-7a4268d2b08d
+		summarizeBy: count
+		sourceColumn: Asset Certification Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Status
+		dataType: string
+		lineageTag: 5ae36d52-5954-4d21-91b3-18d3cfbae500
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Certification Status'
+		dataType: string
+		lineageTag: b428825c-8082-4abd-a755-076d0c4bc5d6
+		summarizeBy: none
+		sourceColumn: Certification Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Certification Start'
+		dataType: double
+		lineageTag: 5522003f-24d3-4316-9e7e-fee2e7a17ba4
+		summarizeBy: sum
+		sourceColumn: Certification Start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Asset Certification Id'
+		dataType: string
+		lineageTag: e6f0607b-c549-408d-b0e3-0d396161a2a6
+		summarizeBy: none
+		sourceColumn: Asset Certification Id
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Certification Start Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 41ce8344-c423-44ea-a315-e8a424b3f709
+		summarizeBy: none
+		sourceColumn: Certification Start Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Certification End Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 979af013-9fae-4f95-ac34-9deb8af4560e
+		summarizeBy: none
+		sourceColumn: Certification End Date
+
+		variation Variation
+			isDefault
+			relationship: 8cf40b78-c4ad-481f-85b8-b383bd2b4343
+			defaultHierarchy: LocalDateTable_b481521c-10ff-47e2-9035-49a98d0006a9.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Certification Period Qty'
+		dataType: int64
+		lineageTag: ebfaa256-70af-4303-bf53-e1457adb1e5c
+		summarizeBy: sum
+		sourceColumn: Certification Period Qty
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Vendor Certification Num'
+		dataType: string
+		lineageTag: d5c13325-d658-4ed0-8efa-d0d8ba15573e
+		summarizeBy: none
+		sourceColumn: Vendor Certification Num
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'AL Cost Center'
+		dataType: string
+		lineageTag: 9e31cbb0-2425-4e47-9c29-8647d8e3f052
+		summarizeBy: none
+		sourceColumn: AL Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PL Cost Center'
+		dataType: string
+		lineageTag: 193bfad2-8b1b-41b5-bcbe-da9daf7c6cff
+		summarizeBy: none
+		sourceColumn: PL Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Src Assetid'
+		dataType: string
+		lineageTag: 3ff7585b-ff35-4298-9257-9d8c87a8640b
+		summarizeBy: none
+		sourceColumn: Src Assetid
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Asset Certifications' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows([]),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"ba43fc82-2bf9-46ec-98f4-eb6f86e436bd" = Workspaces{[workspaceId="ba43fc82-2bf9-46ec-98f4-eb6f86e436bd"]}[Data],
+				    #"97145f32-d596-46f0-bd28-d3094a5cc9f9" = #"ba43fc82-2bf9-46ec-98f4-eb6f86e436bd"{[dataflowId="97145f32-d596-46f0-bd28-d3094a5cc9f9"]}[Data],
+				    Query_ = #"97145f32-d596-46f0-bd28-d3094a5cc9f9"{[entity="myCoE - Asset Certifications",version=""]}[Data]
+				in
+				    Query_
+
+	annotation PBI_ResultType = Table
+

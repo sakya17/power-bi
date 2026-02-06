@@ -1,0 +1,27 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Time Info - Last 10 Years","WELL_NBR_DIM_V","Workspace_ID","Dataflow_ID"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.138.1004.0 (24.11)
+
+ref table 'Time Info - Last 10 Years'
+ref table DateTableTemplate_94d015f9-8caa-4f33-a9bd-718fa500520d
+ref table LocalDateTable_5c36f61e-ad63-4941-9ffd-d4dd0a15de96
+ref table LocalDateTable_87ebf79e-e107-4ced-a6fb-6b4e4bac4cca
+ref table LocalDateTable_09871c95-90c9-4d1a-a985-04e417a434e9
+ref table WELL_NBR_DIM_V
+ref table LocalDateTable_997324e7-7e27-490c-ab68-68e59cfae1e2
+ref table LocalDateTable_dacd7061-cd70-4695-8da6-d6d3ba9fc1b3
+ref table LocalDateTable_314f8fe3-67c9-40ff-b694-3326ab0eb6df
+ref table LocalDateTable_b143d5f7-e2b7-4183-b831-4b0bab9307cd
+
+ref cultureInfo en-US
+

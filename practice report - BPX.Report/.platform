@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "practice report - BPX"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3a2d283e-9d17-842e-48d8-bd7cbecccb47"
+  }
+}

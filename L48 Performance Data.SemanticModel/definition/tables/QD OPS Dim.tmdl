@@ -1,0 +1,99 @@
+table 'QD OPS Dim'
+	lineageTag: e5dc0e2f-e8a1-4808-8c43-a8e3ae36424c
+
+	column BUSINESS_UNIT
+		dataType: string
+		lineageTag: cc5f2719-a701-4f7a-9319-38f19fe9950a
+		summarizeBy: none
+		sourceColumn: BUSINESS_UNIT
+
+		annotation SummarizationSetBy = Automatic
+
+	column GEO_MARKETS_ID
+		dataType: string
+		lineageTag: 86b9b07e-c2ce-42d1-8ecc-c218a871d90e
+		summarizeBy: none
+		sourceColumn: GEO_MARKETS_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column GEO_MARKET_DESC
+		dataType: string
+		lineageTag: afe37c2c-2381-46c7-8897-cfd8caef3fad
+		summarizeBy: none
+		sourceColumn: GEO_MARKET_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_ID
+		dataType: string
+		lineageTag: 0ca67a0b-4b88-4b6f-817f-101e4dcf55f8
+		summarizeBy: none
+		sourceColumn: REGION_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION
+		dataType: string
+		lineageTag: dc94d075-dbcb-45fe-8943-4c880064ee4f
+		summarizeBy: none
+		sourceColumn: REGION
+
+		annotation SummarizationSetBy = Automatic
+
+	column AREA_ID
+		dataType: string
+		lineageTag: 875f537e-f8be-4391-840d-b0ea889e9b25
+		summarizeBy: none
+		sourceColumn: AREA_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column AREA
+		dataType: string
+		lineageTag: dfa093e7-9958-4494-a762-4c44f49f26bb
+		summarizeBy: none
+		sourceColumn: AREA
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPS_HX_KEY
+		dataType: double
+		lineageTag: 5c0c2d36-0aea-41e0-8783-e32df9fddcee
+		summarizeBy: none
+		sourceColumn: OPS_HX_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COMPANY_CODE
+		dataType: string
+		lineageTag: 5c9fb49d-2685-46b2-89d8-ef573a4b2ff3
+		summarizeBy: none
+		sourceColumn: COMPANY_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIVISION_CODE
+		dataType: string
+		lineageTag: 26a6b278-732d-4b85-82f7-67bc19ac8211
+		summarizeBy: none
+		sourceColumn: DIVISION_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'QD OPS Dim' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    Workspace_ID= Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    Dataflow = Workspace_ID{[dataflowId=myCoE_Ops_n_CostCenter_Hierarchy_ID]}[Data],
+				    #"OPS Dim_" = Dataflow{[entity="OPS Dim",version=""]}[Data]
+				in
+				    #"OPS Dim_"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,62 @@
+table 'OPS Hierarchy'
+	lineageTag: 42875eeb-193c-457f-88a2-aff524271256
+	sourceLineageTag: c25b8870-3bf7-4949-ae18-22474989cf52
+
+	column 'Business Unit'
+		dataType: string
+		lineageTag: 7497e6f5-c69c-4580-bc55-6c385b5d06fb
+		sourceLineageTag: b519f854-0216-41f5-9436-6b0baa5dc982
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Business Unit
+
+		annotation SummarizationSetBy = User
+
+	column 'Geo Market'
+		dataType: string
+		lineageTag: d32d4be6-86b0-4469-a156-2949188a7047
+		sourceLineageTag: 9169efb3-1ab4-4d68-a184-2e1d14775946
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Geo Market
+
+		annotation SummarizationSetBy = User
+
+	column Region
+		dataType: string
+		lineageTag: 60b52fa8-e53b-4204-ba54-d168b23b7ee9
+		sourceLineageTag: ad7cade8-8841-456f-84bb-f47b3d56f7df
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = User
+
+	column Area
+		dataType: string
+		lineageTag: d482634b-1608-4810-af6d-1e9c4e117a0f
+		sourceLineageTag: eaa08a06-feb2-4219-9188-79bb0b92cd93
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = User
+
+	column OPS_HX_KEY
+		dataType: double
+		isHidden
+		isNullable: false
+		lineageTag: ce59962d-8a15-4a89-a087-704a8a2702f2
+		sourceLineageTag: 3e346d80-d718-4e1c-8501-0f2be1fa12b1
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: OPS_HX_KEY
+
+		annotation SummarizationSetBy = User
+
+	partition 'OPS Hierarchy' = entity
+		mode: directQuery
+		source
+			entityName: OPS Hierarchy
+			expressionSource: 'DirectQuery to AS - Time Info Last 10 Years'
+

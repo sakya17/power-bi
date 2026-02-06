@@ -1,0 +1,30 @@
+expression Workspace_ID = "ba43fc82-2bf9-46ec-98f4-eb6f86e436bd" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 3819abf6-81c8-4a5b-9f33-8d271f80124e
+
+	annotation PBI_ResultType = Text
+
+expression myCoE_Ops_n_CostCenter_Hierarchy_ID = "f9a5982c-7d87-4506-8ee1-9696be3faf81" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 3f44aa42-56b3-4ecb-bded-12653e15254e
+
+	annotation PBI_ResultType = Text
+
+expression myCoE_Ops_Data_24_Months_Dataflow_ID = "b39bb09d-028d-4b31-bc5a-726bb21ccbf0" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f70ab1fe-ed28-408b-8cc3-dc9719b48614
+
+	annotation PBI_ResultType = Text
+
+expression myCoE_Downtime_Dataflow_ID = "331f4210-b0e8-4708-b921-9c129ff16a5c" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 5a565be9-2984-4ac4-8c7c-dd6a6d54ebe3
+
+	annotation PBI_ResultType = Text
+
+expression myCoE_Date_Hierarchy_Dataflow_ID = "d3793ccc-8a98-463b-abd2-1bcbd805ef4f" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 639ada30-9f72-421d-a505-5e4b5275936f
+
+	annotation PBI_ResultType = Text
+
+expression TimeInfo_Last_10_Years_Dataflow_ID = "c68987d6-add2-4e43-b728-e4d5ec612f0a" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: ebd160c8-740a-4172-a343-4e11e6f1a636
+
+	annotation PBI_ResultType = Text
+

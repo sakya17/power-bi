@@ -1,0 +1,43 @@
+table 'Cost Center'
+	lineageTag: e3e79666-8c1f-4a7e-8efc-68d6fc081454
+	sourceLineageTag: 77b2f6cc-ed5f-46b3-93ec-3c61780ac1c8
+
+	column COST_CENTER_KEY
+		dataType: double
+		isHidden
+		isNullable: false
+		lineageTag: c471eb8c-a473-45c8-82ff-2422ec867e2c
+		sourceLineageTag: 17166f31-78e7-48b6-9bbb-47bf88d6079a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: a20eb640-654e-4cf9-bd90-78fb5f0b6ea3
+		sourceLineageTag: 9be68fe1-dead-4553-8914-1b4068684361
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = User
+
+	column OPS_HX_KEY
+		dataType: double
+		isHidden
+		lineageTag: 944490b1-fd12-4cc5-890b-2fd3fa0f5707
+		sourceLineageTag: bc25f323-daf6-4c16-831d-04843520e216
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: OPS_HX_KEY
+
+		annotation SummarizationSetBy = User
+
+	partition 'Cost Center' = entity
+		mode: directQuery
+		source
+			entityName: Cost Center
+			expressionSource: 'DirectQuery to AS - Time Info Last 10 Years'
+

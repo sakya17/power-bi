@@ -1,0 +1,559 @@
+table 'Emission Event Result'
+	lineageTag: 6a83b883-263e-4c90-a43d-d0104bf5572a
+
+	measure 'Average Engine On_1' = AVERAGE('Emission Event Result'[average_engine_on])
+		isHidden
+		lineageTag: 308b0070-b4b4-41e5-9abd-0ccf7db354aa
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Start Depth' = SUM('Emission Event Result'[start_depth])
+		lineageTag: 2ec7b827-86c8-43ef-9b7c-dd0534346c05
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Engine Load (Event)' = AVERAGE('Emission Event Result'[average_engine_load])
+		lineageTag: 2b22de40-2075-4d8c-abcc-7552e4543fdf
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Engine On (Event)' = AVERAGE('Emission Event Result'[average_engine_on])
+		lineageTag: 3e1f0d8c-5cd4-4dd4-9142-c4eeaa3cd04c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'End Depth (Event)' = SUM('Emission Event Result'[End Depth])
+		lineageTag: 0365ebf1-e87d-427c-b32b-00b5c3d8b9b2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column emission_event_results_id
+		dataType: string
+		isHidden
+		lineageTag: f6f7d504-8a9a-463c-b3db-d083abb5e171
+		summarizeBy: none
+		sourceColumn: emission_event_results_id
+
+		changedProperty = DataType
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column log_id
+		dataType: string
+		isHidden
+		lineageTag: ae17e5cf-635b-47e9-ac8f-eaf7c60477c2
+		summarizeBy: none
+		sourceColumn: log_id
+
+		changedProperty = DataType
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_time
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 5d864848-aecf-46ac-bce0-783c9676c6e2
+		summarizeBy: none
+		sourceColumn: start_time
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_time
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 5cedcca6-2170-4c6d-9170-d117eb65a192
+		summarizeBy: none
+		sourceColumn: end_time
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_depth
+		dataType: double
+		isHidden
+		lineageTag: c418ff27-6335-4cbf-97e7-9407aaa772a8
+		summarizeBy: sum
+		sourceColumn: start_depth
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_nox
+		dataType: double
+		isHidden
+		lineageTag: d56c8970-d908-4aaa-8e8e-2f90d163a30a
+		summarizeBy: sum
+		sourceColumn: total_nox
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_hc
+		dataType: double
+		isHidden
+		lineageTag: 76e93aba-2f7f-4d70-be6d-b14f1c95ba6c
+		summarizeBy: sum
+		sourceColumn: total_hc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_co
+		dataType: double
+		isHidden
+		lineageTag: a89693a8-4dfc-4d3a-9369-db36cc773cdd
+		summarizeBy: sum
+		sourceColumn: total_co
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_pm
+		dataType: double
+		isHidden
+		lineageTag: 743fcb81-4256-431e-a31a-f39df769cf59
+		summarizeBy: sum
+		sourceColumn: total_pm
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_co2
+		dataType: double
+		isHidden
+		lineageTag: 59771d26-a044-4c9a-ba98-485be97f4cfd
+		summarizeBy: sum
+		sourceColumn: total_co2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_fuel
+		dataType: double
+		isHidden
+		lineageTag: 51f8adcf-5416-42e4-aec6-136c81bb71ba
+		summarizeBy: sum
+		sourceColumn: total_fuel
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_nox
+		dataType: double
+		isHidden
+		lineageTag: d5df0f96-0d3f-46fd-b55e-1b46e7b237f8
+		summarizeBy: sum
+		sourceColumn: optimum_nox
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_hc
+		dataType: double
+		isHidden
+		lineageTag: 8ca8837d-e8da-4a9b-af9e-bc5612cd1884
+		summarizeBy: sum
+		sourceColumn: optimum_hc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_co
+		dataType: double
+		isHidden
+		lineageTag: 9d28834f-d687-47c9-86c6-10158f6f28c6
+		summarizeBy: sum
+		sourceColumn: optimum_co
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_co2
+		dataType: double
+		isHidden
+		lineageTag: 201824f4-f4aa-4d85-a84e-6c4781ce6d45
+		summarizeBy: sum
+		sourceColumn: optimum_co2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_pm
+		dataType: double
+		isHidden
+		lineageTag: 472f621c-f4fe-459c-b2bd-35cca1126844
+		summarizeBy: sum
+		sourceColumn: optimum_pm
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_fuel
+		dataType: double
+		isHidden
+		lineageTag: 8b4d07ed-5de5-4bbe-abc6-6e20c716acab
+		summarizeBy: sum
+		sourceColumn: optimum_fuel
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column depth_drilled
+		dataType: double
+		isHidden
+		lineageTag: 1f63721b-3d6c-4fe2-aff9-bd93c95aafbd
+		summarizeBy: sum
+		sourceColumn: depth_drilled
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column average_engine_load
+		dataType: double
+		isHidden
+		lineageTag: 7bbb1c44-27f0-40c9-b1d9-6418e9d659f5
+		summarizeBy: average
+		sourceColumn: average_engine_load
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column average_engine_on
+		dataType: double
+		isHidden
+		lineageTag: d55c8687-19b6-442f-b438-1e08c5932140
+		summarizeBy: average
+		sourceColumn: average_engine_on
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_ghg
+		dataType: double
+		isHidden
+		lineageTag: 0e7ca053-f54a-4bef-bf65-ee75569adc7d
+		summarizeBy: sum
+		sourceColumn: total_ghg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column created_by
+		dataType: string
+		isHidden
+		lineageTag: 4507be8c-da8c-4f2a-a927-03aff29401a8
+		summarizeBy: none
+		sourceColumn: created_by
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_date
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 09bf6ac3-d61c-48a6-8f98-acaa4635ede7
+		summarizeBy: none
+		sourceColumn: created_date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_updated_by
+		dataType: string
+		isHidden
+		lineageTag: 3b2dab6e-730e-41ff-a8cc-2c1b2f498ac2
+		summarizeBy: none
+		sourceColumn: last_updated_by
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_updated_date
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 2c9c5c3d-1e79-489f-897e-27fff882f11a
+		summarizeBy: none
+		sourceColumn: last_updated_date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column sync_by
+		dataType: string
+		isHidden
+		lineageTag: 0a7dff24-cd38-4626-b9ed-ea9d0b9c5ca2
+		summarizeBy: none
+		sourceColumn: sync_by
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column sync_date
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: f2c3ac44-0d72-4b0e-be56-0e0e49a1d0c0
+		summarizeBy: none
+		sourceColumn: sync_date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column real_fuel
+		dataType: double
+		isHidden
+		lineageTag: 6102e28e-7f86-4110-8947-36e0ec3e2b42
+		summarizeBy: sum
+		sourceColumn: real_fuel
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column real_co2
+		dataType: double
+		isHidden
+		lineageTag: d249535a-b469-4068-aceb-0da8e4fa7cc2
+		summarizeBy: sum
+		sourceColumn: real_co2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_engines_on
+		dataType: double
+		isHidden
+		lineageTag: 3c53b0cd-d663-43fc-a5be-a0a29d99bf10
+		summarizeBy: sum
+		sourceColumn: optimum_engines_on
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_n20
+		dataType: double
+		isHidden
+		lineageTag: f588ad51-af23-4dc0-8d34-30a1e9451648
+		summarizeBy: sum
+		sourceColumn: total_n20
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_n20
+		dataType: double
+		isHidden
+		lineageTag: d6d89b5e-8177-435d-831c-994017cc64f6
+		summarizeBy: sum
+		sourceColumn: optimum_n20
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_methane
+		dataType: double
+		isHidden
+		lineageTag: 2e855ad7-2d68-497b-8578-835d1b36443a
+		summarizeBy: sum
+		sourceColumn: total_methane
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_methane
+		dataType: double
+		isHidden
+		lineageTag: 06fa8870-6b99-4b8d-97de-16795680767f
+		summarizeBy: sum
+		sourceColumn: optimum_methane
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column optimum_engine_load
+		dataType: double
+		isHidden
+		lineageTag: 4ec2c02e-16c0-4d53-be0a-fd0ab7cc3b9b
+		summarizeBy: sum
+		sourceColumn: optimum_engine_load
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Well ID Nbr'
+		dataType: string
+		lineageTag: 22d2f80f-9341-4222-93c5-1760fd8b67b7
+		summarizeBy: none
+		sourceColumn: Well ID Nbr
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well ID'
+		dataType: string
+		lineageTag: 725f4033-955a-4834-91b5-1f8430f22ce0
+		summarizeBy: none
+		sourceColumn: Well ID
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Event Name'
+		dataType: string
+		lineageTag: 79678d77-dac4-4018-a063-042299d4c2f1
+		summarizeBy: none
+		sourceColumn: Event Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'End Depth'
+		dataType: double
+		isHidden
+		lineageTag: 2179e78d-ee66-404c-ace2-5fb6b147b1ea
+		summarizeBy: sum
+		sourceColumn: End Depth
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Average_sp_recomm_gen
+		dataType: double
+		lineageTag: 4415f014-0d09-4cc3-b40b-d9708a115ca4
+		summarizeBy: sum
+		sourceColumn: Average_sp_recomm_gen
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'sum sp recomm gen'
+		dataType: double
+		lineageTag: 49bafc74-d981-421a-88e4-7bc55c733951
+		summarizeBy: sum
+		sourceColumn: sum sp recomm gen
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Time on Well'
+		dataType: double
+		lineageTag: 10d5afff-b5fc-46ee-81fd-29fba6e582f3
+		summarizeBy: sum
+		sourceColumn: Total Time on Well
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Emission Event Result-37a948e0-7580-41a7-8ce9-a6a48b1a96ed' = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(Servername, Database),
+				    rigcloud_esg_emission_event_results = Source{[Schema="rigcloud_esg",Item="emission_event_results"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(rigcloud_esg_emission_event_results,{"total_power_generated"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Columns",{{"well_id", "Well ID"}, {"well_id_nbr", "Well ID Nbr"}, {"event_name", "Event Name"}, {"end_depth", "End Depth"}, {"avg_sp_recomm_gen", "Average_sp_recomm_gen"}, {"sum_sp_recomm_gen", "sum sp recomm gen"}, {"total_time_on_well", "Total Time on Well"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

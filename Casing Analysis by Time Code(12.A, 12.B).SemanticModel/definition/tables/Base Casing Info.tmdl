@@ -1,0 +1,299 @@
+table 'Base Casing Info'
+	lineageTag: 19e41919-7e71-47fb-a829-26b7276f0f5b
+	sourceLineageTag: e24f0f95-39df-459b-874d-11f13c82a82c
+
+	column 'Well Section'
+		dataType: string
+		lineageTag: 3f1f898b-5642-4adc-9772-e8439a42fcb8
+		sourceLineageTag: 40bbc9e4-e701-4e8a-aa0e-e1caf69fbdfb
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Section
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Id Nbr'
+		dataType: string
+		lineageTag: f5057f09-1dbc-4ec6-9d65-69348896e395
+		sourceLineageTag: 62e09bb3-cb7d-4b96-8c78-20c649b9fb9a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Id Nbr
+
+		annotation SummarizationSetBy = User
+
+	column 'District Key'
+		dataType: double
+		isHidden
+		lineageTag: 55410d93-964b-4f02-a496-8ad51025228a
+		sourceLineageTag: c4862e3f-5e04-41f3-bfae-766f8d75970f
+		dataCategory: Uncategorized
+		summarizeBy: count
+		sourceColumn: District Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Id Nbr0'
+		dataType: string
+		isHidden
+		lineageTag: 8b8ba285-8141-4014-a1c9-2c1aafec8f13
+		sourceLineageTag: a253b33c-bf3e-41cd-81cc-7f9b61ae8212
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Id Nbr0
+
+		annotation SummarizationSetBy = User
+
+	column 'Spud Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 989cac4f-2c42-48fa-a64a-15d4dd479943
+		sourceLineageTag: 5a740085-9dee-41dd-ac8d-5f4c5c63fbb8
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Spud Date
+
+		variation Variation
+			isDefault
+			relationship: 05df9620-b013-4da5-a1ae-c15dfc85631f
+			defaultHierarchy: LocalDateTable_d59f0a9a-7625-492f-8a22-178be89c72cb.'Date Hierarchy'
+
+		annotation SummarizationSetBy = User
+
+	column Rig
+		dataType: string
+		lineageTag: 017ac958-48fd-4796-86e6-a4d006366da0
+		sourceLineageTag: 28fdc566-cb3c-4cf9-9484-f95622f440a4
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Rig
+
+		annotation SummarizationSetBy = User
+
+	column 'Release Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 18219086-1ba4-4c0f-86dd-efb978665dd1
+		sourceLineageTag: 6ae496ca-9696-4041-8f96-045b0e9ce187
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Release Date
+
+		variation Variation
+			isDefault
+			relationship: 70b8f23d-1d74-4629-b4e7-ebeddf2d06c7
+			defaultHierarchy: LocalDateTable_c5daf817-3361-4aba-8b19-1b6a8e068da3.'Date Hierarchy'
+
+		annotation SummarizationSetBy = User
+
+	column 'Customer Key'
+		dataType: double
+		isHidden
+		lineageTag: 37b9c375-42d1-454f-a134-e033aded40b4
+		sourceLineageTag: f7ba1a13-98e5-4ca2-ade2-7d0788486bcc
+		dataCategory: Uncategorized
+		summarizeBy: count
+		sourceColumn: Customer Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Event Size Key'
+		dataType: double
+		isHidden
+		lineageTag: 33965571-dc52-423a-b80f-856b6d138754
+		sourceLineageTag: 01807299-191a-4566-b1fb-ba3df32137b3
+		dataCategory: Uncategorized
+		summarizeBy: count
+		sourceColumn: Event Size Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Well DD Provider Key'
+		dataType: double
+		isHidden
+		lineageTag: f43bdfb7-7653-4caf-9bbe-a1db42fe0ddb
+		sourceLineageTag: e2983ea0-ce44-4003-b437-fe864a60332a
+		dataCategory: Uncategorized
+		summarizeBy: count
+		sourceColumn: Well DD Provider Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Casing Connection Time(Mins)'
+		dataType: double
+		lineageTag: 94cde3a7-2558-457a-af50-3a838b36f73a
+		sourceLineageTag: 53663468-a731-403f-9399-f956e9500c7a
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Casing Connection Time(Mins)
+
+		annotation SummarizationSetBy = User
+
+	column 'Number of Casing Connections'
+		dataType: double
+		lineageTag: cd67270b-de97-4f42-96ae-3468ee085d3f
+		sourceLineageTag: 8fffa7e1-3cba-4031-a0f1-8cd0161e33d9
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number of Casing Connections
+
+		annotation SummarizationSetBy = User
+
+	column 'Number of Joints'
+		dataType: double
+		lineageTag: cb845625-4ce0-4db9-b124-205b8f37a9a7
+		sourceLineageTag: b7810428-bf7d-48fe-9233-3b665d789f3d
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number of Joints
+
+		annotation SummarizationSetBy = User
+
+	column 'Total Time Run Casing Event'
+		dataType: double
+		lineageTag: 746eccd1-daf3-4acb-b81e-05cded480811
+		sourceLineageTag: be9339b4-9166-465b-955b-701fadac60da
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Total Time Run Casing Event
+
+		annotation SummarizationSetBy = User
+
+	column 'Provider Name'
+		dataType: string
+		lineageTag: e9cb6cc2-8a09-4446-83aa-f86235a02825
+		sourceLineageTag: 80e9bc72-5eed-4ccc-88b5-d52d8bfd0539
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Provider Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Casing Size'
+		dataType: double
+		lineageTag: c0a09537-90b8-48b2-b75b-920e9f225416
+		sourceLineageTag: 7fe49a0e-67ba-4da4-b9a7-0f5e8e4bd538
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Casing Size
+
+		changedProperty = SummarizeBy
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Location'
+		dataType: string
+		lineageTag: 6997e822-9d45-4c02-8162-6c76d3b2f9c2
+		sourceLineageTag: cd05a35a-f6b6-49fb-80c6-0e87f057ba90
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Location
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Name'
+		dataType: string
+		lineageTag: 906e608b-e68e-4f98-9015-5e1ff92e4757
+		sourceLineageTag: bf6f6532-0091-4784-b0f4-000c9d9f98c1
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Name
+
+		annotation SummarizationSetBy = User
+
+	column Operator
+		dataType: string
+		lineageTag: f2932341-8348-469d-a67b-a5ecc5bf9e01
+		sourceLineageTag: 5f05d436-1e6d-4ecc-b087-26f43341ff47
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Operator
+
+		annotation SummarizationSetBy = User
+
+	column 'End Hole Depth'
+		dataType: double
+		lineageTag: b6002be8-8bf8-411a-bcc5-260ce90e398f
+		sourceLineageTag: c2126510-b1a0-4f9b-a9eb-561162201877
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: End Hole Depth
+
+		annotation SummarizationSetBy = User
+
+	column 'Tour Number'
+		dataType: string
+		lineageTag: 06405fd2-a004-43e8-9605-3a60f53d03ba
+		sourceLineageTag: 3a393502-e1d8-4671-9a32-a0a5c67a2f36
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Tour Number
+
+		annotation SummarizationSetBy = User
+
+	column 'Employee Number'
+		dataType: double
+		isHidden
+		lineageTag: b6329e71-2845-414f-acd6-b9fec8b23fa9
+		sourceLineageTag: f33c8a97-841a-429a-9ae0-6cacc2274ccb
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Employee Number
+
+		annotation SummarizationSetBy = User
+
+	column Driller
+		dataType: string
+		lineageTag: ef60751f-551b-4fd1-920e-fb60690d1051
+		sourceLineageTag: 13d6e57e-0139-4873-bf1d-cb7f0270ecba
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Driller
+
+		annotation SummarizationSetBy = User
+
+	column 'Rpt Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 74117497-55af-468c-8dde-90b0d73e2a0c
+		sourceLineageTag: 666719d5-f4ee-4359-a0a4-4e5b6685f066
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Rpt Date
+
+		variation Variation
+			isDefault
+			relationship: 83f44334-4c36-44ae-a31c-577a06a6b45d
+			defaultHierarchy: LocalDateTable_8612ecb7-12bd-4885-9ef2-eea8a629679b.'Date Hierarchy'
+
+		annotation SummarizationSetBy = User
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 82332d87-be1d-4557-ab74-0c4ed1f00fcf
+		sourceLineageTag: c8feede7-d4d2-4e5c-9eb2-6ccf86345248
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Month Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Job Key'
+		dataType: double
+		isHidden
+		lineageTag: 1d691d70-add2-439c-ab34-6a9ac43345ad
+		sourceLineageTag: dda9be10-9ead-4f6f-ae36-4b92b648e402
+		dataCategory: Uncategorized
+		summarizeBy: count
+		sourceColumn: Well Job Key
+
+		annotation SummarizationSetBy = User
+
+	partition 'Base Casing Info' = entity
+		mode: directQuery
+		source
+			entityName: Base Casing Info
+			expressionSource: 'DirectQuery to AS - Base Casing Info'
+
+	annotation PBI_ResultType = Exception
+

@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Base Casing Info","Measure Table","Workspace_ID","Dataflow_ID"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.138.1004.0 (24.11)
+
+ref table 'Base Casing Info'
+ref table 'Measure Table'
+ref table DateTableTemplate_4742eabd-dbdc-4dce-96d2-833ef94b8325
+ref table LocalDateTable_d59f0a9a-7625-492f-8a22-178be89c72cb
+ref table LocalDateTable_c5daf817-3361-4aba-8b19-1b6a8e068da3
+ref table LocalDateTable_8612ecb7-12bd-4885-9ef2-eea8a629679b
+
+ref cultureInfo en-US
+

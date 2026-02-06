@@ -1,0 +1,64 @@
+table 'OPS Hierarchy'
+	lineageTag: c25b8870-3bf7-4949-ae18-22474989cf52
+
+	column 'Business Unit'
+		dataType: string
+		lineageTag: b519f854-0216-41f5-9436-6b0baa5dc982
+		summarizeBy: none
+		sourceColumn: Business Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Geo Market'
+		dataType: string
+		lineageTag: 9169efb3-1ab4-4d68-a184-2e1d14775946
+		summarizeBy: none
+		sourceColumn: Geo Market
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: ad7cade8-8841-456f-84bb-f47b3d56f7df
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: string
+		lineageTag: eaa08a06-feb2-4219-9188-79bb0b92cd93
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPS_HX_KEY
+		dataType: double
+		isHidden
+		lineageTag: 3e346d80-d718-4e1c-8501-0f2be1fa12b1
+		summarizeBy: none
+		sourceColumn: OPS_HX_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'OPS Hierarchy' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"Workspace" = Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    #"Dataflow" = #"Workspace"{[dataflowId=OPS_CC_Dataflow_ID]}[Data],
+				    #"OPS Dim" = #"Dataflow"{[entity="OPS Dim",version=""]}[Data],
+				    #"Removed Other Columns" = Table.SelectColumns(#"OPS Dim",{"BUSINESS_UNIT", "GEO_MARKET_DESC", "REGION", "AREA", "OPS_HX_KEY"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Other Columns",{{"AREA", "Area"}, {"REGION", "Region"}, {"GEO_MARKET_DESC", "Geo Market"}, {"BUSINESS_UNIT", "Business Unit"}})
+				   in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,687 @@
+table 'Operations KPI Data'
+	lineageTag: 423c8aa5-f3e2-4c0e-885b-e7e48f905ca0
+
+	column Date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 7c7df6af-66df-4b5c-8de5-9869dcd4a585
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: 6bbb291f-e7ed-4aab-a330-f411ee2bffc2
+			defaultHierarchy: LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'District UID'
+		dataType: string
+		isHidden
+		lineageTag: 223f71a4-120f-4aff-9902-c2756b924b41
+		summarizeBy: none
+		sourceColumn: District UID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: string
+		lineageTag: 957aae69-c495-4117-bbab-c706b5852320
+		summarizeBy: none
+		sourceColumn: Area
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig Name'
+		dataType: string
+		lineageTag: 904f80fb-011f-40f8-8d02-e5013134f630
+		summarizeBy: none
+		sourceColumn: Rig Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Type Key'
+		dataType: double
+		isHidden
+		lineageTag: 6d1dc698-9f52-43fe-a46e-6dfea87aafde
+		summarizeBy: count
+		sourceColumn: Unit Type Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Type Name'
+		dataType: string
+		lineageTag: f537b145-cca2-4d93-951d-93ce48fa1ee7
+		summarizeBy: none
+		sourceColumn: Unit Type Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Calendar Month'
+		dataType: string
+		lineageTag: 31be6baf-bbd3-4fff-ba51-8fcbf9b52eaf
+		summarizeBy: none
+		sourceColumn: Calendar Month
+
+		changedProperty = IsHidden
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Calendar Month Name'
+		dataType: string
+		lineageTag: 53a93bab-fa0a-46ec-9251-2a0e399fe2aa
+		summarizeBy: none
+		sourceColumn: Calendar Month Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Business Unit'
+		dataType: string
+		lineageTag: 27f0dcdf-8744-44e3-9e5a-42e78ac66d40
+		summarizeBy: none
+		sourceColumn: Business Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: 6af3c259-caae-4e9e-8099-2085e36cd5fb
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center Subtype'
+		dataType: string
+		lineageTag: f07acb5e-13cf-4e28-a6d7-7463e2f4805c
+		summarizeBy: none
+		sourceColumn: Cost Center Subtype
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Geo Market UID'
+		dataType: string
+		isHidden
+		lineageTag: 48a65e0b-d701-465c-a13e-175e480f610f
+		summarizeBy: none
+		sourceColumn: Geo Market UID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Geo Market'
+		dataType: string
+		lineageTag: a4fb6715-d974-4da0-90f9-9426fba59648
+		summarizeBy: none
+		sourceColumn: Geo Market
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region UID'
+		dataType: string
+		isHidden
+		lineageTag: 5960ee66-5616-402e-95d8-da92b1dd4147
+		summarizeBy: none
+		sourceColumn: Region UID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 067ba515-9e69-4adc-a712-8fc02e3cead0
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Job Key'
+		dataType: string
+		lineageTag: 077805d4-1ac9-4c3e-8df3-08e9888c79dc
+		summarizeBy: none
+		sourceColumn: Well Job Key
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Name'
+		dataType: string
+		lineageTag: 20e0f87b-0038-4ec1-b260-628fea3caaca
+		summarizeBy: none
+		sourceColumn: Well Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Number'
+		dataType: string
+		lineageTag: f9caa7ef-0303-4040-bff8-f6ac6d45231f
+		summarizeBy: none
+		sourceColumn: Well Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well API Number'
+		dataType: string
+		lineageTag: 146cba7f-381d-4d19-8bc9-1f9e653e3573
+		summarizeBy: none
+		sourceColumn: Well API Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operator Name'
+		dataType: string
+		lineageTag: b0795535-3e8f-4a89-b0a8-b3ddff158e79
+		summarizeBy: none
+		sourceColumn: Operator Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cx Date Id'
+		dataType: double
+		isHidden
+		lineageTag: 73eb8312-f04d-4c5e-a99d-9de480726d29
+		summarizeBy: count
+		sourceColumn: Cx Date Id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Release Date'
+		dataType: string
+		lineageTag: ac4aa083-e7f4-4b0a-9fa3-19a079894fb8
+		summarizeBy: none
+		sourceColumn: Release Date
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Spud Date'
+		dataType: string
+		lineageTag: f6f8d4e9-5767-4de0-a2c8-49f3db4b0894
+		summarizeBy: none
+		sourceColumn: Spud Date
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center Key'
+		dataType: double
+		isHidden
+		lineageTag: 366a2059-636e-4443-838a-3b5de7a017c9
+		summarizeBy: count
+		sourceColumn: Cost Center Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Ops Hx Key'
+		dataType: string
+		isHidden
+		lineageTag: 632009f6-c605-4f3d-8a01-2244126cc2a2
+		summarizeBy: none
+		sourceColumn: Ops Hx Key
+
+		changedProperty = IsHidden
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Driller Name'
+		dataType: string
+		lineageTag: f4c440f0-4c6f-40fb-a673-5f84af84a66d
+		summarizeBy: none
+		sourceColumn: Driller Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'End Bit Depth'
+		dataType: double
+		lineageTag: 82559bd5-a6fc-46e6-ba3b-2696469ab36a
+		summarizeBy: sum
+		sourceColumn: End Bit Depth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Weight To Slip Duration'
+		dataType: double
+		lineageTag: 12b9bfd5-d3b0-4c85-b5b9-1f353cf6a80b
+		summarizeBy: sum
+		sourceColumn: Weight To Slip Duration
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Weight To Slip Count'
+		dataType: double
+		lineageTag: 97d1fd9a-3dc4-424f-bacc-efbbcbe6373b
+		summarizeBy: sum
+		sourceColumn: Weight To Slip Count
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Slip To Weight Duration'
+		dataType: double
+		lineageTag: d387d325-6105-4ee9-91a9-79458655be6e
+		summarizeBy: sum
+		sourceColumn: Slip To Weight Duration
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Slip To Weight Count'
+		dataType: double
+		lineageTag: b362ef6c-4bb9-4852-a362-fbe5be683676
+		summarizeBy: sum
+		sourceColumn: Slip To Weight Count
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Slip To Slip Duration'
+		dataType: double
+		lineageTag: ad44850f-b1ef-4d32-ac60-481f3f352263
+		summarizeBy: sum
+		sourceColumn: Slip To Slip Duration
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Slip To Slip Count'
+		dataType: double
+		lineageTag: 5ea65f16-7dd9-4008-91b6-109b7655e712
+		summarizeBy: sum
+		sourceColumn: Slip To Slip Count
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Downtime Hours'
+		dataType: double
+		lineageTag: af5064af-c88c-48ea-902d-26eeb13628c4
+		summarizeBy: sum
+		sourceColumn: Downtime Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Operating Hours'
+		dataType: double
+		lineageTag: 4a51558c-b713-4185-a753-1de676bd0ead
+		summarizeBy: sum
+		sourceColumn: Total Operating Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Casing Connection Time Hrs'
+		dataType: double
+		lineageTag: 0fe8f1fe-492d-41ef-89f9-c6375060ec25
+		summarizeBy: sum
+		sourceColumn: Casing Connection Time Hrs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number Of Joints'
+		dataType: int64
+		lineageTag: ab6ab413-ab8d-4e01-babc-528c98fc5d8f
+		summarizeBy: sum
+		sourceColumn: Number Of Joints
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number Of Casing Connections'
+		dataType: int64
+		lineageTag: 556dbb54-3d96-4be2-94b1-8debe9686b4d
+		summarizeBy: sum
+		sourceColumn: Number Of Casing Connections
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Time Run Casing Event'
+		dataType: double
+		lineageTag: dd33354b-d853-48ce-bf02-820879f0a859
+		summarizeBy: sum
+		sourceColumn: Total Time Run Casing Event
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'End Hole Depth'
+		dataType: double
+		lineageTag: f3829a2b-be29-4ffb-979d-70910e536619
+		summarizeBy: sum
+		sourceColumn: End Hole Depth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RIH Connection Time Mins'
+		dataType: double
+		lineageTag: b1839767-a7d6-47bd-afc4-050a9b7fc5d4
+		summarizeBy: sum
+		sourceColumn: RIH Connection Time Mins
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'POOH Time Hrs Cased'
+		dataType: double
+		lineageTag: 815f8ed1-5ad5-4fa8-9f3d-c0446289678e
+		summarizeBy: sum
+		sourceColumn: POOH Time Hrs Cased
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'POOH Connection Time Mins'
+		dataType: double
+		lineageTag: 23098cdf-f902-4cee-ba68-e7de589d9257
+		summarizeBy: sum
+		sourceColumn: POOH Connection Time Mins
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number Of RIH Connections'
+		dataType: int64
+		lineageTag: 98d2c728-c7ae-47a1-b396-291ac9a30cc6
+		summarizeBy: sum
+		sourceColumn: Number Of RIH Connections
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number Of POOH Connections'
+		dataType: int64
+		lineageTag: cc7ff7c9-cf7e-4280-b786-db7632f52a99
+		summarizeBy: sum
+		sourceColumn: Number Of POOH Connections
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RIH Time Hrs Cased'
+		dataType: double
+		lineageTag: 829081f2-b4dc-4cbf-a444-fc1e0a2d9ebc
+		summarizeBy: sum
+		sourceColumn: RIH Time Hrs Cased
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'BOP Testing Time Hrs'
+		dataType: double
+		lineageTag: 955844bd-6857-4d28-a32a-756409a7989e
+		summarizeBy: sum
+		sourceColumn: BOP Testing Time Hrs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'BOP N/U Time Hrs'
+		dataType: double
+		lineageTag: 6592c6be-1ad0-49e8-ba23-12069d448b9a
+		summarizeBy: sum
+		sourceColumn: BOP N/U Time Hrs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'BOP N/D Time Hrs'
+		dataType: double
+		lineageTag: f0d174aa-da49-4a6c-8253-56823aea6ba8
+		summarizeBy: sum
+		sourceColumn: BOP N/D Time Hrs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number Of BOP Testing Connections'
+		dataType: int64
+		lineageTag: 65b63eb6-6955-417d-918d-7f716b486707
+		summarizeBy: sum
+		sourceColumn: Number Of BOP Testing Connections
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number Of BOP N/U Connections'
+		dataType: int64
+		lineageTag: 73058ef4-439b-45ae-aab2-60daed11a423
+		summarizeBy: sum
+		sourceColumn: Number Of BOP N/U Connections
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number Of BOP N/D Connections'
+		dataType: int64
+		lineageTag: cf0496fb-1721-4e73-a687-3f086f8306de
+		summarizeBy: sum
+		sourceColumn: Number Of BOP N/D Connections
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'POOH Trip Speed Distance'
+		dataType: double
+		lineageTag: 6951de49-5e49-4a98-b770-bf0361b55970
+		summarizeBy: sum
+		sourceColumn: POOH Trip Speed Distance
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RIH Trip Speed Distance'
+		dataType: double
+		lineageTag: 2b201626-16ff-4e5c-8a14-279718033097
+		summarizeBy: sum
+		sourceColumn: RIH Trip Speed Distance
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'POOH Time Hrs Open'
+		dataType: double
+		lineageTag: 71f86d80-3d63-4d93-96d6-950fa0abc5c0
+		summarizeBy: sum
+		sourceColumn: POOH Time Hrs Open
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'POOH Trip Speed Distance Open'
+		dataType: double
+		lineageTag: 7f75f26b-025e-4af6-90d6-7982bb17608c
+		summarizeBy: sum
+		sourceColumn: POOH Trip Speed Distance Open
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RIH Time Hrs Open'
+		dataType: double
+		lineageTag: 62f8187d-4fe9-48ae-a16a-5ba98920afe4
+		summarizeBy: sum
+		sourceColumn: RIH Time Hrs Open
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RIH Trip Speed Distance Open'
+		dataType: double
+		lineageTag: 1a86ff36-6e32-4564-858a-2490f67bc9a2
+		summarizeBy: sum
+		sourceColumn: RIH Trip Speed Distance Open
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Rig Type'
+		dataType: string
+		lineageTag: 02ae4810-082a-4f90-8dde-3e800c89f336
+		summarizeBy: none
+		sourceColumn: Rig Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Actual Depth'
+		dataType: double
+		lineageTag: 90955c3e-aaca-45ed-9531-bb4277e97d80
+		summarizeBy: sum
+		sourceColumn: Actual Depth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'BOP N/U Completed Hrs'
+		dataType: double
+		lineageTag: 8c13a683-d721-4022-9e58-16bbb4b0417b
+		summarizeBy: sum
+		sourceColumn: BOP N/U Completed Hrs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Operator Group'
+		dataType: string
+		lineageTag: 76bc990b-7285-4170-af06-39237d6907f4
+		summarizeBy: none
+		sourceColumn: Operator Group
+
+		annotation SummarizationSetBy = Automatic
+
+	column County
+		dataType: string
+		lineageTag: 10fdb296-0aa7-422f-bb34-91f35234ef9d
+		summarizeBy: none
+		sourceColumn: County
+
+		annotation SummarizationSetBy = Automatic
+
+	column Basin
+		dataType: string
+		lineageTag: 40b251cd-789e-42d6-abcf-a0909edd1f21
+		summarizeBy: none
+		sourceColumn: Basin
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig Manager - Day'
+		dataType: string
+		lineageTag: eab93af1-8f77-416b-8944-f7543d0ed1ab
+		summarizeBy: none
+		sourceColumn: Rig Manager - Day
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig Manager - Night'
+		dataType: string
+		lineageTag: 4fc111fe-c838-4ade-8397-b7186c6b30ab
+		summarizeBy: none
+		sourceColumn: Rig Manager - Night
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Operations KPI Data-c3567c3c-6608-444b-a883-a00db7025b8a' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    Workspace_ID= Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    Dataflow = Workspace_ID{[dataflowId=Dataflow_ID]}[Data],
+				    #"myCoE - Ops Data Last 24 Months_" = Dataflow{[entity="myCoE - Ops Data Last 24 Months",version=""]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(#"myCoE - Ops Data Last 24 Months_",{{"LEVEL5", "Area_Name"}, {"DRILLER", "Driller"}, {"RIG_NBR_NME", "Rig_Name"}, {"UNIT_TYPE_DESC", "Unit_Type_Name"}, {"COMPANY_UID", "Business_Unit_Name"}, {"DIVISION_UID", "Geo_Market_Name"}, {"WELL_ID_NBR", "Well_Number"}, {"DATE_KEY", "Report_Date"}}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Renamed Columns",{{"Report_Date", type date}}),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Changed Type",{{"CUSTOMER_NAME", "Operator_Name"}, {"Driller", "Driller_Name"}, {"RIHCONNECTIONTIMEMINS", "RIH_CONNECTION_TIME_MINS"}, {"WEIGHTTOSLIPDURATION", "WEIGHT_TO_SLIP_DURATION"}, {"WEIGHTTOSLIPCOUNT", "WEIGHT_TO_SLIP_COUNT"}, {"SLIPTOWEIGHTDURATION", "SLIP_TO_WEIGHT_DURATION"}, {"SLIPTOWEIGHTCOUNT", "SLIP_TO_WEIGHT_COUNT"}, {"SLIPTOSLIPDURATION", "SLIP_TO_SLIP_DURATION"}, {"SLIPTOSLIPCOUNT", "SLIP_TO_SLIP_COUNT"}, {"POOHTIMEHRSCASED", "POOH_TIME_HRS_CASED"}, {"POOHCONNECTIONTIMEMINS", "POOH_CONNECTION_TIME_MINS"}, {"NUMBEROFRIHCONNECTIONS", "NUMBER_OF_RIH_CONNECTIONS"}, {"NUMBEROFPOOHCONNECTIONS", "NUMBER_OF_POOH_CONNECTIONS"}, {"RIHTIMEHRSCASED", "RIH_TIME_HRS_CASED"}, {"DOWNTIMEHOURS", "DOWN_TIME_HOURS"}, {"TOTALOPERATINGHOURS", "TOTAL_OPERATING_HOURS"}, {"CASINGCONNECTIONTIMEHRS", "CASING_CONNECTION_TIME_HRS"}, {"BOPTESTINGTIMEHRS", "BOP_TESTING_TIME_HRS"}, {"BOPNUTIMEHRS", "BOP_NU_TIME_HRS"}, {"BOPNDTIMEHRS", "BOP_ND_TIME_HRS"}, {"NUMBEROFJOINTS", "NUMBER_OF_JOINTS"}, {"NUMBEROFCASINGCONNECTIONS", "NUMBER_OF_CASING_CONNECTIONS"}, {"NUMBEROFBOPTESTINGCONNECTIONS", "NUMBER_OF_BOP_TESTING_CONNECTIONS"}, {"NUMBEROFBOPNUCONNECTIONS", "NUMBER_OF_BOP_NU_CONNECTIONS"}, {"NUMBEROFBOPNDCONNECTIONS", "NUMBER_OF_BOP_ND_CONNECTIONS"}, {"TOTALTIMERUNCASINGEVENT", "TOTAL_TIME_RUN_CASING_EVENT"}, {"ENDHOLEDEPTH", "END_HOLE_DEPTH"}, {"POOHTRIPSPEEDDISTANCE", "POOH_TRIP_SPEED_DISTANCE"}, {"RIHTRIPSPEEDDISTANCE", "RIH_TRIP_SPEED_DISTANCE"}, {"POOHTIMEHRSOPEN", "POOH_TIME_HRS_OPEN"}, {"POOHTRIPSPEEDDISTANCEOPEN", "POOH_TRIP_SPEED_DISTANCE_OPEN"}, {"RIHTIMEHRSOPEN", "RIH_TIME_HRS_OPEN"}, {"RIHTRIPSPEEDDISTANCEOPEN", "RIH_TRIP_SPEED_DISTANCE_OPEN"}, {"Report_Date", "Date"}, {"REGION_DESC", "Region_Name"}}),
+				    #"Renamed Columns2" = Table.TransformColumnNames(#"Renamed Columns1", each Text.Replace(_,"_"," ")),
+				    #"Proper Case" = Table.TransformColumnNames(#"Renamed Columns2", each Text.Proper(_)),
+				    #"custom_cap" = Table.TransformColumnNames(#"Proper Case", each Text.Replace(Text.Replace((Text.Replace(_,"Rih","RIH")),"Pooh", "POOH"), "Bop", "BOP")),
+				    #"Renamed Columns3" = Table.RenameColumns(custom_cap,{{"Endbitdepth", "End Bit Depth"}, {"Well Api Nbr", "Well API Number"}, {"BOP Nd Time Hrs", "BOP N/D Time Hrs"}, {"BOP Nu Time Hrs", "BOP N/U Time Hrs"}, {"Geo Market Name", "Geo Market UID"}, {"Division Desc", "Geo Market"}, {"Number Of BOP Nd Connections", "Number Of BOP N/D Connections"}, {"Number Of BOP Nu Connections", "Number Of BOP N/U Connections"}, {"Down Time Hours", "Downtime Hours"}, {"Area Name", "Area"}, {"Business Unit Name", "Business Unit"}, {"District Uid", "District UID"}, {"Region Name", "Region"}, {"Region Uid", "Region UID"}, {"Release Date Key", "Release Date"}, {"Spud Date Key", "Spud Date"}, {"Actualdepth", "Actual Depth"}}),
+				    #"Added Conditional Column" = Table.AddColumn(#"Renamed Columns3", "Rig Type", each if Text.StartsWith([Cost Center], "00X") then "PACE-X" else if Text.StartsWith([Cost Center], "00B") then "PACE-B" else null),
+				    #"Renamed Columns4" = Table.RenameColumns(#"Added Conditional Column",{{"BOPnucompletedhrs", "BOP N/U Completed Hrs"}, {"Rig Manager", "Rig Manager - Day"}, {"Addl Rig Manager Name", "Rig Manager - Night"}})
+				in
+				    #"Renamed Columns4"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

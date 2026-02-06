@@ -1,0 +1,22 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["KPI Events","Workspace_ID","Dataflow_ID"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.144.1155.0 (25.06)+46435b07013d2a234d7fd007083a9e70b8e79f1c
+
+ref table 'KPI Events'
+ref table DateTableTemplate_387d02e6-ea0a-43de-8ab6-a699b9316e0b
+ref table LocalDateTable_96c3b5e0-17bd-448e-9aed-b497c08cbedd
+ref table LocalDateTable_17d8871b-5f5a-4ffc-b86e-6963d5bed802
+ref table LocalDateTable_3a556229-ea74-4a25-935a-6c41998cc654
+
+ref cultureInfo en-US
+

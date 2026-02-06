@@ -1,0 +1,160 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.60\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":0,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "filters": "[{\"name\":\"aa87cb84ec197221992e\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Operations KPI Data\"}},\"Property\":\"Business Unit Name\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Business Unit Name\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'SANAD'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{}}]",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "SANAD Report",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "0d2b0097490ab95d41c5",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"09958689dade72c0841b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":390.57707509881425,\"y\":236.77470355731225,\"z\":9000,\"width\":436.1106719367589,\"height\":197.31225296442688,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Operations KPI Data.Downtime Hours)\"},{\"queryRef\":\"Sum(Operations KPI Data.Total Operating Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Downtime Hours)\",\"NativeReferenceName\":\"Downtime Hours\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Total Operating Hours)\",\"NativeReferenceName\":\"Total Operating Hours\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(Operations KPI Data.Downtime Hours)\":{\"displayName\":\"Downtime Hours\"},\"Sum(Operations KPI Data.Total Operating Hours)\":{\"displayName\":\"Total Operating Hours\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Sum(Operations KPI Data.Total Operating Hours)\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":6,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Sum(Operations KPI Data.Downtime Hours)\"}}],\"legend\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Downtime Hours vs Total Operating Hours'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 197.31,
+          "width": 436.11,
+          "x": 390.58,
+          "y": 236.77,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"206f64205297974d152d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":447.15724244771496,\"y\":108.07126258714176,\"z\":5000,\"width\":255.8017041053447,\"height\":131.8667699457785,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Measures Table.Average POOH Connection Time\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average POOH Connection Time\"},\"Name\":\"Measures Table.Average POOH Connection Time\",\"NativeReferenceName\":\"Average POOH Connection Time\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average POOH Connection Time\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'POOH Connection Time'\"}}},\"heading\":{\"expr\":{\"Literal\":{\"Value\":\"'Heading3'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}],\"divider\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"width\":{\"expr\":{\"Literal\":{\"Value\":\"3D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 131.87,
+          "width": 255.80,
+          "x": 447.16,
+          "y": 108.07,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"3c0d48b2c7c0700d7d9c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":239.93803253292023,\"y\":108.07126258714176,\"z\":4000,\"width\":177.47482571649886,\"height\":124.92641363284277,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(Operations KPI Data.Downtime Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Downtime Hours)\",\"NativeReferenceName\":\"Downtime Hours\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(Operations KPI Data.Downtime Hours)\":{\"displayName\":\"Downtime Hours\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Downtime Hours'\"}}},\"heading\":{\"expr\":{\"Literal\":{\"Value\":\"'Heading3'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}],\"divider\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"width\":{\"expr\":{\"Literal\":{\"Value\":\"3D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 124.93,
+          "width": 177.47,
+          "x": 239.94,
+          "y": 108.07,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"4a030355b2b5acca4ccd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":843.8893280632411,\"y\":236.77470355731225,\"z\":10000,\"width\":423.9683794466403,\"height\":193.26482213438734,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Operations KPI Data.Number Of BOP N/D Connections)\"},{\"queryRef\":\"Sum(Operations KPI Data.Number Of BOP N/U Connections)\"},{\"queryRef\":\"Sum(Operations KPI Data.Number Of BOP Testing Connections)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Number Of BOP N/D Connections\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Number Of BOP N/D Connections)\",\"NativeReferenceName\":\"BOP N/D Connections\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Number Of BOP N/U Connections\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Number Of BOP N/U Connections)\",\"NativeReferenceName\":\"BOP N/U Connections\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Number Of BOP Testing Connections\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Number Of BOP Testing Connections)\",\"NativeReferenceName\":\"BOP Testing Connections\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Number Of BOP N/D Connections\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(Operations KPI Data.Number Of BOP N/D Connections)\":{\"displayName\":\"BOP N/D Connections\"},\"Sum(Operations KPI Data.Number Of BOP N/U Connections)\":{\"displayName\":\"BOP N/U Connections\"},\"Sum(Operations KPI Data.Number Of BOP Testing Connections)\":{\"displayName\":\"BOP Testing Connections\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":6,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Sum(Operations KPI Data.Number Of BOP Testing Connections)\"}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"legend\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"layout\":[{\"properties\":{\"clusteredGapSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'BOP Connections'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 193.26,
+          "width": 423.97,
+          "x": 843.89,
+          "y": 236.77,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"5e035550ed9203ccb013\",\"layouts\":[{\"id\":0,\"position\":{\"x\":33.391304347826086,\"y\":42.49802371541502,\"z\":3000,\"width\":336.9486166007905,\"height\":45.533596837944664,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"SANAD Region KPI Dashboard\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Arial Black\",\"fontSize\":\"14pt\",\"color\":\"#000000\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 45.53,
+          "width": 336.95,
+          "x": 33.39,
+          "y": 42.50,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"6b8900450407b270655e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":348.5,\"width\":335,\"height\":155,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]",
+          "height": 155.00,
+          "width": 335.00,
+          "x": 0.00,
+          "y": 348.50,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"7451a521ab818b8dd084\",\"layouts\":[{\"id\":0,\"position\":{\"x\":9.914794732765298,\"y\":108.07126258714176,\"z\":0,\"width\":195.32145623547638,\"height\":111.04570100697134,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(Operations KPI Data.Total Operating Hours)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Total Operating Hours)\",\"NativeReferenceName\":\"Total Operating Hours\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(Operations KPI Data.Total Operating Hours)\":{\"displayName\":\"Total Operating Hours\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Operating Hours'\"}}},\"heading\":{\"expr\":{\"Literal\":{\"Value\":\"'Heading3'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}],\"divider\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"width\":{\"expr\":{\"Literal\":{\"Value\":\"3D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 111.05,
+          "width": 195.32,
+          "x": 9.91,
+          "y": 108.07,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"83fa4bb286c6cc7708aa\",\"layouts\":[{\"id\":0,\"position\":{\"x\":390.57707509881425,\"y\":453.3122529644269,\"z\":12000,\"width\":436.1106719367589,\"height\":241.83399209486166,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Measures Table.Average Slip To Slip Drilling Connection Time\"},{\"queryRef\":\"Measures Table.Average Weight To Slip Drilling Connection Time\"},{\"queryRef\":\"Measures Table.Average Slip To Weight Drilling Connection Time\"},{\"queryRef\":\"Measures Table.Average Weight to Weight Drilling Connection Time\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m1\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average Slip To Slip Drilling Connection Time\"},\"Name\":\"Measures Table.Average Slip To Slip Drilling Connection Time\",\"NativeReferenceName\":\"Slip To Slip\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average Weight To Slip Drilling Connection Time\"},\"Name\":\"Measures Table.Average Weight To Slip Drilling Connection Time\",\"NativeReferenceName\":\"Weight To Slip\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average Slip To Weight Drilling Connection Time\"},\"Name\":\"Measures Table.Average Slip To Weight Drilling Connection Time\",\"NativeReferenceName\":\"Slip To Weight\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average Weight to Weight Drilling Connection Time\"},\"Name\":\"Measures Table.Average Weight to Weight Drilling Connection Time\",\"NativeReferenceName\":\"Weight to Weight\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average Slip To Slip Drilling Connection Time\"}}}]},\"columnProperties\":{\"Measures Table.Average Slip To Slip Drilling Connection Time\":{\"displayName\":\"Slip To Slip\"},\"Measures Table.Average Weight To Slip Drilling Connection Time\":{\"displayName\":\"Weight To Slip\"},\"Measures Table.Average Slip To Weight Drilling Connection Time\":{\"displayName\":\"Slip To Weight\"},\"Measures Table.Average Weight to Weight Drilling Connection Time\":{\"displayName\":\"Weight to Weight\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":6,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Measures Table.Average Weight to Weight Drilling Connection Time\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Drilling Connection Times'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 241.83,
+          "width": 436.11,
+          "x": 390.58,
+          "y": 453.31,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"8597573012b07cbcb1a4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1008.3346243222309,\"y\":108.07126258714176,\"z\":7000,\"width\":258.7761425251743,\"height\":131.8667699457785,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Measures Table.Average Trip Connection Time\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Trip Connection Time\"},\"Name\":\"Measures Table.Average Trip Connection Time\",\"NativeReferenceName\":\"Average Trip Connection Time\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Trip Connection Time\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Trip Connection Time'\"}}},\"heading\":{\"expr\":{\"Literal\":{\"Value\":\"'Heading3'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}],\"divider\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"width\":{\"expr\":{\"Literal\":{\"Value\":\"3D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 131.87,
+          "width": 258.78,
+          "x": 1008.33,
+          "y": 108.07,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"ccb455190a6e34078e3a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10.118577075098814,\"y\":453.3122529644269,\"z\":11000,\"width\":363.25691699604744,\"height\":253.97628458498025,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Operations KPI Data.Rig Name\",\"active\":true}],\"Y\":[{\"queryRef\":\"Measures Table.Average POOH Connection Time\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Rig Name\"},\"Name\":\"Operations KPI Data.Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average POOH Connection Time\"},\"Name\":\"Measures Table.Average POOH Connection Time\",\"NativeReferenceName\":\"Average POOH Connection Time\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average POOH Connection Time\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":5,\"Percent\":0}}}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 253.98,
+          "width": 363.26,
+          "x": 10.12,
+          "y": 453.31,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"cfdfb92a9e3916993800\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":35.41501976284585,\"z\":1000,\"width\":1280,\"height\":58.687747035573125,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.6}}}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 58.69,
+          "width": 1280.00,
+          "x": 0.00,
+          "y": 35.42,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"e07a5f321c2680391683\",\"layouts\":[{\"id\":0,\"position\":{\"x\":844.1949778434268,\"y\":453.7666174298375,\"z\":13000,\"width\":423.5155096011817,\"height\":242.00886262924666,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Measures Table.Average POOH Trip Speed CASED\"},{\"queryRef\":\"Measures Table.Average POOH Trip Speed OPEN\"},{\"queryRef\":\"Measures Table.Average RIH Trip Speed CASED\"},{\"queryRef\":\"Measures Table.Average RIH Trip Speed OPEN\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m1\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average POOH Trip Speed CASED\"},\"Name\":\"Measures Table.Average POOH Trip Speed CASED\",\"NativeReferenceName\":\"POOH Trip Speed CASED\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average POOH Trip Speed OPEN\"},\"Name\":\"Measures Table.Average POOH Trip Speed OPEN\",\"NativeReferenceName\":\"POOH Trip Speed OPEN\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average RIH Trip Speed CASED\"},\"Name\":\"Measures Table.Average RIH Trip Speed CASED\",\"NativeReferenceName\":\"RIH Trip Speed CASED\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average RIH Trip Speed OPEN\"},\"Name\":\"Measures Table.Average RIH Trip Speed OPEN\",\"NativeReferenceName\":\"RIH Trip Speed OPEN\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m1\"}},\"Property\":\"Average POOH Trip Speed CASED\"}}}]},\"columnProperties\":{\"Measures Table.Average POOH Trip Speed CASED\":{\"displayName\":\"POOH Trip Speed CASED\"},\"Measures Table.Average POOH Trip Speed OPEN\":{\"displayName\":\"POOH Trip Speed OPEN\"},\"Measures Table.Average RIH Trip Speed CASED\":{\"displayName\":\"RIH Trip Speed CASED\"},\"Measures Table.Average RIH Trip Speed OPEN\":{\"displayName\":\"RIH Trip Speed OPEN\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"layout\":[{\"properties\":{\"clusteredGapSize\":{\"expr\":{\"Literal\":{\"Value\":\"22D\"}}}}}],\"categoryAxis\":[{\"properties\":{\"preferredCategoryWidth\":{\"expr\":{\"Literal\":{\"Value\":\"180D\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"legend\":[{\"properties\":{\"position\":{\"expr\":{\"Literal\":{\"Value\":\"'BottomCenter'\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":6,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Measures Table.Average POOH Trip Speed CASED\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":6,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Measures Table.Average POOH Trip Speed OPEN\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Measures Table.Average RIH Trip Speed CASED\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Measures Table.Average RIH Trip Speed OPEN\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Cased vs Open Trip Speed'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 242.01,
+          "width": 423.52,
+          "x": 844.20,
+          "y": 453.77,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"e2f2650e566b3c6dc165\",\"layouts\":[{\"id\":0,\"position\":{\"x\":14.16600790513834,\"y\":232.72727272727272,\"z\":8000,\"width\":376.4110671936759,\"height\":200.34782608695653,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"areaChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Operations KPI Data.Total Operating Hours)\"}],\"Category\":[{\"queryRef\":\"Operations KPI Data.Date\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Operations KPI Data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Total Operating Hours\"}},\"Function\":0},\"Name\":\"Sum(Operations KPI Data.Total Operating Hours)\",\"NativeReferenceName\":\"Total Operating Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Date\"},\"Name\":\"Operations KPI Data.Date\",\"NativeReferenceName\":\"Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Date\"}}}]},\"columnProperties\":{\"Sum(Operations KPI Data.Total Operating Hours)\":{\"displayName\":\"Total Operating Hours\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 200.35,
+          "width": 376.41,
+          "x": 14.17,
+          "y": 232.73,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"f17b876206b02b8913c1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":749.5584817970566,\"y\":108.07126258714176,\"z\":6000,\"width\":232.99767621998453,\"height\":131.8667699457785,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Measures Table.Average RIH Connection Time\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average RIH Connection Time\"},\"Name\":\"Measures Table.Average RIH Connection Time\",\"NativeReferenceName\":\"Average RIH Connection Time\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average RIH Connection Time\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'RIH Connection Time'\"}}},\"heading\":{\"expr\":{\"Literal\":{\"Value\":\"'Heading3'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}],\"divider\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"width\":{\"expr\":{\"Literal\":{\"Value\":\"3D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 131.87,
+          "width": 233.00,
+          "x": 749.56,
+          "y": 108.07,
+          "z": 6000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Monthly Emission Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bd993c88-84a5-8373-4f90-33944f2279eb"
+  }
+}

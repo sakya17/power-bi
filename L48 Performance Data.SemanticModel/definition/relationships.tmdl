@@ -1,0 +1,195 @@
+relationship 91da0dc7-9586-43a2-ac65-ee2adb19f905
+	fromColumn: 'QD myCoE - Ops Data Last 24 Months'.COST_CENTER_KEY
+	toColumn: 'CC Dim'.COST_CENTER_KEY
+
+relationship ffc46781-5c18-4801-9df0-ad01fc0095ad
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'QD myCoE - Ops Data Last 24 Months'.OPS_HX_KEY
+	toColumn: 'QD OPS Dim'.OPS_HX_KEY
+
+relationship 50db524f-e2e3-46e2-aa5f-6571bd8771ca
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'QD myCoE - Ops Data Last 24 Months'.COST_CENTER
+	toColumn: 'CC Key Lookup'.'Cost Center Name'
+
+relationship 91ed05b4-ce4e-3b91-e251-48f0dccb63e5
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'QD Downtime Detail Report Last 24 Months (Release Date)'.'Cost Center'
+	toColumn: 'CC Dim'.COST_CENTER
+
+relationship d95795e6-34eb-4263-a4ae-e12e1b4f54d5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'QD myCoE - Ops Data Last 24 Months'.DATE_KEY
+	toColumn: LocalDateTable_b4283f07-26c8-4f68-804d-a4a4e1346c07.Date
+
+relationship 65790f1c-db52-42cd-967b-0d3c3a16b46c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Moves'.'Release Date'
+	toColumn: LocalDateTable_6eeda57a-98a3-49b6-8e66-88f671eb79f4.Date
+
+relationship 17c3c281-bafa-432b-a939-17894124f192
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Moves'.'Spud Date(Actual spud or section spud)'
+	toColumn: LocalDateTable_4c0b7d61-888c-44d4-b5ff-b7f73a554cd7.Date
+
+relationship 6eb58016-b81e-4d1a-87f8-4f08a0361aab
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Move - Walk'.'Release Date (MM/DD/YY HH:MM)'
+	toColumn: LocalDateTable_5d50b2f8-7079-4d67-b2d4-1569a37137a3.Date
+
+relationship 341d17dd-3318-470e-9364-e12ca84b198a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Move - Walk'.'Start BHA(MM/DD/YY HH:MM)'
+	toColumn: LocalDateTable_b4f7d8c7-3063-41c1-9c61-278e0ae8afa8.Date
+
+relationship 5ecbea07-49bf-45d3-965a-b4ac073586f1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Move - Walk'.'End BHA(MM/DD/YY HH:MM)'
+	toColumn: LocalDateTable_7f2ab2ad-8570-43e9-b7d2-6ac13ff340bd.Date
+
+relationship 157a50a0-bf35-4a5a-8e3b-38c750589c67
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Move - Walk'.'Spud (MM/DD/YY HH:MM)'
+	toColumn: LocalDateTable_92f2a7b5-1d18-47ef-977f-b5e6eacdb3b0.Date
+
+relationship 7a6fd98d-3399-4089-bf7d-d521234194dd
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Move - Walk'.'Start Nipple Up BOP (MM/DD/YY HH:MM)'
+	toColumn: LocalDateTable_c6f89d00-8482-4e7a-85aa-006289680481.Date
+
+relationship 3bc6fc24-99f2-4bc1-9347-253caf27860e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Move - Walk'.'Start Test BOP (MM/DD/YY HH:MM)'
+	toColumn: LocalDateTable_5dd1b88f-2b12-4ab3-8cf2-89033bbaadff.Date
+
+relationship cdea8d7a-5644-469a-82c4-e2a0d2358a72
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Move - Walk'.'Start Displace Mud (MM/DD/YY HH:MM)'
+	toColumn: LocalDateTable_429f69bd-6521-4793-a02e-aff9599c35d4.Date
+
+relationship 4dfb7914-17d2-487f-8049-aef02e149c1b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'QD myCoE - Ops Data Last 24 Months'.StartOfYearCheck
+	toColumn: LocalDateTable_66c79447-a959-4df8-954e-b3cc67cdba1f.Date
+
+relationship cd374e71-3a87-4793-817f-8433d4a2544e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'QD Downtime Detail Report Last 24 Months (Release Date)'.DATE_KEY
+	toColumn: LocalDateTable_592c3db8-fc37-4b0a-adb3-ff9930abddf4.Date
+
+relationship bc804a0b-903f-4405-b049-b9813a1a729a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Well Info'.CREATION_DATE
+	toColumn: LocalDateTable_d2b884aa-0a07-4bb0-a809-462a6b79c737.Date
+
+relationship 84a31629-5173-49ea-a103-1a56f979acc8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Well Info'.LAST_UPDATE_DATE
+	toColumn: LocalDateTable_cdd09ed8-9f0c-4638-be07-cc3df4842797.Date
+
+relationship AutoDetected_9e606d38-b7fb-4f05-8652-d1b88f060ec1
+	fromColumn: 'QD Downtime Detail Report Last 24 Months (Release Date)'.WELL_ID_NBR
+	toColumn: 'Well Info'.WELL_ID_NBR
+
+relationship AutoDetected_4ba3507e-43f7-4af8-aa6f-0dfa6fd1bc8a
+	fromColumn: 'QD myCoE - Ops Data Last 24 Months'.WELL_ID_NBR
+	toColumn: 'Well Info'.WELL_ID_NBR
+
+relationship AutoDetected_f341a0ad-7233-43ae-9086-a50ba2dc9f25
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'Time Info - Last 10 Years'.WELL_ID_NBR
+	toColumn: 'Well Info'.WELL_ID_NBR
+
+relationship AutoDetected_af136b73-dc93-40f3-839c-75991952a2f0
+	isActive: false
+	fromColumn: 'Well Info'.COST_CENTER_KEY
+	toColumn: 'CC Dim'.COST_CENTER_KEY
+
+relationship e32a457e-67a2-89ff-c50a-02177452ed32
+	toCardinality: many
+	fromColumn: 'Time Info - Last 10 Years'.RPT_DATE
+	toColumn: 'QD Downtime Detail Report Last 24 Months (Release Date)'.DATE_KEY
+
+relationship fdb4b501-9016-62c1-ca7e-e6e92c7b43e7
+	toCardinality: many
+	fromColumn: 'QD Downtime Detail Report Last 24 Months (Release Date)'.Time_Code
+	toColumn: 'Time Info - Last 10 Years'.TIME_CDE
+
+relationship 99c41e38-a209-41ec-82dc-f137bebcd3dd
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.Latest_RPT_DATE_Overall
+	toColumn: LocalDateTable_d901dbd3-a001-457a-a8e0-cd2a6f02403d.Date
+
+relationship c71881ce-9aac-4a59-9dfb-66ca146fa1ae
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.Latest_RPT_DATE
+	toColumn: LocalDateTable_8348181c-eb9a-4bf9-9726-fe7828b8a4ab.Date
+
+relationship afec7ac3-3f73-45b4-92c2-a1f15f0bff76
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Rig Moves'.'Acceptance Date'
+	toColumn: LocalDateTable_0927ebc1-3e6c-4783-8bd2-ffa737d2bd7a.Date
+
+relationship c7298452-2447-41ba-cef2-4d59917e4390
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'Time Info - Last 10 Years'.'DISTRICT_DESC (groups)'
+	toColumn: 'Rig Moves'.District
+
+relationship 02b026da-7614-4990-9a14-e98b49a60f3d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years (2)'.RPT_DATE
+	toColumn: LocalDateTable_39284d59-3c75-4e4f-a005-408e75de749e.Date
+
+relationship AutoDetected_94868798-8af9-4ac7-a9a9-1e7b3ce57aeb
+	fromColumn: 'Time Info - Last 10 Years (2)'.WELL_ID_NBR
+	toColumn: 'Well Info'.WELL_ID_NBR
+
+relationship 75b3cb5d-fc17-040c-0593-ea7aeda3f1c6
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'Time Info - Last 10 Years'.RPT_DATE
+	toColumn: 'Time Info - Last 10 Years (2)'.RPT_DATE
+
+relationship c2a2c7b7-4641-4a46-b554-c72e2a0efeec
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.EVENT_START_TIME
+	toColumn: LocalDateTable_13925026-aaf8-4751-94f8-588aedffef43.Date
+
+relationship 6bf06cf6-1811-4630-b73e-7e5f4c4cb7c5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.EVENT_END_TIME
+	toColumn: LocalDateTable_042f0557-1aa3-4923-967d-73d817178858.Date
+
+relationship 33c6cb1e-cf5a-4126-8c38-fabc139852af
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years (2)'.EVENT_START_TIME
+	toColumn: LocalDateTable_1e216542-c134-4356-8bf8-932a363b8f14.Date
+
+relationship 7a92c8ef-792b-4e57-b049-0e0472806282
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years (2)'.EVENT_END_TIME
+	toColumn: LocalDateTable_524c28c2-2e02-42fe-8341-12d1c4f46270.Date
+
+relationship AutoDetected_a2d3f994-aff8-4790-aa5b-05912fef0523
+	isActive: false
+	fromColumn: 'Time Info - Last 10 Years'.COST_CENTER_KEY
+	toColumn: 'CC Dim'.COST_CENTER_KEY
+
+relationship AutoDetected_d6a909cf-6f6c-4424-b319-173cb956164c
+	isActive: false
+	fromColumn: 'Time Info - Last 10 Years (2)'.COST_CENTER_KEY
+	toColumn: 'CC Dim'.COST_CENTER_KEY
+
+relationship AutoDetected_4140d380-631c-4e0b-bd59-382316fd5a96
+	isActive: false
+	fromColumn: 'Time Info - Last 10 Years'.OPS_HX_KEY
+	toColumn: 'QD OPS Dim'.OPS_HX_KEY
+
+relationship AutoDetected_ee70ab92-99e8-4a5f-aae1-7765e26d5714
+	isActive: false
+	fromColumn: 'Time Info - Last 10 Years (2)'.OPS_HX_KEY
+	toColumn: 'QD OPS Dim'.OPS_HX_KEY
+

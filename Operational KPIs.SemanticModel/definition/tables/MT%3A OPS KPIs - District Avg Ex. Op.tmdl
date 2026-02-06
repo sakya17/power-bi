@@ -1,0 +1,221 @@
+table 'MT: OPS KPIs - District Avg Ex. Op'
+	lineageTag: 56163dc8-e63e-4e14-899d-638865e39a76
+
+	measure 'District Ex. Op Avg. BOP Test' = ```
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[BOP Testing Time Hrs]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    ) 
+			    - 
+			    CALCULATE(
+			        SUM('Operations KPI Data'[BOP Testing Time Hrs])
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of BOP Testing Connections]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    ) 
+			    - 
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of BOP Testing Connections])
+			    )
+			)
+			```
+		lineageTag: 09e958a9-7415-4ded-8d2a-2c5849cabdfd
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'District Ex. Op Avg. Casing Speed' = ```
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of Joints]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of Joints])
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Total Time Run Casing Event]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Total Time Run Casing Event])
+			    )
+			)
+			
+			```
+		lineageTag: d9852131-a852-47d0-8e00-46ef5450abe0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'District Ex. Op Avg. DT %' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Downtime Hours]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Downtime Hours])
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Total Operating Hours]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Total Operating Hours])
+			    )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 3903ab7c-cd68-4260-8f82-efb37c83bbdb
+
+	measure 'District Ex. Op Avg. RIH Trip CT (CASED)' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Connection Time Mins]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Connection Time Mins])
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of RIH Connections]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of RIH Connections])
+			    )
+			)
+		lineageTag: 51d86cd5-a8a8-4049-8a92-cac5a4913cd9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'District Ex. Op Avg. RIH Trip Speed (CASED)' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Trip Speed Distance]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Trip Speed Distance])
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Time Hrs Cased]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Time Hrs Cased])
+			    )
+			)
+		lineageTag: 72b89151-8adc-4de3-abb4-c66845d04e8e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'District Ex. Op Avg. StS' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Slip To Slip Duration]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Slip To Slip Duration])
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Slip To Slip Count]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date])
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Slip To Slip Count])
+			    )
+			)
+		lineageTag: ff65f002-029c-4bd7-b1c9-dc6175bcf57b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'MT: OPS KPIs - District Avg Ex. Op' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

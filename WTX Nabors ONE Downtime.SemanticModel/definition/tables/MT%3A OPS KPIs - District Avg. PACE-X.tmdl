@@ -1,0 +1,43 @@
+table 'MT: OPS KPIs - District Avg. PACE-X'
+	lineageTag: b2e8cce9-cae6-4dbf-ac58-e0ec9161c95a
+	sourceLineageTag: 1022bede-f386-4dd6-897c-f28f7a5172d0
+
+	measure 'PX Avg. BOP Test' = EXTERNALMEASURE("PX Avg. BOP Test", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: 92fa8416-3117-4d8a-8692-d9f13d019b3d
+		sourceLineageTag: a0e13e7e-4a9f-427f-bafd-230abefc60da
+		dataCategory: Uncategorized
+
+	measure 'PX Op Avg. Casing Speed' = EXTERNALMEASURE("PX Op Avg. Casing Speed", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: 10bef9d8-f952-4bf5-b9c3-0384a7ec33f3
+		sourceLineageTag: 62c6b162-3947-41cc-9224-4ef162f81153
+		dataCategory: Uncategorized
+
+	measure 'PX Op Avg. DT %' = EXTERNALMEASURE("PX Op Avg. DT %", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a2a75f89-0cfd-46ed-83f1-4fb662e00e2b
+		sourceLineageTag: 152e10b0-06ab-40e0-b97a-033955ca41a7
+		dataCategory: Uncategorized
+
+	measure 'PX Op Avg. RIH Trip CT (CASED)' = EXTERNALMEASURE("PX Op Avg. RIH Trip CT (CASED)", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: ed0ad36d-7891-4446-a977-2b78b63f837a
+		sourceLineageTag: fdc4d4dc-397b-442e-acf1-8ac6ad975e20
+		dataCategory: Uncategorized
+
+	measure 'PX Op Avg. RIH Trip Speed (CASED)' = EXTERNALMEASURE("PX Op Avg. RIH Trip Speed (CASED)", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: ad32736f-d559-42bc-8e43-39016307355d
+		sourceLineageTag: f787c84a-4a6f-4d17-9fda-57977e8b9a31
+		dataCategory: Uncategorized
+
+	measure 'PX Op Avg. StS' = EXTERNALMEASURE("PX Op Avg. StS", DOUBLE, "DirectQuery to AS - Operational KPIs 2")
+		lineageTag: 379fbd03-4f7a-458c-ba3f-afcd2322559b
+		sourceLineageTag: 6b380c6a-ca69-43c8-9afb-952e245e3b7b
+		dataCategory: Uncategorized
+
+	partition 'MT: OPS KPIs - District Avg. PACE-X' = entity
+		mode: directQuery
+		source
+			entityName: MT: OPS KPIs - District Avg. PACE-X
+			expressionSource: 'DirectQuery to AS - Operational KPIs 2'
+
+	annotation PBI_ResultType = Exception
+

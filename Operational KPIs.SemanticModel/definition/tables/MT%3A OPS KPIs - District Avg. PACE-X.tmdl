@@ -1,0 +1,243 @@
+table 'MT: OPS KPIs - District Avg. PACE-X'
+	lineageTag: 1022bede-f386-4dd6-897c-f28f7a5172d0
+
+	measure 'PX Avg. BOP Test' = ```
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[BOP Testing Time Hrs]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    ) 
+			    - 
+			    CALCULATE(
+			        SUM('Operations KPI Data'[BOP Testing Time Hrs]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of BOP Testing Connections]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    ) 
+			    - 
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of BOP Testing Connections]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			)
+			```
+		lineageTag: a0e13e7e-4a9f-427f-bafd-230abefc60da
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'PX Op Avg. Casing Speed' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of Joints]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of Joints]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Total Time Run Casing Event]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Total Time Run Casing Event]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			)
+		lineageTag: 62c6b162-3947-41cc-9224-4ef162f81153
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'PX Op Avg. DT %' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Downtime Hours]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Downtime Hours]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Total Operating Hours]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Total Operating Hours]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 152e10b0-06ab-40e0-b97a-033955ca41a7
+
+	measure 'PX Op Avg. RIH Trip CT (CASED)' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Connection Time Mins]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Connection Time Mins]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of RIH Connections]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Number Of RIH Connections]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			)
+		lineageTag: fdc4d4dc-397b-442e-acf1-8ac6ad975e20
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'PX Op Avg. RIH Trip Speed (CASED)' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Trip Speed Distance]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Trip Speed Distance]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Time Hrs Cased]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[RIH Time Hrs Cased]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			)
+		lineageTag: f787c84a-4a6f-4d17-9fda-57977e8b9a31
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'PX Op Avg. StS' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Slip To Slip Duration]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Slip To Slip Duration]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    ),
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Slip To Slip Count]),
+			        FILTER(
+			            ALL('Operations KPI Data'[Area]),
+			            'Operations KPI Data'[Area] = MAX('Operations KPI Data'[Area])
+			        ),
+			        REMOVEFILTERS('Operations KPI Data'[Operator Name]),
+			        KEEPFILTERS('Operations KPI Data'[Date]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('Operations KPI Data'[Slip To Slip Count]),
+			        'Operations KPI Data'[Rig Type] = "PACE-X"
+			    )
+			)
+		lineageTag: 6b380c6a-ca69-43c8-9afb-952e245e3b7b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'MT: OPS KPIs - District Avg. PACE-X' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,50 @@
+expression 'DirectQuery to AS - Operational KPIs' =
+		let
+		    Source = AnalysisServices.Database("powerbi://api.powerbi.com/v1.0/myorg/myBIT%20-%20Operational%20Metrics", "Operational KPIs"),
+		    Cubes = Table.Combine(Source[Data]),
+		    Cube = Cubes{[Id="Model", Kind="Cube"]}[Data]
+		in
+		    Cube
+	lineageTag: 3e46726f-9892-4155-9894-dc3cb11f1f2c
+
+	annotation PBI_IncludeFutureArtifacts = True
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"8002c134-2690-4ce2-be1f-cc3df294fc8a"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"56163dc8-e63e-4e14-899d-638865e39a76"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"1022bede-f386-4dd6-897c-f28f7a5172d0"}},"objectType":"Table"}]
+
+	annotation PBI_ResultType = Exception
+
+expression Workspace_ID = "49bd1fe1-b260-477b-a0a7-a89d75410a0f" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 5fb46e34-64a7-4ec5-8294-5bd0aa8f6d13
+
+	annotation PBI_ResultType = Text
+
+expression Time_Info_Dataflow = "670B5894-9A5D-494B-BCE4-68EC73CCE311" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: fd1d97f1-6199-4c27-a39a-2033868b435b
+
+	annotation PBI_ResultType = Text
+
+expression SOC_Fingerprint_Dataflow = "1D616582-1873-46C4-8C3C-833D6CA99817" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 2ece5bc6-6784-444d-91e6-b191938eeb6e
+
+	annotation PBI_ResultType = Text
+
+expression Incidents_KPI_Dataflow = "4FE8BBEC-143F-457D-9C1C-9297F0921F8B" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 9a2fca9c-b86d-469c-bec2-d7a00565e1e3
+
+	annotation PBI_ResultType = Text
+
+expression Training_Compliance_Dataflow = "6EDE9BD2-454C-4799-97B4-4C4BACFAB2F6" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 7418d627-312d-4051-bb06-a8162ee52a14
+
+	annotation PBI_ResultType = Text
+
+expression WorkOrders_Dataflow = "8D0E8694-451D-49A3-9763-33AC6ED8BA2F" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: e1b029ac-54d3-46cf-9930-dccf4bab3cbe
+
+	annotation PBI_ResultType = Text
+
+expression Ops_Data_Last_24_Month_Dataflow = "07460C2A-8F8A-4C47-BB97-324726E6172C" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: a5aa2ae3-be95-4725-9a95-69a3fe4a6ab3
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,326 @@
+table 'QD Downtime Detail Report Last 24 Months (Release Date)'
+	lineageTag: d693df85-01ce-4798-b20b-d2dd97389999
+
+	column COUNTRY_KEY
+		dataType: double
+		lineageTag: 46fb20ce-6871-446a-9eea-692126a2ceb5
+		summarizeBy: sum
+		sourceColumn: COUNTRY_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COUNTRY_DESC
+		dataType: string
+		lineageTag: 3aa73196-3a4a-4f38-9558-20601fdbf101
+		summarizeBy: none
+		sourceColumn: COUNTRY_DESC
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column RIG_NBR_NME
+		dataType: string
+		lineageTag: 44fffda3-6907-4a8d-9483-372f4a9e7a6b
+		summarizeBy: none
+		sourceColumn: RIG_NBR_NME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER_KEY
+		dataType: double
+		lineageTag: 1a479886-fe5b-44cf-9d38-d8321d778b49
+		summarizeBy: sum
+		sourceColumn: CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CUSTOMER_NAME
+		dataType: string
+		lineageTag: 2d340bf1-7ba5-4b43-9957-579ca087e87b
+		summarizeBy: none
+		sourceColumn: CUSTOMER_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CALENDAR_MONTH
+		dataType: int64
+		formatString: 0
+		lineageTag: 11ebc487-01a9-40dd-8e7c-5c5f929c8023
+		summarizeBy: sum
+		sourceColumn: CALENDAR_MONTH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CALENDAR_MONTH_NAME
+		dataType: string
+		lineageTag: 0c1cb378-fdb8-485b-8166-b1d8d099e9b9
+		summarizeBy: none
+		sourceColumn: CALENDAR_MONTH_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_ID_NBR
+		dataType: string
+		lineageTag: 964012f4-e3df-479a-aca7-80d29fbe5151
+		summarizeBy: none
+		sourceColumn: WELL_ID_NBR
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_NAME
+		dataType: string
+		lineageTag: 9a121219-ec5d-49a4-a15b-4295b7322b9a
+		summarizeBy: none
+		sourceColumn: WELL_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CX_DATE_ID
+		dataType: double
+		lineageTag: 455d6f0d-6a71-471f-8865-4a0f27cd5011
+		summarizeBy: count
+		sourceColumn: CX_DATE_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DATE_KEY
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: bdf78a20-10d6-43a8-929b-8d4ddfd05e08
+		summarizeBy: none
+		sourceColumn: DATE_KEY
+
+		variation Variation
+			isDefault
+			relationship: cd374e71-3a87-4793-817f-8433d4a2544e
+			defaultHierarchy: LocalDateTable_592c3db8-fc37-4b0a-adb3-ff9930abddf4.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_JOB_KEY
+		dataType: double
+		lineageTag: 44df4c71-6f09-4d21-970e-d61d5a93ac6e
+		summarizeBy: sum
+		sourceColumn: WELL_JOB_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DRILLSUBREPORTINGNAME
+		dataType: string
+		lineageTag: 5aa9e556-efff-4142-9148-7691b813155e
+		summarizeBy: none
+		sourceColumn: DRILLSUBREPORTINGNAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DOWNTIMEHOURSWELLDETAILS
+		dataType: double
+		lineageTag: ef938e84-4390-4bd6-bcfc-cfcf41bb4069
+		summarizeBy: sum
+		sourceColumn: DOWNTIMEHOURSWELLDETAILS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: 8b174bde-ac61-45f3-af71-707dcc2c5e2d
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Abb.' = FORMAT('QD Downtime Detail Report Last 24 Months (Release Date)'[DATE_KEY].[Date], "MM/YY")
+		lineageTag: 50e63a2d-ebde-4372-9a2d-ef16a790074f
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Abb. Quarter' = FORMAT('QD Downtime Detail Report Last 24 Months (Release Date)'[DATE_KEY].[Quarter], "MM/YY")
+		lineageTag: 19edae1a-1cab-49a7-b210-4c5673a70a00
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Abb. Year' = FORMAT('QD Downtime Detail Report Last 24 Months (Release Date)'[DATE_KEY].[Year], "YY")
+		lineageTag: fd8033d2-f551-4efb-9eb5-2b0ac2abdcca
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Time_Code
+		dataType: string
+		lineageTag: c58ff03a-f68c-4666-9c46-c6f42b35ecc1
+		summarizeBy: none
+		sourceColumn: Time_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'DRILLSUBREPORTINGNAME 2'
+		dataType: string
+		lineageTag: 6461b36c-7d9b-4de1-9164-2c2f48b76fb3
+		summarizeBy: none
+		sourceColumn: DRILLSUBREPORTINGNAME 2
+
+		annotation SummarizationSetBy = Automatic
+
+	column CONTRACTOR_NAME
+		dataType: string
+		lineageTag: d378cb2d-cab1-4c48-82a1-6d1006fa14e2
+		summarizeBy: none
+		sourceColumn: CONTRACTOR_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOUR
+		dataType: string
+		lineageTag: b640ab5a-859e-46d0-87f2-edb264fe863f
+		summarizeBy: none
+		sourceColumn: TOUR
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOUR_NAME
+		dataType: string
+		lineageTag: 5ebb87e0-3359-4376-87bf-7f706d54130f
+		summarizeBy: none
+		sourceColumn: TOUR_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column AREA
+		dataType: string
+		lineageTag: e6e5b3a7-2859-4b61-933b-13aa8af08698
+		summarizeBy: none
+		sourceColumn: AREA
+
+		annotation SummarizationSetBy = Automatic
+
+	column BU
+		dataType: string
+		lineageTag: aface74d-8b85-452a-9522-9727c77532b9
+		summarizeBy: none
+		sourceColumn: BU
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER
+		dataType: string
+		lineageTag: 8a6364e6-5023-47f7-89aa-22fbdbe1a52b
+		summarizeBy: none
+		sourceColumn: COST_CENTER
+
+		annotation SummarizationSetBy = Automatic
+
+	column GEO_MARKET
+		dataType: string
+		lineageTag: c902ea58-578e-4cc2-9b2b-38d5f043e10d
+		summarizeBy: none
+		sourceColumn: GEO_MARKET
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION
+		dataType: string
+		lineageTag: f0942b74-5850-48b6-b889-692d23187417
+		summarizeBy: none
+		sourceColumn: REGION
+
+		annotation SummarizationSetBy = Automatic
+
+	column EVENT_TYPE
+		dataType: string
+		lineageTag: b269d737-3cbe-4f2c-87fb-a737b03715e7
+		summarizeBy: none
+		sourceColumn: EVENT_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column DRILL_CODE
+		dataType: string
+		lineageTag: 60809915-6a23-4373-91b0-29bc9351639e
+		summarizeBy: none
+		sourceColumn: DRILL_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOTALOPERATINGHOURS
+		dataType: double
+		lineageTag: cf1eb0c9-f64f-4ad3-882b-cec78b7980f7
+		summarizeBy: sum
+		sourceColumn: TOTALOPERATINGHOURS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'QD Downtime Detail Report Last 24 Months (Release Date)' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    Workspace_ID= Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    Dataflow = Workspace_ID{[dataflowId=myCoE_Downtime_Dataflow_ID]}[Data],
+				    #"Downtime Detail Report Last 24 Months (Release Date)_" = Dataflow{[entity="Downtime Detail Report Last 24 Months (Release Date)",version=""]}[Data],
+				    #"Duplicated Column" = Table.DuplicateColumn(#"Downtime Detail Report Last 24 Months (Release Date)_", "RIG_NBR_NME", "RIG_NBR_NME - Copy"),
+				    #"Added Custom" = Table.AddColumn(#"Duplicated Column", "Length", each Text.Length([RIG_NBR_NME])),
+				    #"Added Conditional Column" = Table.AddColumn(#"Added Custom", "Cost Center Test", each if [Length] = 3 then "0/0" else if [Length] = 4 then "0/" else if [Length] = 5 then "" else if [Length] = 2 then "0/0/0" else null),
+				    #"Merged Columns" = Table.CombineColumns(#"Added Conditional Column",{"Cost Center Test", "RIG_NBR_NME - Copy"},Combiner.CombineTextByDelimiter("", QuoteStyle.None),"Merged"),
+				    #"Replaced Value" = Table.ReplaceValue(#"Merged Columns","/","",Replacer.ReplaceText,{"Merged"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Replaced Value",{{"Merged", "Cost Center"}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Renamed Columns",{"Length"}),
+				    #"Filtered Rows" = Table.SelectRows(#"Removed Columns", each true),
+				    #"Duplicated Column1" = Table.DuplicateColumn(#"Filtered Rows", "DRILLSUBREPORTINGNAME", "DRILLSUBREPORTINGNAME - Copy"),
+				    #"Split Column by Delimiter" = Table.SplitColumn(#"Duplicated Column1", "DRILLSUBREPORTINGNAME - Copy", Splitter.SplitTextByDelimiter("-", QuoteStyle.Csv), {"DRILLSUBREPORTINGNAME - Copy.1", "DRILLSUBREPORTINGNAME - Copy.2"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Split Column by Delimiter",{{"DRILLSUBREPORTINGNAME - Copy.1", type text}, {"DRILLSUBREPORTINGNAME - Copy.2", type text}}),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Changed Type",{{"DRILLSUBREPORTINGNAME - Copy.1", "Time_Code"}, {"DRILLSUBREPORTINGNAME - Copy.2", "DRILLSUBREPORTINGNAME 2"}}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Renamed Columns1","8.L/8.P","8.P",Replacer.ReplaceText,{"Time_Code"}),
+				    #"Filtered Rows1" = Table.SelectRows(#"Replaced Value1", each true)
+				in
+				    #"Filtered Rows1"
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,28 @@
+relationship 957e410b-d657-4a8d-ac8a-7176d7b5052a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.'Rpt Date'
+	toColumn: LocalDateTable_0ecbc565-50b8-4629-b249-f3284f7cee66.Date
+
+relationship b6c25e27-86c2-4d12-b355-b2bcf17a37b3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.Latest_RPT_DATE
+	toColumn: LocalDateTable_eda690a2-333b-4da5-a980-e087510cf556.Date
+
+relationship AutoDetected_5762ed48-56a4-4ab9-a449-fb3dd76645d4
+	fromColumn: 'Time Info - Last 10 Years'.'Cost Center Key'
+	toColumn: 'Cost Center'.COST_CENTER_KEY
+
+relationship AutoDetected_f0ce6c32-d5b6-40b0-8499-d0d5f2e3cae9
+	fromColumn: 'Time Info - Last 10 Years'.'Ops Hx Key'
+	toColumn: 'OPS Hierarchy'.OPS_HX_KEY
+
+relationship 9ce1531d-f0b5-4aa4-948d-8c69d902e459
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.'Event Start Time'
+	toColumn: LocalDateTable_05de9e51-fe71-478f-9771-55d861ee7c8a.Date
+
+relationship 2b8ada1c-22b1-4b46-b475-2e3cd80ca31e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.'Event End Time'
+	toColumn: LocalDateTable_d618eb1a-f64c-499a-8e8e-0404aa85e20e.Date
+

@@ -1,0 +1,478 @@
+table KPI
+	lineageTag: a68eaa65-e202-4670-a6ea-46413caf4bb1
+
+	column AREA
+		dataType: string
+		lineageTag: 55c85123-c274-4eb1-a2f3-fcd4eceadee5
+		summarizeBy: none
+		sourceColumn: AREA
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER
+		dataType: string
+		lineageTag: 9afbb845-a5ce-455e-b09c-0b9d0f7a1af6
+		summarizeBy: none
+		sourceColumn: COST_CENTER
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Name'
+		dataType: string
+		lineageTag: ac69408c-2b52-45b7-947f-60f0d17e35f8
+		summarizeBy: none
+		sourceColumn: Well Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig move start '
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 42701615-2905-41bd-a677-ab06f4aecb0b
+		summarizeBy: none
+		sourceColumn: "Rig move start "
+
+		variation Variation
+			isDefault
+			relationship: 2457b927-73d0-4d7e-ba6a-ff2813061247
+			defaultHierarchy: LocalDateTable_75a75c8d-856a-4ff2-80cc-2f04fa30ae8c.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig accepted'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 2e06f647-25a3-4cf6-9fab-44bd354e1da6
+		summarizeBy: none
+		sourceColumn: Rig accepted
+
+		variation Variation
+			isDefault
+			relationship: e9dbdd9a-38d4-4a05-9573-1c748729531b
+			defaultHierarchy: LocalDateTable_4a2bcee2-a7ec-4666-9de0-3ebe276340d9.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'KPI Occurance Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 76267d64-660e-439d-865c-eb83c4a1d5b4
+		summarizeBy: none
+		sourceColumn: KPI Occurance Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Maintenance days'
+		dataType: double
+		lineageTag: db621928-a8e2-4f78-bb57-4e2fdb524d72
+		summarizeBy: sum
+		sourceColumn: Maintenance days
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Actual rig move  days'
+		dataType: double
+		lineageTag: b1577abc-90a5-4326-9831-11dcbda983ff
+		summarizeBy: sum
+		sourceColumn: Actual rig move  days
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Distance
+		dataType: double
+		lineageTag: aa7b4850-2d5e-4631-af9b-36fce8a0e041
+		summarizeBy: sum
+		sourceColumn: Distance
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Spud Date'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: ac9b7c8e-5640-4f9d-b898-8b79dcdbebc9
+		summarizeBy: none
+		sourceColumn: Spud Date
+
+		variation Variation
+			isDefault
+			relationship: f1a452e5-294e-40f6-916e-c5444f43e9ae
+			defaultHierarchy: LocalDateTable_30856e0b-cf65-41ec-a672-351327d1614d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Release Date'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 706dd26d-12c6-4a85-82e8-6dc4c52909dc
+		summarizeBy: none
+		sourceColumn: Release Date
+
+		variation Variation
+			isDefault
+			relationship: 4af423f2-8d17-4b1a-87a6-47934868e817
+			defaultHierarchy: LocalDateTable_a75439a2-25b1-4250-9815-d83dfd42168c.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MU  BHA (Surface BHA)'
+		dataType: double
+		lineageTag: 56e9e45d-7bbe-4e2f-85a1-c9e1bb699ad3
+		summarizeBy: sum
+		sourceColumn: MU  BHA (Surface BHA)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'LD BHA(Surface BHA)'
+		dataType: double
+		lineageTag: 4cfdd0cc-46c1-4c53-8aef-6ac5a5f6d4d7
+		summarizeBy: sum
+		sourceColumn: LD BHA(Surface BHA)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RIH 13 3/8" Casing'
+		dataType: double
+		lineageTag: 96ea6ef0-4690-4d6b-8361-cf46abbecad2
+		summarizeBy: sum
+		sourceColumn: RIH 13 3/8" Casing
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'NU BOP'
+		dataType: double
+		lineageTag: 48599512-ad0a-4cc0-aff6-d907b95a5cb1
+		summarizeBy: sum
+		sourceColumn: NU BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Pressure Test BOP'
+		dataType: double
+		lineageTag: c3092751-0fa5-4613-ac32-b3b57201e2c7
+		summarizeBy: sum
+		sourceColumn: Pressure Test BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'MU BHA(12 1/4 section)'
+		dataType: double
+		lineageTag: 5bc7311e-d1cc-45aa-ab84-9a95266ec31f
+		summarizeBy: sum
+		sourceColumn: MU BHA(12 1/4 section)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'LD BHA((12 1/4 section)'
+		dataType: double
+		lineageTag: 196ddb3f-c13c-43c9-8751-f26199b4df09
+		summarizeBy: sum
+		sourceColumn: LD BHA((12 1/4 section)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RIH 9 5/8" Casing'
+		dataType: double
+		lineageTag: 8f9c90b3-b8af-49a2-a7fa-b7a66d65a38f
+		summarizeBy: sum
+		sourceColumn: RIH 9 5/8" Casing
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'MU BHA(8 1/2"section)'
+		dataType: double
+		lineageTag: 5790f391-19b8-4511-be90-e28ddff7ec73
+		summarizeBy: sum
+		sourceColumn: MU BHA(8 1/2"section)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'LD BHA(8 1/2"section)'
+		dataType: double
+		lineageTag: 7143a00f-0730-40e9-b126-012cdf0bbbe8
+		summarizeBy: sum
+		sourceColumn: LD BHA(8 1/2"section)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RIH 7" liner'
+		dataType: double
+		lineageTag: 885d8497-37b6-4ac1-a562-8d6a54e44127
+		summarizeBy: sum
+		sourceColumn: RIH 7" liner
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Tripping speed (ft/hr)'
+		dataType: double
+		lineageTag: bff5c3ab-76a4-4c40-bf50-9bd01bc14f9a
+		summarizeBy: sum
+		sourceColumn: Tripping speed (ft/hr)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Tripping connection (min)'
+		dataType: double
+		lineageTag: 5b999c4e-2fd5-4f01-bb9c-f3122f215a3f
+		summarizeBy: sum
+		sourceColumn: Tripping connection (min)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'STS Connection (min)'
+		dataType: double
+		lineageTag: 8d1f397e-9fb8-47da-9911-7a86a08fb066
+		summarizeBy: sum
+		sourceColumn: STS Connection (min)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'STW Connection time (min)'
+		dataType: double
+		lineageTag: cc7c0145-e5c8-4259-8ef4-4bb84a68a88c
+		summarizeBy: sum
+		sourceColumn: STW Connection time (min)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'WTS (min)'
+		dataType: double
+		lineageTag: 453e545e-d3dc-4b52-85ed-d055ac488a6d
+		summarizeBy: sum
+		sourceColumn: WTS (min)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'WTW (min)'
+		dataType: double
+		lineageTag: c5e9b7b0-baf2-4c7a-9eae-157b02c5c54c
+		summarizeBy: sum
+		sourceColumn: WTW (min)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Tripping speed (ft/hr)2'
+		dataType: double
+		lineageTag: 254fe1af-aeaa-48b1-9815-35b582ffc1ad
+		summarizeBy: sum
+		sourceColumn: Tripping speed (ft/hr)2
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Tripping connection (min)3'
+		dataType: double
+		lineageTag: c6276b31-9274-46bb-9cd3-c9728b48a9d7
+		summarizeBy: sum
+		sourceColumn: Tripping connection (min)3
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'STS Connection (min)4'
+		dataType: double
+		lineageTag: 533800fe-6767-43a2-94db-75b8304b283f
+		summarizeBy: sum
+		sourceColumn: STS Connection (min)4
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'STW Connection time (min)5'
+		dataType: double
+		lineageTag: 6f2bc38b-c9b6-4355-bcfd-28a70a4c325a
+		summarizeBy: sum
+		sourceColumn: STW Connection time (min)5
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'WTS (min)6'
+		dataType: double
+		lineageTag: de183711-725a-44ad-9707-fe4856c1ec44
+		summarizeBy: sum
+		sourceColumn: WTS (min)6
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'WTW (min)7'
+		dataType: double
+		lineageTag: a6c661cf-7659-433f-8657-7c99f0752463
+		summarizeBy: sum
+		sourceColumn: WTW (min)7
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'OPS DAYS ON WELL'
+		dataType: double
+		lineageTag: b598f68b-aead-4cb0-9478-497b8a10c209
+		summarizeBy: sum
+		sourceColumn: OPS DAYS ON WELL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'TOTAL TIME RELEASE TO RELEASE'
+		dataType: double
+		lineageTag: 490a435b-2465-484e-b104-d768b669c0ac
+		summarizeBy: sum
+		sourceColumn: TOTAL TIME RELEASE TO RELEASE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'PLANNED DAYS PER OXY FORWARD PLANNER OR WELL PLAN'
+		dataType: double
+		lineageTag: e88b73dc-2e70-4c89-95bc-c672d38f156c
+		summarizeBy: sum
+		sourceColumn: PLANNED DAYS PER OXY FORWARD PLANNER OR WELL PLAN
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'BEHIND (-)/AHEAD (+)'
+		dataType: double
+		lineageTag: 5789bd01-a236-461f-9387-54d5f469901c
+		summarizeBy: sum
+		sourceColumn: BEHIND (-)/AHEAD (+)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'DT OCCURRED ON THE WELL'
+		dataType: double
+		lineageTag: fd7babb9-219c-4425-87cd-ec8a604c4166
+		summarizeBy: sum
+		sourceColumn: DT OCCURRED ON THE WELL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Target MU Surface BHA'
+		dataType: double
+		lineageTag: 9ad2792e-c2ed-4afe-8e80-cfa38d3244be
+		summarizeBy: sum
+		sourceColumn: Target MU Surface BHA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column1
+		dataType: string
+		lineageTag: 2da005d6-32de-415c-ad42-1e0e3414b678
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Target MU 12 1/4" BHA'
+		dataType: double
+		lineageTag: 5a0965d7-ad5d-4459-8ddd-bd9ef027ca20
+		summarizeBy: sum
+		sourceColumn: Target MU 12 1/4" BHA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Calendar_Month_Name
+		dataType: string
+		lineageTag: 8a39e987-2c24-4c91-8907-0c7534137193
+		summarizeBy: none
+		sourceColumn: Calendar_Month_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig Nbr Name' = ```
+			VALUE('KPI'[COST_CENTER])
+			
+			```
+		dataType: string
+		lineageTag: 2a1669ed-de7b-4da2-bec9-c9888b5ba31c
+		summarizeBy: none
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	partition KPI = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(Web.Contents("https://nabors365.sharepoint.com/sites/NDIL-Oman-OperationalManagement/Shared%20Documents/General/Power%20BI%20files/Nabors%20Oman%20Well%20KPI.xlsx"), null, true),
+				    KPI_Sheet = Source{[Item="KPI",Kind="Sheet"]}[Data],
+				    #"Promoted Headers1" = Table.PromoteHeaders(KPI_Sheet, [PromoteAllScalars=true]),
+				    Custom1 = #"Promoted Headers1",
+				    #"Removed Bottom Rows" = Table.RemoveLastN(Custom1,3),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Removed Bottom Rows",{{"AREA", type text}, {"COST_CENTER", type text}, {"Well Name", type text}, {"Rig move start ", type datetime}, {"Rig accepted", type datetime}, {"Spud Date", type datetime}, {"Maintenance days", type number}, {"Actual rig move  days", type number}, {"Distance", type number}, {"Release Date", type datetime}, {"MU  BHA #(lf)(Surface BHA)", type number}, {"LD BHA#(lf)(Surface BHA)", type number}, {"RIH 13 3/8"" Casing", type number}, {"NU BOP", type number}, {"Pressure Test BOP", type number}, {"MU BHA#(lf)(12 1/4 section)", type number}, {"LD BHA#(lf)((12 1/4 section)", type number}, {"RIH 9 5/8"" Casing", type number}, {"MU BHA#(lf)(8 1/2""section)", type number}, {"LD BHA#(lf)(8 1/2""section)", type number}, {"RIH 7"" liner", type number}, {"Tripping speed (ft/hr)", type number}, {"Tripping connection (min)", type number}, {"STS Connection (min)", type number}, {"STW Connection time (min)", type number}, {"WTS (min)", type number}, {"WTW (min)", type number}, {"Tripping speed (ft/hr)2", type number}, {"Tripping connection (min)3", type number}, {"STS Connection (min)4", type number}, {"STW Connection time (min)5", type number}, {"WTS (min)6", type number}, {"WTW (min)7", type number}, {"OPS DAYS ON WELL", type number}, {"TOTAL TIME RELEASE TO RELEASE", type number}, {"PLANNED DAYS PER OXY FORWARD PLANNER OR WELL PLAN", type number}, {"BEHIND (-)/AHEAD (+)", type number}, {"DT OCCURRED ON THE WELL", type number}, {"CALENDAR_MONTH_NAME", type date}}),
+				    #"Extracted Year" = Table.TransformColumns(#"Changed Type",{{"CALENDAR_MONTH_NAME", Date.Year, Int64.Type}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Extracted Year",{{"CALENDAR_MONTH_NAME", type date}}),
+				    #"Added Custom" = Table.AddColumn(#"Changed Type1", "CALENDAR_MONTH_NAME.1", each Date.ToText([Rig accepted], "yyyy-MMM")),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom",{{"CALENDAR_MONTH_NAME.1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type2",{"CALENDAR_MONTH_NAME.1"}),
+				    #"Added Custom1" = Table.AddColumn(#"Removed Columns", "Custom", each Date.ToText([Rig accepted], "yyyy-MMM")),
+				    #"Removed Columns1" = Table.RemoveColumns(#"Added Custom1",{"Custom"}),
+				    #"Added Custom2" = Table.AddColumn(#"Removed Columns1", "Custom", each Date.ToText(Date.From([Rig accepted]), "yyyy-MMM")),
+				    #"Removed Columns2" = Table.RemoveColumns(#"Added Custom2",{"CALENDAR_MONTH_NAME"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Columns2",{{"Custom", "Calendar_Month_Name"}}),
+				    #"Changed Type3" = Table.TransformColumnTypes(#"Renamed Columns",{{"Target MU 12 1/4"" BHA", type number}, {"Target MU Surface BHA", type number}, {"KPI Occurance Date", type date}})
+				in
+				    #"Changed Type3"
+
+	annotation PBI_ResultType = Table
+

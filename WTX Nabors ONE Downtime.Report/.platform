@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "WTX Nabors ONE Downtime"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ac0dfa4f-60f7-95e4-4138-efc7209e597e"
+  }
+}

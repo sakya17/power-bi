@@ -1,0 +1,40 @@
+expression Servername = "nbrrgircsprodpostgre.postgres.database.azure.com" meta [IsParameterQuery=true, List={"nbrrgdevpostgre.postgres.database.azure.com"}, DefaultValue=..., Type="Text", IsParameterQueryRequired=true]
+	lineageTag: d7248d8f-7b09-4f5e-b731-db7debe8122f
+
+	annotation PBI_ResultType = Text
+
+	annotation PBI_NavigationStepName = Navigation
+
+expression Database = "ircsproddb" meta [IsParameterQuery = true, IsParameterQueryRequired = true, Type = "Text", List = {"ircsdevdb"}]
+	lineageTag: 6e9df1ef-cee0-4b00-879f-973a683511e1
+
+	annotation PBI_ResultType = Text
+
+expression Oracledatabase = "MWBIP" meta [IsParameterQuery=true, List={"MWBIP"}, DefaultValue=..., Type="Text", IsParameterQueryRequired=true]
+	lineageTag: eae7b416-67ef-463e-b8e5-dd8af5488599
+
+	annotation PBI_ResultType = Text
+
+expression 'Errors in Emission Results' =
+		let
+		Source = #"Emission Results",
+		  #"Detected Type Mismatches" = let
+		    tableWithOnlyPrimitiveTypes = Table.SelectColumns(Source, Table.ColumnsOfType(Source, {type nullable number, type nullable text, type nullable logical, type nullable date, type nullable datetime, type nullable datetimezone, type nullable time, type nullable duration})),
+		    recordTypeFields = Type.RecordFields(Type.TableRow(Value.Type(tableWithOnlyPrimitiveTypes))),
+		    fieldNames = Record.FieldNames(recordTypeFields),
+		    fieldTypes = List.Transform(Record.ToList(recordTypeFields), each [Type]),
+		    pairs = List.Transform(List.Positions(fieldNames), (i) => {fieldNames{i}, (v) => if v = null or Value.Is(v, fieldTypes{i}) then v else error [Message = "The type of the value does not match the type of the column.", Detail = v], fieldTypes{i}})
+		in
+		    Table.TransformColumns(Source, pairs),
+		  #"Added Index" = Table.AddIndexColumn(#"Detected Type Mismatches", "Row Number" ,1),
+		  #"Kept Errors" = Table.SelectRowsWithErrors(#"Added Index", {"Well ID Nbr", "Well ID", "Emission Date", "total_power_generated", "total_nox", "total_hc", "total_co", "total_pm", "total_co2", "total_fuel", "optimum_nox", "optimum_hc", "optimum_pm", "optimum_co", "optimum_co2", "optimum_fuel", "depth_drilled", "average_engine_load", "average_engine_on", "total_ghg", "real_fuel", "real_co2", "optimum_engines_on", "total_n20", "optimum_n20", "total_methane", "optimum_methane", "Unit Type Key", "Unit Type", "total_co2_lbs", "optimum_co2_lbs", "total_n20_lbs", "optimum_n20_lbs", "total_methane_lbs", "optimum_methane_lbs", "total_nox_kg", "total_hc_kg", "total_co_kg", "total_pm_kg", "optimum_nox_kg", "optimum_hc_kg", "optimum_pm_kg", "optimum_co_kg", "optimum_engine_load"}),
+		  #"Reordered Columns" = Table.ReorderColumns(#"Kept Errors", {"Row Number", "Well ID Nbr", "Well ID", "Emission Date", "total_power_generated", "total_nox", "total_hc", "total_co", "total_pm", "total_co2", "total_fuel", "optimum_nox", "optimum_hc", "optimum_pm", "optimum_co", "optimum_co2", "optimum_fuel", "depth_drilled", "average_engine_load", "average_engine_on", "total_ghg", "real_fuel", "real_co2", "optimum_engines_on", "total_n20", "optimum_n20", "total_methane", "optimum_methane", "Unit Type Key", "Unit Type", "total_co2_lbs", "optimum_co2_lbs", "total_n20_lbs", "optimum_n20_lbs", "total_methane_lbs", "optimum_methane_lbs", "total_nox_kg", "total_hc_kg", "total_co_kg", "total_pm_kg", "optimum_nox_kg", "optimum_hc_kg", "optimum_pm_kg", "optimum_co_kg", "optimum_engine_load"})
+		in
+		    #"Reordered Columns"
+	lineageTag: dee8acf5-59b2-4714-a526-ddd407213ae4
+	queryGroup: 'Query Errors - 12/3/2024 1:34:56 PM'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

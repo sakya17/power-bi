@@ -1,0 +1,263 @@
+table 'Downtime Detail Report Last 24 Months (Release Date)'
+	lineageTag: ba04cbdb-c4ea-41f5-bb5e-167267ec320d
+
+	column 'Drill Subreporting Name'
+		dataType: string
+		lineageTag: 37c5ffc6-122f-4f07-8c2d-28a0b76b75e6
+		summarizeBy: none
+		sourceColumn: Drill Subreporting Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: string
+		lineageTag: e3af4b20-c41f-4a2b-b06c-b8d92d209acb
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column BU
+		dataType: string
+		lineageTag: c167774c-1c90-4fbc-9205-801e121a09fc
+		summarizeBy: none
+		sourceColumn: BU
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: ab145169-72e1-4552-b77b-7e968c616c6d
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Downtime Hours'
+		dataType: double
+		lineageTag: 9c0f797d-a4cd-41fe-8a8b-7a577a5d6593
+		summarizeBy: sum
+		sourceColumn: Downtime Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Well Job Name' = CONCATENATE('Downtime Detail Report Last 24 Months (Release Date)'[Well Name], 'Downtime Detail Report Last 24 Months (Release Date)'[Well ID])
+		lineageTag: bb807e2a-1236-4ead-a8fb-55f020eed090
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tour
+		dataType: string
+		isHidden
+		lineageTag: afa58f6f-71ac-43eb-9ec6-f3129b7cee21
+		summarizeBy: none
+		sourceColumn: Tour
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Operating Hours'
+		dataType: double
+		lineageTag: bb95e98b-cb9a-448c-965d-ed9623a3a7bd
+		summarizeBy: sum
+		sourceColumn: Total Operating Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Contractor
+		dataType: string
+		lineageTag: f4808246-43f2-4b7d-a018-8a721b44e60a
+		summarizeBy: none
+		sourceColumn: Contractor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Country Key'
+		dataType: double
+		isHidden
+		lineageTag: 1754d6de-a83e-4080-87ff-f836ae97dd20
+		summarizeBy: count
+		sourceColumn: Country Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Country
+		dataType: string
+		lineageTag: a1e864b8-9ccc-4377-a962-8aec6a6d70f8
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig Name'
+		dataType: string
+		lineageTag: 35b55cba-e127-4c24-8bb0-5e8b47b20664
+		summarizeBy: none
+		sourceColumn: Rig Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Key'
+		dataType: double
+		isHidden
+		lineageTag: 4ccadf39-3976-4e86-a1ef-1fc56295a3dd
+		summarizeBy: count
+		sourceColumn: Customer Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Customer
+		dataType: string
+		lineageTag: 4b29fbab-7955-47ca-a236-16edfb6d0841
+		summarizeBy: none
+		sourceColumn: Customer
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Calendar Month'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 12299c56-d3c5-4352-8fdc-577df7688697
+		summarizeBy: sum
+		sourceColumn: Calendar Month
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 1d61d9f5-c12d-4431-9fd7-663ae22234c7
+		summarizeBy: none
+		sourceColumn: Month Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well ID'
+		dataType: string
+		lineageTag: a4e6b657-0eb2-42fe-8e13-9330dd17567a
+		summarizeBy: none
+		sourceColumn: Well ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Name'
+		dataType: string
+		lineageTag: 63e1b7da-bcf6-4ba6-91f9-a495fd8c40d0
+		summarizeBy: none
+		sourceColumn: Well Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cx Date Id'
+		dataType: double
+		isHidden
+		lineageTag: 64a8b69a-2b4c-441e-9b02-d3168a62e48c
+		summarizeBy: count
+		sourceColumn: Cx Date Id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e3761a6b-933b-433b-8e6f-e2d29c0f879d
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: ddd981d2-7f66-4e40-91db-d775fff09b88
+			defaultHierarchy: LocalDateTable_84f72c3a-2826-4f89-ab6c-23ab7d10222f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Job Key'
+		dataType: string
+		lineageTag: a0a6a213-4dc3-4022-85e1-be85e520d455
+		summarizeBy: none
+		sourceColumn: Well Job Key
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tour Name'
+		dataType: string
+		lineageTag: 0357aa94-aab0-447f-abec-6d21a8b87934
+		summarizeBy: none
+		sourceColumn: Tour Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: faa487ca-3fd7-4feb-b8cb-ace7e4e314ca
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Geo Market'
+		dataType: string
+		lineageTag: 0c0fd525-2d63-4300-8ecf-e922d8a22253
+		summarizeBy: none
+		sourceColumn: Geo Market
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Event Type'
+		dataType: string
+		lineageTag: 6b700aeb-11e3-4850-b454-13c760328a24
+		summarizeBy: none
+		sourceColumn: Event Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Drill Code'
+		dataType: string
+		lineageTag: 80de6cee-3658-4960-8d87-bf3e074fbf9d
+		summarizeBy: none
+		sourceColumn: Drill Code
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Downtime Detail Report Last 24 Months (Release Date)' = m
+		mode: import
+		source = ```
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    WorkspaceData = Workspaces{[workspaceId=Workspace_ID]}[Data],  
+				    DataflowData = WorkspaceData{[dataflowId=Dataflow_ID]}[Data],  
+				    #"Downtime Detail Report Last 24 Months (Release Date)_" = DataflowData{[entity="Downtime Detail Report Last 24 Months (Release Date)", version=""]}[Data],
+				    #"Proper Case" = Table.TransformColumnNames(#"Downtime Detail Report Last 24 Months (Release Date)_", each Text.Proper(_)),
+				    #"Renamed Column names" = Table.TransformColumnNames(#"Proper Case", each Text.Replace(_,"_", " ")),
+				    #"Renamed Columns" = Table.RenameColumns(#"Renamed Column names",{{"Bu", "BU"}, {"Downtimehourswelldetails", "Downtime Hours"}, {"Drillsubreportingname", "Drill Subreporting Name"}, {"Rig Nbr Nme", "Rig Name"}, {"Calendar Month Name", "Month Name"}, {"Date Key", "Date"}, {"Totaloperatinghours", "Total Operating Hours"}, {"Well Id Nbr", "Well ID"}, {"Country Desc", "Country"}, {"Customer Name", "Customer"}, {"Contractor Name", "Contractor"}})
+				in
+				    #"Renamed Columns"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

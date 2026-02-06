@@ -1,0 +1,60 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.60\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"pauseQueries\":false,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Casing and Time code Analysis",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "0c681297f681ccd67420",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"1ce850d2435c636a6afd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":715.8126721763085,\"y\":426.66666666666663,\"z\":2000,\"width\":379.65105601469236,\"height\":223.32415059687787,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Well ID\"},{\"queryRef\":\"Base Casing Info.Well Section\"},{\"queryRef\":\"Measures Table.Average Speed(Jts/Job Duration)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0},{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Well Section\"},\"Name\":\"Base Casing Info.Well Section\",\"NativeReferenceName\":\"Well Section\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Speed(Jts/Job Duration)\"},\"Name\":\"Measures Table.Average Speed(Jts/Job Duration)\",\"NativeReferenceName\":\"Average Speed(Jts/Job Duration)\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"total\":[{\"properties\":{\"totals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Average Speed By Well Section'\"}}}}}]}}}",
+          "filters": "[{\"name\":\"74631922e46a074165b2\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Well Section\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Well Section\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'N/A'\"}}]]}}}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{\"general\":[{\"properties\":{\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"isHiddenInViewMode\":false},{\"name\":\"7a4473a2a0db3fe3ce0d\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"Well ID\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Q5396'\"}}],[{\"Literal\":{\"Value\":\"'Q5397'\"}}],[{\"Literal\":{\"Value\":\"'Q5398'\"}}],[{\"Literal\":{\"Value\":\"'Q5024'\"}}],[{\"Literal\":{\"Value\":\"'Q5027'\"}}],[{\"Literal\":{\"Value\":\"'Q5399'\"}}],[{\"Literal\":{\"Value\":\"'Q5400'\"}}],[{\"Literal\":{\"Value\":\"'Q5500'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false}]",
+          "height": 223.32,
+          "width": 379.65,
+          "x": 715.81,
+          "y": 426.67,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"91dcac1017ac54aae1b3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":228.02571166207528,\"y\":59.94490358126721,\"z\":0,\"width\":825.1239669421487,\"height\":256.2350780532599,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Well ID\"},{\"queryRef\":\"Time Info - Last 10 Years.Well Name\"},{\"queryRef\":\"Time Info - Last 10 Years.Rig Name\"},{\"queryRef\":\"Time Info - Last 10 Years.Time Code\"},{\"queryRef\":\"Sum(Time Info - Last 10 Years.Time Total Hrs)\"},{\"queryRef\":\"Sum(Time Info - Last 10 Years.Rpt Total Depth)\"},{\"queryRef\":\"Base Casing Info.Casing Size\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0},{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Total Hrs\"}},\"Function\":0},\"Name\":\"Sum(Time Info - Last 10 Years.Time Total Hrs)\",\"NativeReferenceName\":\"Sum of Time Total Hrs\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well Name\"},\"Name\":\"Time Info - Last 10 Years.Well Name\",\"NativeReferenceName\":\"Well Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rig Name\"},\"Name\":\"Time Info - Last 10 Years.Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Code\"},\"Name\":\"Time Info - Last 10 Years.Time Code\",\"NativeReferenceName\":\"Time Code\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Total Depth\"},\"Name\":\"Sum(Time Info - Last 10 Years.Rpt Total Depth)\",\"NativeReferenceName\":\"Rpt Total Depth\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Casing Size\"},\"Name\":\"Base Casing Info.Casing Size\",\"NativeReferenceName\":\"Casing Size\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"89.43710318736021D\"}}}},\"selector\":{\"metadata\":\"Time Info - Last 10 Years.Well ID\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"163.8769515983406D\"}}}},\"selector\":{\"metadata\":\"Time Info - Last 10 Years.Well Name\"}}]}}}",
+          "filters": "[{\"name\":\"37509a5a2bba58ccc913\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"Well ID\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Q5024'\"}}],[{\"Literal\":{\"Value\":\"'Q5027'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false},{\"name\":\"16a8aa5819bbd839d313\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Casing Size\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Casing Size\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"null\"}}]]}}}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{\"general\":[{\"properties\":{\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"isHiddenInViewMode\":false},{\"name\":\"aa07264cd4693d9c225c\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"Time Code\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Code\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'12.A'\"}}],[{\"Literal\":{\"Value\":\"'12.B'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false}]",
+          "height": 256.24,
+          "width": 825.12,
+          "x": 228.03,
+          "y": 59.94,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"c2e9463c1000a6a362cb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":92.85583103764921,\"y\":409.0358126721763,\"z\":1000,\"width\":424.3158861340679,\"height\":258.58585858585855,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Rig Name\"},{\"queryRef\":\"Time Info - Last 10 Years.Well ID\"},{\"queryRef\":\"Measures Table.Average Speed(Jts/Job Duration)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Speed(Jts/Job Duration)\"},\"Name\":\"Measures Table.Average Speed(Jts/Job Duration)\",\"NativeReferenceName\":\"Average Speed(Jts/Job Duration)\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rig Name\"},\"Name\":\"Time Info - Last 10 Years.Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"total\":[{\"properties\":{\"totals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Wells with Average Speed'\"}}}}}]}}}",
+          "filters": "[{\"name\":\"74769df388ecedfd6b31\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"Well ID\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Q5024'\"}}],[{\"Literal\":{\"Value\":\"'Q5027'\"}}],[{\"Literal\":{\"Value\":\"'Q5396'\"}}],[{\"Literal\":{\"Value\":\"'Q5397'\"}}],[{\"Literal\":{\"Value\":\"'Q5398'\"}}],[{\"Literal\":{\"Value\":\"'Q5399'\"}}],[{\"Literal\":{\"Value\":\"'Q5400'\"}}],[{\"Literal\":{\"Value\":\"'Q5500'\"}}],[{\"Literal\":{\"Value\":\"'Q5501'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false}]",
+          "height": 258.59,
+          "width": 424.32,
+          "x": 92.86,
+          "y": 409.04,
+          "z": 1000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

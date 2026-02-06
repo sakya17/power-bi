@@ -1,0 +1,218 @@
+table 'Measures Table'
+	lineageTag: b2608786-1dd0-4513-91aa-7e49bdbfc0a5
+
+	measure 'Average RIH Trip Speed CASED' = DIVIDE(SUM('Operations KPI Data'[RIH Trip Speed Distance]), SUM('Operations KPI Data'[RIH Time Hrs Cased]))
+		lineageTag: f6be7306-d90e-41c3-b890-5bc893bd74a3
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average POOH Trip Speed CASED' = DIVIDE(SUM('Operations KPI Data'[Pooh Trip Speed Distance]), SUM('Operations KPI Data'[Pooh Time Hrs Cased]))
+		lineageTag: 88a8551b-0949-4c5f-a3ae-89f806a4050e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average POOH Connection Time' = DIVIDE(SUM('Operations KPI Data'[Pooh Connection Time Mins]), SUM('Operations KPI Data'[Number Of Pooh Connections]))
+		lineageTag: 3f141b7c-5533-4de4-ab6a-392041962d08
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average RIH Connection Time' = DIVIDE(SUM('Operations KPI Data'[Rih Connection Time Mins]), SUM('Operations KPI Data'[Number Of Rih Connections]))
+		lineageTag: 4eff2d51-b4e1-4864-85eb-bdd5e6631bbd
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Slip To Slip Drilling Connection Time' = DIVIDE(SUM('Operations KPI Data'[Slip To Slip Duration]), SUM('Operations KPI Data'[Slip To Slip Count]))
+		formatString: 0.00
+		lineageTag: 15f6ca7b-c3cf-4b33-9d1c-f61753e01825
+
+	measure 'Average Slip To Weight Drilling Connection Time' = DIVIDE(SUM('Operations KPI Data'[Slip To Weight Duration]), SUM('Operations KPI Data'[Slip To Weight Count]))
+		lineageTag: 000d0d7a-6471-43af-a8e5-205a425ae884
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Weight To Slip Drilling Connection Time' = DIVIDE(SUM('Operations KPI Data'[Weight To Slip Duration]), SUM('Operations KPI Data'[Weight To Slip Count]))
+		lineageTag: 115f6037-5366-402d-94f5-0c341ee34428
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Downtime Percentage' = ```
+			
+			IF(
+			    SUM('Operations KPI Data'[Total Operating Hours]) > 0 && 
+			    DIVIDE(
+			        SUM('Operations KPI Data'[Downtime Hours]),
+			        SUM('Operations KPI Data'[Total Operating Hours])
+			    ) = 0, 
+			    0.0000000001,
+			    DIVIDE(
+			        SUM('Operations KPI Data'[Downtime Hours]),
+			        SUM('Operations KPI Data'[Total Operating Hours])
+			    ))
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: bc0eefa0-7b18-4042-bcd3-d3c40b42e9b1
+
+	measure 'Average POOH Trip Speed OPEN' = DIVIDE(SUM('Operations KPI Data'[Pooh Trip Speed Distance Open]), SUM('Operations KPI Data'[Pooh Time Hrs Open]))
+		lineageTag: 57fb8608-23fa-4aa7-9beb-cde5a08842e1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average RIH Trip Speed OPEN' = DIVIDE(SUM('Operations KPI Data'[RIH Trip Speed Distance Open]), SUM('Operations KPI Data'[RIH Time Hrs Open]))
+		lineageTag: 275141ee-b11f-4071-b136-2a666e2143dc
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Trip Speed CASED' = DIVIDE(SUM('Operations KPI Data'[POOH Trip Speed Distance])+SUM('Operations KPI Data'[RIH Trip Speed Distance]),SUM('Operations KPI Data'[POOH Time Hrs Cased])+SUM('Operations KPI Data'[RIH Time Hrs Cased]))
+		lineageTag: a9d76de1-bef0-4165-ab43-82040bdc2b8c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Trip Connection CASED' = DIVIDE(SUM('Operations KPI Data'[POOH Connection Time Mins])+SUM('Operations KPI Data'[RIH Connection Time Mins]),SUM('Operations KPI Data'[Number Of POOH Connections])+SUM('Operations KPI Data'[Number Of RIH Connections]))
+		lineageTag: 50950853-a2ad-4e57-b664-0a7bf7b61b29
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Trip Connection CASED Rolling 30 Days' = CALCULATE(DIVIDE(SUM('Operations KPI Data'[POOH Connection Time Mins])+SUM('Operations KPI Data'[RIH Connection Time Mins]),SUM('Operations KPI Data'[Number Of POOH Connections])+SUM('Operations KPI Data'[Number Of RIH Connections])), DATESINPERIOD('Operations KPI Data'[Date].[Date],TODAY(),-30,DAY))
+		lineageTag: 75374d88-4478-4363-b829-ad83a40dbe59
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Trip Speed CASED Rolling 30 Days' = CALCULATE(DIVIDE(SUM('Operations KPI Data'[POOH Trip Speed Distance])+SUM('Operations KPI Data'[RIH Trip Speed Distance]),SUM('Operations KPI Data'[POOH Time Hrs Cased])+SUM('Operations KPI Data'[RIH Time Hrs Cased])), DATESINPERIOD('Operations KPI Data'[Date].[Date],TODAY(),-30,DAY))
+		lineageTag: 9c1fa429-0488-4eaa-b4ed-728a813556e9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Downtime Percentage Rolling 30 Days' = ```
+			
+			CALCULATE(
+			IF(
+			    SUM('Operations KPI Data'[Total Operating Hours]) > 0 && 
+			    DIVIDE(
+			        SUM('Operations KPI Data'[Downtime Hours]),
+			        SUM('Operations KPI Data'[Total Operating Hours])
+			    ) = 0, 
+			    0.0000000001,
+			    DIVIDE(
+			        SUM('Operations KPI Data'[Downtime Hours]),
+			        SUM('Operations KPI Data'[Total Operating Hours])
+			    )), DATESINPERIOD('Operations KPI Data'[Date].[Date],TODAY(),-30,DAY))
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: ee4f271e-fe33-4f0e-a5f0-e540b7d58cec
+
+	measure 'Slip To Slip Drilling Connection Time Rolling 30 days' = CALCULATE(DIVIDE(SUM('Operations KPI Data'[Slip To Slip Duration]), SUM('Operations KPI Data'[Slip To Slip Count])),DATESINPERIOD('Operations KPI Data'[Date].[Date], TODAY(), -30, DAY))
+		lineageTag: 45c87832-40aa-4986-9a31-38b35589f3fa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Ops Hrs Last 60 days' =
+			
+			CALCULATE(SUM('Operations KPI Data'[Total Operating Hours]),DATESINPERIOD('Operations KPI Data'[Date].[Date],TODAY(),-60,DAY))
+		lineageTag: 5adcc6dc-0ba9-48ab-82cb-afb8f0e90677
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Weight to Weight Drilling Connection Time' = [Average Slip To Weight Drilling Connection Time]+ [Average Slip To Slip Drilling Connection Time]+ [Average Weight To Slip Drilling Connection Time]
+		lineageTag: 701ddf75-5f20-44e6-8b9b-ae88775d0fcf
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Trip Connection Time' = ```
+			(([Average RIH Connection Time] + [Average POOH Connection Time]) / (IF(([Average RIH Connection Time]  > 0), 1, 0) + IF(([Average POOH Connection Time] > 0), 1, 0)))
+			
+			
+			```
+		lineageTag: fe5d5dbf-559d-46b6-9dad-05ad737fbbda
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average BOP Testing Time' = DIVIDE(SUM('Operations KPI Data'[BOP Testing Time Hrs]),SUM('Operations KPI Data'[Number Of BOP Testing Connections]))
+		lineageTag: feadac44-f251-4709-b2cd-75089ed17f80
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average BOP N/U Time' = DIVIDE(SUM('Operations KPI Data'[BOP N/U Time Hrs]), SUM('Operations KPI Data'[Number Of BOP N/U Connections]))
+		lineageTag: 06de6ebd-4d42-40f1-ae13-1d28b5fe38f5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average BOP N/D Time' = DIVIDE(SUM('Operations KPI Data'[BOP N/D Time Hrs]), SUM('Operations KPI Data'[Number Of BOP N/D Connections]))
+		lineageTag: 257b5f2a-9754-4540-b842-4ea43794de99
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Casing Connection Time' = DIVIDE(SUM('Operations KPI Data'[Casing Connection Time Hrs]), SUM('Operations KPI Data'[Number Of Casing Connections]))
+		lineageTag: ae71c1e1-b380-4321-9596-18cd45a3751c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Casing Running Speed' = DIVIDE(SUM('Operations KPI Data'[Number Of Joints]), SUM('Operations KPI Data'[Total Time Run Casing Event]))
+		lineageTag: 552f9e4c-d3e5-45b2-bac0-8dbd8b8df63b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average BOP N/D Time(Min)' = DIVIDE(SUM('Operations KPI Data'[BOP N/D Time Hrs])*60, SUM('Operations KPI Data'[Number Of BOP N/D Connections]))
+		lineageTag: a7d4f322-2c3a-48e7-b4ec-e9939130540f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average BOP N/U Time(Min)' = DIVIDE(SUM('Operations KPI Data'[BOP N/U Time Hrs])*60, SUM('Operations KPI Data'[Number Of BOP N/U Connections]))
+		lineageTag: 14ff7187-4a6f-4bd8-9b7c-6ff0504c2190
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average BOP Testing Time(Min)' = DIVIDE(SUM('Operations KPI Data'[BOP Testing Time Hrs])*60,SUM('Operations KPI Data'[Number Of BOP Testing Connections]))
+		lineageTag: 2ce2abe8-ad2c-4183-8987-6bd6c585334e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Casing Connection Time(Min)' = DIVIDE(SUM('Operations KPI Data'[Casing Connection Time Hrs])*60, SUM('Operations KPI Data'[Number Of Casing Connections]))
+		lineageTag: 72fe8175-a598-4132-a9db-43ab5c4a5265
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Delta of Actual Depth' = ```
+			
+			VAR CurrentDepth = CALCULATE(MAX('Operations KPI Data'[Actual Depth]), ALLEXCEPT('Operations KPI Data','Operations KPI Data'[Date], 'Operations KPI Data'[Well Number]))
+			VAR CurrentDate = SELECTEDVALUE('Operations KPI Data'[Date])
+			VAR WellID = SELECTEDVALUE('Operations KPI Data'[Well Number])
+			
+			-- Define the start date of the last 1 month
+			VAR StartDate = DATE(YEAR(TODAY()), MONTH(TODAY()) - 1, 1)
+			
+			-- Get the Previous Day's Depth (Only for last 1 month)
+			VAR PreviousDepth =
+			    CALCULATE(
+			        MAX('Operations KPI Data'[Actual Depth]),
+			        ALLEXCEPT('Operations KPI Data', 'Operations KPI Data'[Well Number]),
+			        'Operations KPI Data'[Well Number] = WellID,
+			        'Operations KPI Data'[Date] = CurrentDate - 1,
+			        'Operations KPI Data'[Date] >= StartDate  -- Only consider last 1 month
+			    )
+			
+			-- Return Depth Delta (0 for first record in each Well ID)
+			RETURN 
+			    IF(CurrentDate < StartDate, BLANK(), IF(ISBLANK(PreviousDepth), 0, CurrentDepth - PreviousDepth))
+			    
+			
+			```
+		lineageTag: 0a2052a1-e774-4fa8-90d6-e0bc09524c0d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Measures Table-453269a4-d656-4718-a1e4-d6fb40b4de39' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"}),
+				    #"Renamed Columns2" = Table.TransformColumnNames(#"Removed Columns", each Text.Replace(_,"_"," ")),
+				    #"Proper Case" = Table.TransformColumnNames(#"Renamed Columns2", each Text.Proper(_))
+				    in
+				    #"Proper Case"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,311 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.61\",\"type\":2}},\"activeSectionIndex\":3,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":0,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"filterSortOrder\":3}",
+      "displayName": "Duplicate of Downtime",
+      "displayOption": 1,
+      "filters": "[{\"name\":\"ca1309e915a278524da4\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"District Desc\"}},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{},\"ordinal\":0}]",
+      "height": 1000.00,
+      "name": "0ebee1f501888846b955",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"026cf1a5a8e7e80903e3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1203.483606557377,\"y\":0,\"z\":4000,\"width\":251.02459016393442,\"height\":93.23770491803278,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Well ID\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"selfFilterEnabled\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[{\"name\":\"3f3277a99d3720414606\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"Well Name\"}},\"type\":\"Categorical\",\"howCreated\":1}]",
+          "height": 93.24,
+          "width": 251.02,
+          "x": 1203.48,
+          "y": 0.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"06b9b3cfc582a3be0768\",\"layouts\":[{\"id\":0,\"position\":{\"x\":935.2459016393442,\"y\":0,\"z\":5000,\"width\":251.02459016393442,\"height\":93.23770491803278,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.County Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"County Name\"},\"Name\":\"Time Info - Last 10 Years.County Name\",\"NativeReferenceName\":\"County Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 93.24,
+          "width": 251.02,
+          "x": 935.25,
+          "y": 0.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"5c4eff070088d0408bb2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":505.726872246696,\"y\":747.7973568281939,\"z\":8001,\"width\":234.3612334801762,\"height\":84.80176211453744,\"tabOrder\":8001}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Latest_RPT_DATE\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"},\"Name\":\"Time Info - Last 10 Years.Latest_RPT_DATE\",\"NativeReferenceName\":\"Latest_RPT_DATE\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2024-01-01T00:00:00'\"}}},\"endDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2024-11-18T00:00:00'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"And\":{\"Left\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2024-01-01T00:00:00'\"}}}},\"Right\":{\"Comparison\":{\"ComparisonKind\":3,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2024-11-19T00:00:00'\"}}}}}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 84.80,
+          "width": 234.36,
+          "x": 505.73,
+          "y": 747.80,
+          "z": 8001.00
+        },
+        {
+          "config": "{\"name\":\"5c960f93879274b9bc40\",\"layouts\":[{\"id\":0,\"position\":{\"x\":260.989010989011,\"y\":0,\"z\":1000,\"width\":251.3736263736264,\"height\":83.79120879120879,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.District Desc\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"District Desc\"},\"Name\":\"Time Info - Last 10 Years.District Desc\",\"NativeReferenceName\":\"District Desc\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"selfFilterEnabled\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"District Desc\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'WEST TEXAS'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 83.79,
+          "width": 251.37,
+          "x": 260.99,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"8d457fd17670dcb7b533\",\"layouts\":[{\"id\":0,\"position\":{\"x\":512.3626373626374,\"y\":0,\"z\":2000,\"width\":251.3736263736264,\"height\":93.40659340659342,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Operator Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Operator Name\"},\"Name\":\"Time Info - Last 10 Years.Operator Name\",\"NativeReferenceName\":\"Operator Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 93.41,
+          "width": 251.37,
+          "x": 512.36,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"ac6c61466ec0bbe32d8a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":773.155737704918,\"y\":0,\"z\":3000,\"width\":150.61475409836063,\"height\":93.23770491803278,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Rig Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rig Name\"},\"Name\":\"Time Info - Last 10 Years.Rig Name\",\"NativeReferenceName\":\"Rig Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 93.24,
+          "width": 150.61,
+          "x": 773.16,
+          "y": 0.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"b2b26ad74e685ecb9089\",\"layouts\":[{\"id\":0,\"position\":{\"x\":84.80176211453744,\"y\":268.2819383259912,\"z\":7000,\"width\":1389.2070484581498,\"height\":440.96916299559473,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Latest_RPT_DATE\"},{\"queryRef\":\"Time Info - Last 10 Years.District Desc\"},{\"queryRef\":\"Time Info - Last 10 Years.Operator Name\"},{\"queryRef\":\"Time Info - Last 10 Years.Rig Name\"},{\"queryRef\":\"Time Info - Last 10 Years.Well ID\"},{\"queryRef\":\"Time Info - Last 10 Years.Well Name\"},{\"queryRef\":\"Time Info - Last 10 Years.County Name\"},{\"queryRef\":\"Measures Table.SumMaxDepthsAllWells\"},{\"queryRef\":\"Measures Table.OP Hours\"},{\"queryRef\":\"Measures Table.Ft/Day\"},{\"queryRef\":\"Measures Table.Well Count\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"},\"Name\":\"Time Info - Last 10 Years.Latest_RPT_DATE\",\"NativeReferenceName\":\"Latest_RPT_DATE\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"District Desc\"},\"Name\":\"Time Info - Last 10 Years.District Desc\",\"NativeReferenceName\":\"District Desc\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Operator Name\"},\"Name\":\"Time Info - Last 10 Years.Operator Name\",\"NativeReferenceName\":\"Operator Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rig Name\"},\"Name\":\"Time Info - Last 10 Years.Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well Name\"},\"Name\":\"Time Info - Last 10 Years.Well Name\",\"NativeReferenceName\":\"Well Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"County Name\"},\"Name\":\"Time Info - Last 10 Years.County Name\",\"NativeReferenceName\":\"County Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"SumMaxDepthsAllWells\"},\"Name\":\"Measures Table.SumMaxDepthsAllWells\",\"NativeReferenceName\":\"SumMaxDepthsAllWells\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"OP Hours\"},\"Name\":\"Measures Table.OP Hours\",\"NativeReferenceName\":\"OP Hours\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Ft/Day\"},\"Name\":\"Measures Table.Ft/Day\",\"NativeReferenceName\":\"Ft/Day\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Well Count\"},\"Name\":\"Measures Table.Well Count\",\"NativeReferenceName\":\"Well Count\"}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 440.97,
+          "width": 1389.21,
+          "x": 84.80,
+          "y": 268.28,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"c0d415637cc15a14517b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1455.5066079295154,\"y\":0,\"z\":8000,\"width\":251.3215859030837,\"height\":94.05286343612335,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Well Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well Name\"},\"Name\":\"Time Info - Last 10 Years.Well Name\",\"NativeReferenceName\":\"Well Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 94.05,
+          "width": 251.32,
+          "x": 1455.51,
+          "y": 0.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"dec289085b691713c323\",\"layouts\":[{\"id\":0,\"position\":{\"x\":27.472527472527474,\"y\":0,\"z\":0,\"width\":233.51648351648353,\"height\":83.79120879120879,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Rpt Date\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"},\"Name\":\"Time Info - Last 10 Years.Rpt Date\",\"NativeReferenceName\":\"Rpt Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2012-01-02T00:00:00'\"}}},\"endDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2025-01-31T00:00:00'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"And\":{\"Left\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2012-01-02T00:00:00'\"}}}},\"Right\":{\"Comparison\":{\"ComparisonKind\":3,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2025-02-01T00:00:00'\"}}}}}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 83.79,
+          "width": 233.52,
+          "x": 27.47,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1750.00
+    },
+    {
+      "config": "{\"filterSortOrder\":3}",
+      "displayName": "Downtime",
+      "displayOption": 1,
+      "filters": "[{\"name\":\"ca1309e915a278524da4\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"District Desc\"}},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{},\"ordinal\":0},{\"name\":\"f09dc06211086775d055\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"Time Code\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Code\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'8.A'\"}}],[{\"Literal\":{\"Value\":\"'8.B'\"}}],[{\"Literal\":{\"Value\":\"'8.C'\"}}],[{\"Literal\":{\"Value\":\"'8.D'\"}}],[{\"Literal\":{\"Value\":\"'8.E'\"}}],[{\"Literal\":{\"Value\":\"'8.F'\"}}],[{\"Literal\":{\"Value\":\"'8.G'\"}}],[{\"Literal\":{\"Value\":\"'8.H'\"}}],[{\"Literal\":{\"Value\":\"'8.I'\"}}],[{\"Literal\":{\"Value\":\"'8.J'\"}}],[{\"Literal\":{\"Value\":\"'8.K'\"}}],[{\"Literal\":{\"Value\":\"'8.L'\"}}],[{\"Literal\":{\"Value\":\"'8.M'\"}}],[{\"Literal\":{\"Value\":\"'8.N'\"}}],[{\"Literal\":{\"Value\":\"'8.O'\"}}],[{\"Literal\":{\"Value\":\"'8.P'\"}}],[{\"Literal\":{\"Value\":\"'8.Q'\"}}],[{\"Literal\":{\"Value\":\"'8.R'\"}}],[{\"Literal\":{\"Value\":\"'8.S'\"}}],[{\"Literal\":{\"Value\":\"'8.T'\"}}],[{\"Literal\":{\"Value\":\"'8.U'\"}}],[{\"Literal\":{\"Value\":\"'8.V'\"}}],[{\"Literal\":{\"Value\":\"'8.W'\"}}],[{\"Literal\":{\"Value\":\"'8.YY'\"}}],[{\"Literal\":{\"Value\":\"'8.ZZ'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{},\"ordinal\":1}]",
+      "height": 1000.00,
+      "name": "534bffc7c42762ce693c",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"389ebdc8de6579570b65\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10.040983606557377,\"y\":513.5245901639344,\"z\":8000,\"width\":1739.9590163934427,\"height\":408.811475409836,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Rpt Date\"},{\"queryRef\":\"Time Info - Last 10 Years.Rig Name\"},{\"queryRef\":\"Time Info - Last 10 Years.Operator Name\"},{\"queryRef\":\"Time Info - Last 10 Years.Well ID\"},{\"queryRef\":\"Time Info - Last 10 Years.Time Code\"},{\"queryRef\":\"Sum(Time Info - Last 10 Years.Downtime Hours)\"},{\"queryRef\":\"Time Info - Last 10 Years.Time Desc\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"},\"Name\":\"Time Info - Last 10 Years.Rpt Date\",\"NativeReferenceName\":\"Rpt Date\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rig Name\"},\"Name\":\"Time Info - Last 10 Years.Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Operator Name\"},\"Name\":\"Time Info - Last 10 Years.Operator Name\",\"NativeReferenceName\":\"Operator Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Code\"},\"Name\":\"Time Info - Last 10 Years.Time Code\",\"NativeReferenceName\":\"Time Code\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Time Info - Last 10 Years.Downtime Hours)\",\"NativeReferenceName\":\"Sum of Downtime Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Desc\"},\"Name\":\"Time Info - Last 10 Years.Time Desc\",\"NativeReferenceName\":\"Time Desc\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}}}]},\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]",
+          "height": 408.81,
+          "width": 1739.96,
+          "x": 10.04,
+          "y": 513.52,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"39716f7ab7d068e1c719\",\"layouts\":[{\"id\":0,\"position\":{\"x\":9.615384615384615,\"y\":83.79120879120879,\"z\":6000,\"width\":484.8901098901099,\"height\":407.967032967033,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"pieChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Time Info - Last 10 Years.Downtime Hours)\"}],\"Category\":[{\"queryRef\":\"Time Info - Last 10 Years.Time Code\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0},\"Name\":\"Sum(Time Info - Last 10 Years.Downtime Hours)\",\"NativeReferenceName\":\"Sum of Downtime Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Code\"},\"Name\":\"Time Info - Last 10 Years.Time Code\",\"NativeReferenceName\":\"Time Code\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Downtime Hours\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":3,\"Percent\":0}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"Time Code\"}},\"Right\":{\"Literal\":{\"Value\":\"'8.B'\"}}}}}]}}],\"labels\":[{\"properties\":{\"labelStyle\":{\"expr\":{\"Literal\":{\"Value\":\"'Percent of total'\"}}},\"percentageLabelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"1L\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 407.97,
+          "width": 484.89,
+          "x": 9.62,
+          "y": 83.79,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"9c96ffe40ddcd8013eee\",\"layouts\":[{\"id\":0,\"position\":{\"x\":773.3516483516484,\"y\":0,\"z\":3000,\"width\":149.72527472527472,\"height\":93.40659340659342,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Rig Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rig Name\"},\"Name\":\"Time Info - Last 10 Years.Rig Name\",\"NativeReferenceName\":\"Rig Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 93.41,
+          "width": 149.73,
+          "x": 773.35,
+          "y": 0.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"a59651a1954ac0a71c7c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":494.50549450549454,\"y\":83.79120879120879,\"z\":5000,\"width\":605.7692307692308,\"height\":407.967032967033,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Time Info - Last 10 Years.Time Code\",\"active\":true}],\"Y\":[{\"queryRef\":\"Measures Table.OP Hours\"}],\"Series\":[{\"queryRef\":\"Time Info - Last 10 Years.Time Code\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"OP Hours\"},\"Name\":\"Measures Table.OP Hours\",\"NativeReferenceName\":\"OP Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Code\"},\"Name\":\"Time Info - Last 10 Years.Time Code\",\"NativeReferenceName\":\"Time Code\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"OP Hours\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"2L\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 407.97,
+          "width": 605.77,
+          "x": 494.51,
+          "y": 83.79,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"b5219ddc5ee151e90a76\",\"layouts\":[{\"id\":0,\"position\":{\"x\":923.0769230769231,\"y\":0,\"z\":4000,\"width\":251.3736263736264,\"height\":93.40659340659342,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Well ID\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 93.41,
+          "width": 251.37,
+          "x": 923.08,
+          "y": 0.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"c4645f016356154c11b3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":260.989010989011,\"y\":0,\"z\":1000,\"width\":251.3736263736264,\"height\":83.79120879120879,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.District Desc\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"District Desc\"},\"Name\":\"Time Info - Last 10 Years.District Desc\",\"NativeReferenceName\":\"District Desc\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"selfFilterEnabled\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"District Desc\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'NORTH DAKOTA'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 83.79,
+          "width": 251.37,
+          "x": 260.99,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"c46ab8a8b25b43b90892\",\"layouts\":[{\"id\":0,\"position\":{\"x\":512.3626373626374,\"y\":0,\"z\":2000,\"width\":251.3736263736264,\"height\":93.40659340659342,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Operator Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Operator Name\"},\"Name\":\"Time Info - Last 10 Years.Operator Name\",\"NativeReferenceName\":\"Operator Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Operator Name\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'CONOCOPHILLIPS'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 93.41,
+          "width": 251.37,
+          "x": 512.36,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"eb09fc4e43a060197594\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1100.9615384615386,\"y\":83.33333333333333,\"z\":7000,\"width\":605.7692307692307,\"height\":408.65384615384613,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Measures Table.OP Hours\"}],\"Category\":[{\"queryRef\":\"Time Info - Last 10 Years.Rig Name\",\"active\":true}],\"Series\":[{\"queryRef\":\"Time Info - Last 10 Years.Time Code\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0},{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"OP Hours\"},\"Name\":\"Measures Table.OP Hours\",\"NativeReferenceName\":\"OP Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rig Name\"},\"Name\":\"Time Info - Last 10 Years.Rig Name\",\"NativeReferenceName\":\"Rig Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Time Code\"},\"Name\":\"Time Info - Last 10 Years.Time Code\",\"NativeReferenceName\":\"Time Code\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"OP Hours\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"2L\"}}}}}],\"totals\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 408.65,
+          "width": 605.77,
+          "x": 1100.96,
+          "y": 83.33,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"f400523315c028bcbb00\",\"layouts\":[{\"id\":0,\"position\":{\"x\":27.472527472527474,\"y\":0,\"z\":0,\"width\":233.51648351648353,\"height\":83.79120879120879,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Rpt Date\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"},\"Name\":\"Time Info - Last 10 Years.Rpt Date\",\"NativeReferenceName\":\"Rpt Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2025-01-02T00:00:00'\"}}},\"endDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2025-01-16T00:00:00'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"And\":{\"Left\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2025-01-02T00:00:00'\"}}}},\"Right\":{\"Comparison\":{\"ComparisonKind\":3,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2025-01-17T00:00:00'\"}}}}}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 83.79,
+          "width": 233.52,
+          "x": 27.47,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1750.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "953afabea91b0e5544ea",
+      "ordinal": 1,
+      "visualContainers": [],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"filterSortOrder\":3}",
+      "displayName": "Duplicate of Duplicate of Downtime",
+      "displayOption": 1,
+      "filters": "[{\"name\":\"ca1309e915a278524da4\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"District Desc\"}},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{},\"ordinal\":0}]",
+      "height": 1000.00,
+      "name": "f7024b395179a49d8c8c",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"02423faf2c1cde6002d7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":27.75330396475771,\"y\":192.73127753303964,\"z\":8001,\"width\":1696.0352422907488,\"height\":510.352422907489,\"tabOrder\":8001}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Time Info - Last 10 Years.Well ID\",\"active\":true}],\"Y\":[{\"queryRef\":\"Measures Table.Avg. All Tripping Days\"},{\"queryRef\":\"Measures Table.Avg. All DT-RR Final\"},{\"queryRef\":\"Measures Table.Avg. All Total Casing Days\"},{\"queryRef\":\"Measures Table.Avg. All Misc Days Final\"},{\"queryRef\":\"Measures Table.Avg. Total Other Days Final\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg. All DT-RR Final\"},\"Name\":\"Measures Table.Avg. All DT-RR Final\",\"NativeReferenceName\":\"Avg. All DT-RR Final\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg. All Misc Days Final\"},\"Name\":\"Measures Table.Avg. All Misc Days Final\",\"NativeReferenceName\":\"Avg. All Misc Days Final\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg. All Tripping Days\"},\"Name\":\"Measures Table.Avg. All Tripping Days\",\"NativeReferenceName\":\"Avg. All Tripping Days\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg. All Total Casing Days\"},\"Name\":\"Measures Table.Avg. All Total Casing Days\",\"NativeReferenceName\":\"Avg. All Total Casing Days\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg. Total Other Days Final\"},\"Name\":\"Measures Table.Avg. Total Other Days Final\",\"NativeReferenceName\":\"Avg. Total Other Days Final\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg. All Tripping Days\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"1L\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 510.35,
+          "width": 1696.04,
+          "x": 27.75,
+          "y": 192.73,
+          "z": 8001.00
+        },
+        {
+          "config": "{\"name\":\"165ed2957ec40706c561\",\"layouts\":[{\"id\":0,\"position\":{\"x\":512.3626373626374,\"y\":0,\"z\":2000,\"width\":251.3736263736264,\"height\":93.40659340659342,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Operator Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Operator Name\"},\"Name\":\"Time Info - Last 10 Years.Operator Name\",\"NativeReferenceName\":\"Operator Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 93.41,
+          "width": 251.37,
+          "x": 512.36,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"5a06b2bf890297910b69\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1203.483606557377,\"y\":0,\"z\":4000,\"width\":251.02459016393442,\"height\":93.23770491803278,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Well ID\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"},\"Name\":\"Time Info - Last 10 Years.Well ID\",\"NativeReferenceName\":\"Well ID\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"selfFilterEnabled\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well ID\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Q4983'\"}}]]}}}]}}}}]}}}",
+          "filters": "[{\"name\":\"3f3277a99d3720414606\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Time Info - Last 10 Years\"}},\"Property\":\"Well Name\"}},\"type\":\"Categorical\",\"howCreated\":1}]",
+          "height": 93.24,
+          "width": 251.02,
+          "x": 1203.48,
+          "y": 0.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"7354a18d4da86b68b30e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":917.4008810572687,\"z\":0,\"width\":232.8193832599119,\"height\":83.25991189427313,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Rpt Date\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"},\"Name\":\"Time Info - Last 10 Years.Rpt Date\",\"NativeReferenceName\":\"Rpt Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2012-01-02T00:00:00'\"}}},\"endDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2025-01-31T00:00:00'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"And\":{\"Left\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2012-01-02T00:00:00'\"}}}},\"Right\":{\"Comparison\":{\"ComparisonKind\":3,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rpt Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2025-02-01T00:00:00'\"}}}}}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 83.26,
+          "width": 232.82,
+          "x": 0.00,
+          "y": 917.40,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"a5175cffcc06b041cde2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":935.2459016393442,\"y\":0,\"z\":5000,\"width\":251.02459016393442,\"height\":93.23770491803278,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.County Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"County Name\"},\"Name\":\"Time Info - Last 10 Years.County Name\",\"NativeReferenceName\":\"County Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 93.24,
+          "width": 251.02,
+          "x": 935.25,
+          "y": 0.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"b1cb7be67793024e2041\",\"layouts\":[{\"id\":0,\"position\":{\"x\":26.21145374449339,\"y\":0,\"z\":8000,\"width\":234.3612334801762,\"height\":84.80176211453744,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Latest_RPT_DATE\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"},\"Name\":\"Time Info - Last 10 Years.Latest_RPT_DATE\",\"NativeReferenceName\":\"Latest_RPT_DATE\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2024-01-01T00:00:00'\"}}},\"endDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2024-12-17T00:00:00'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"And\":{\"Left\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2024-01-01T00:00:00'\"}}}},\"Right\":{\"Comparison\":{\"ComparisonKind\":3,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Latest_RPT_DATE\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2024-12-18T00:00:00'\"}}}}}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 84.80,
+          "width": 234.36,
+          "x": 26.21,
+          "y": 0.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"bbe5c57f8acc6210d9d6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":260.989010989011,\"y\":0,\"z\":1000,\"width\":251.3736263736264,\"height\":83.79120879120879,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.District Desc\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"District Desc\"},\"Name\":\"Time Info - Last 10 Years.District Desc\",\"NativeReferenceName\":\"District Desc\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"selfFilterEnabled\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"District Desc\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'EAST TEXAS'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 83.79,
+          "width": 251.37,
+          "x": 260.99,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"d2b6ec404c863719638b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":773.155737704918,\"y\":0,\"z\":3000,\"width\":150.61475409836063,\"height\":93.23770491803278,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Rig Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Rig Name\"},\"Name\":\"Time Info - Last 10 Years.Rig Name\",\"NativeReferenceName\":\"Rig Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 93.24,
+          "width": 150.61,
+          "x": 773.16,
+          "y": 0.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"d91bd6f027aadb20babc\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1455.5066079295154,\"y\":0,\"z\":7000,\"width\":251.3215859030837,\"height\":94.05286343612335,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Time Info - Last 10 Years.Well Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Time Info - Last 10 Years\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Well Name\"},\"Name\":\"Time Info - Last 10 Years.Well Name\",\"NativeReferenceName\":\"Well Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 94.05,
+          "width": 251.32,
+          "x": 1455.51,
+          "y": 0.00,
+          "z": 7000.00
+        }
+      ],
+      "width": 1750.00
+    }
+  ]
+}

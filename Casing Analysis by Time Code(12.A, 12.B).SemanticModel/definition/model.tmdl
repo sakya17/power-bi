@@ -1,0 +1,31 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DirectQuery to AS - Time Info Last 10 Years","DirectQuery to AS - Base Casing Info"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.144.1155.0 (25.06)+46435b07013d2a234d7fd007083a9e70b8e79f1c
+
+ref table 'Time Info - Last 10 Years'
+ref table 'Measures Table'
+ref table 'Cost Center'
+ref table 'OPS Hierarchy'
+ref table LocalDateTable_0ecbc565-50b8-4629-b249-f3284f7cee66
+ref table LocalDateTable_eda690a2-333b-4da5-a980-e087510cf556
+ref table 'Base Casing Info'
+ref table 'Measure Table'
+ref table LocalDateTable_d59f0a9a-7625-492f-8a22-178be89c72cb
+ref table LocalDateTable_c5daf817-3361-4aba-8b19-1b6a8e068da3
+ref table LocalDateTable_8612ecb7-12bd-4885-9ef2-eea8a629679b
+ref table 'Measures Table: Well Cycle (IADC)'
+ref table LocalDateTable_05de9e51-fe71-478f-9771-55d861ee7c8a
+ref table LocalDateTable_d618eb1a-f64c-499a-8e8e-0404aa85e20e
+
+ref cultureInfo en-US
+

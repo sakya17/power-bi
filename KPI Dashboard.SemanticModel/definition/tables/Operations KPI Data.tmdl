@@ -1,0 +1,645 @@
+table 'Operations KPI Data'
+	lineageTag: f0483b5b-23de-4a45-afab-35a67beeb9a7
+	sourceLineageTag: 423c8aa5-f3e2-4c0e-885b-e7e48f905ca0
+
+	column Date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 2d56752d-d313-4029-9de4-3260c460bc2b
+		sourceLineageTag: 7c7df6af-66df-4b5c-8de5-9869dcd4a585
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: 38e3237c-b0a4-42cf-98ad-7a7cf40a2065
+			defaultHierarchy: LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513.'Date Hierarchy'
+
+		annotation SummarizationSetBy = User
+
+	column 'District UID'
+		dataType: string
+		isHidden
+		lineageTag: 47669919-87c5-472d-8ceb-10707e72447d
+		sourceLineageTag: 223f71a4-120f-4aff-9902-c2756b924b41
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: District UID
+
+		annotation SummarizationSetBy = User
+
+	column Area
+		dataType: string
+		lineageTag: 2e7a9b2f-e907-4a88-a7a9-221b07f7168a
+		sourceLineageTag: 957aae69-c495-4117-bbab-c706b5852320
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = User
+
+	column 'Rig Name'
+		dataType: string
+		lineageTag: e2715ec6-19d1-44da-b826-bd486593478c
+		sourceLineageTag: 904f80fb-011f-40f8-8d02-e5013134f630
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Rig Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Unit Type Key'
+		dataType: double
+		isHidden
+		lineageTag: 9e6034d3-63ab-4bde-95f7-43d313c7ec12
+		sourceLineageTag: 6d1dc698-9f52-43fe-a46e-6dfea87aafde
+		dataCategory: Uncategorized
+		summarizeBy: count
+		sourceColumn: Unit Type Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Unit Type Name'
+		dataType: string
+		lineageTag: 33d5fa47-1db1-4324-8201-b69763441b5b
+		sourceLineageTag: f537b145-cca2-4d93-951d-93ce48fa1ee7
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Unit Type Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Calendar Month'
+		dataType: string
+		lineageTag: 4c9f8e53-6c68-41b6-a1c6-5a70903ae125
+		sourceLineageTag: 31be6baf-bbd3-4fff-ba51-8fcbf9b52eaf
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Calendar Month
+
+		annotation SummarizationSetBy = User
+
+	column 'Calendar Month Name'
+		dataType: string
+		lineageTag: c044ea19-bfd8-4bd2-a99d-6cf2fd94ebc4
+		sourceLineageTag: 53a93bab-fa0a-46ec-9251-2a0e399fe2aa
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Calendar Month Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Business Unit'
+		dataType: string
+		lineageTag: 67be287c-5864-434d-aa38-070dafbbf943
+		sourceLineageTag: 27f0dcdf-8744-44e3-9e5a-42e78ac66d40
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Business Unit
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: 88ed7df6-0b65-41e9-abc9-dc04776933e4
+		sourceLineageTag: 6af3c259-caae-4e9e-8099-2085e36cd5fb
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost Center Subtype'
+		dataType: string
+		lineageTag: 52f5193a-50e7-4daa-b02b-682ba9d41a17
+		sourceLineageTag: f07acb5e-13cf-4e28-a6d7-7463e2f4805c
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Cost Center Subtype
+
+		annotation SummarizationSetBy = User
+
+	column 'Geo Market UID'
+		dataType: string
+		isHidden
+		lineageTag: 4580aedc-e426-471f-8f14-657add72741e
+		sourceLineageTag: 48a65e0b-d701-465c-a13e-175e480f610f
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Geo Market UID
+
+		annotation SummarizationSetBy = User
+
+	column 'Geo Market'
+		dataType: string
+		lineageTag: e68a1479-c011-4018-be0f-6e02f2aec639
+		sourceLineageTag: a4fb6715-d974-4da0-90f9-9426fba59648
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Geo Market
+
+		annotation SummarizationSetBy = User
+
+	column 'Region UID'
+		dataType: string
+		isHidden
+		lineageTag: 7904371e-7928-481b-b7bf-cb76acd72ba1
+		sourceLineageTag: 5960ee66-5616-402e-95d8-da92b1dd4147
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Region UID
+
+		annotation SummarizationSetBy = User
+
+	column Region
+		dataType: string
+		lineageTag: b1439a25-4cf8-436b-80be-b14cb80af490
+		sourceLineageTag: 067ba515-9e69-4adc-a712-8fc02e3cead0
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Job Key'
+		dataType: string
+		lineageTag: 838a85bb-6873-45ac-95b8-92d57b3f7c90
+		sourceLineageTag: 077805d4-1ac9-4c3e-8df3-08e9888c79dc
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Job Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Name'
+		dataType: string
+		lineageTag: aba9f953-152c-42e2-a485-ef629c1fceb6
+		sourceLineageTag: 20e0f87b-0038-4ec1-b260-628fea3caaca
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Well Number'
+		dataType: string
+		lineageTag: 81ecccb8-ea38-4db6-b95f-f5e40bd9316d
+		sourceLineageTag: f9caa7ef-0303-4040-bff8-f6ac6d45231f
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well Number
+
+		annotation SummarizationSetBy = User
+
+	column 'Well API Number'
+		dataType: string
+		lineageTag: 3b290fd0-97cd-4058-a75a-aaa7030b6187
+		sourceLineageTag: 146cba7f-381d-4d19-8bc9-1f9e653e3573
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Well API Number
+
+		annotation SummarizationSetBy = User
+
+	column 'Operator Name'
+		dataType: string
+		lineageTag: 3f2402d0-c58c-4136-b894-950321dbc981
+		sourceLineageTag: b0795535-3e8f-4a89-b0a8-b3ddff158e79
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Operator Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Cx Date Id'
+		dataType: double
+		isHidden
+		lineageTag: c8d2b87e-d63e-4783-a61a-9ba3129b01ef
+		sourceLineageTag: 73eb8312-f04d-4c5e-a99d-9de480726d29
+		dataCategory: Uncategorized
+		summarizeBy: count
+		sourceColumn: Cx Date Id
+
+		annotation SummarizationSetBy = User
+
+	column 'Release Date'
+		dataType: string
+		lineageTag: d6dbf869-abc1-4be3-a7d7-fb39aac73e0d
+		sourceLineageTag: ac4aa083-e7f4-4b0a-9fa3-19a079894fb8
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Release Date
+
+		annotation SummarizationSetBy = User
+
+	column 'Spud Date'
+		dataType: string
+		lineageTag: eb6d39c4-ce5e-475c-8fbd-1dfae9dcaef5
+		sourceLineageTag: f6f8d4e9-5767-4de0-a2c8-49f3db4b0894
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Spud Date
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost Center Key'
+		dataType: double
+		isHidden
+		lineageTag: 7e1fcb78-3f06-479b-8c66-952b4a2fc8b9
+		sourceLineageTag: 366a2059-636e-4443-838a-3b5de7a017c9
+		dataCategory: Uncategorized
+		summarizeBy: count
+		sourceColumn: Cost Center Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Ops Hx Key'
+		dataType: string
+		isHidden
+		lineageTag: 7930f6de-5888-4ecc-8382-4fa4542c035d
+		sourceLineageTag: 632009f6-c605-4f3d-8a01-2244126cc2a2
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Ops Hx Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Driller Name'
+		dataType: string
+		lineageTag: 575c6c0d-6071-4022-abf8-b014b694ccf8
+		sourceLineageTag: f4c440f0-4c6f-40fb-a673-5f84af84a66d
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Driller Name
+
+		annotation SummarizationSetBy = User
+
+	column 'End Bit Depth'
+		dataType: double
+		lineageTag: 455b62e1-3651-4890-ab85-2aa29c6c2109
+		sourceLineageTag: 82559bd5-a6fc-46e6-ba3b-2696469ab36a
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: End Bit Depth
+
+		annotation SummarizationSetBy = User
+
+	column 'Weight To Slip Duration'
+		dataType: double
+		lineageTag: fd6f1e81-0159-4f3e-8d15-7b2d61adba7a
+		sourceLineageTag: 12b9bfd5-d3b0-4c85-b5b9-1f353cf6a80b
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Weight To Slip Duration
+
+		annotation SummarizationSetBy = User
+
+	column 'Weight To Slip Count'
+		dataType: double
+		lineageTag: b936fd7e-589f-480f-98ba-ef120b90ae86
+		sourceLineageTag: 97d1fd9a-3dc4-424f-bacc-efbbcbe6373b
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Weight To Slip Count
+
+		annotation SummarizationSetBy = User
+
+	column 'Slip To Weight Duration'
+		dataType: double
+		lineageTag: 5c74e8e1-e9cc-4d08-bd71-7a4be06be024
+		sourceLineageTag: d387d325-6105-4ee9-91a9-79458655be6e
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Slip To Weight Duration
+
+		annotation SummarizationSetBy = User
+
+	column 'Slip To Weight Count'
+		dataType: double
+		lineageTag: 9fa6d14b-46ee-48e5-8e4a-2f22cba831b8
+		sourceLineageTag: b362ef6c-4bb9-4852-a362-fbe5be683676
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Slip To Weight Count
+
+		annotation SummarizationSetBy = User
+
+	column 'Slip To Slip Duration'
+		dataType: double
+		lineageTag: 73a56d88-9871-4581-947c-690045b77f1b
+		sourceLineageTag: ad44850f-b1ef-4d32-ac60-481f3f352263
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Slip To Slip Duration
+
+		annotation SummarizationSetBy = User
+
+	column 'Slip To Slip Count'
+		dataType: double
+		lineageTag: d929a29a-fde5-4bc7-95b9-16136b6c296e
+		sourceLineageTag: 5ea65f16-7dd9-4008-91b6-109b7655e712
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Slip To Slip Count
+
+		annotation SummarizationSetBy = User
+
+	column 'Downtime Hours'
+		dataType: double
+		lineageTag: e5b56a05-86ea-4671-b761-bb1b164ce127
+		sourceLineageTag: af5064af-c88c-48ea-902d-26eeb13628c4
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Downtime Hours
+
+		annotation SummarizationSetBy = User
+
+	column 'Total Operating Hours'
+		dataType: double
+		lineageTag: 0ca340e5-62c2-4802-bb0f-97104f46e6a2
+		sourceLineageTag: 4a51558c-b713-4185-a753-1de676bd0ead
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Total Operating Hours
+
+		annotation SummarizationSetBy = User
+
+	column 'Casing Connection Time Hrs'
+		dataType: double
+		lineageTag: 492f273b-8bf1-4c3a-b7e1-ad6f01db4db3
+		sourceLineageTag: 0fe8f1fe-492d-41ef-89f9-c6375060ec25
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Casing Connection Time Hrs
+
+		annotation SummarizationSetBy = User
+
+	column 'Number Of Joints'
+		dataType: int64
+		lineageTag: e898bf8a-557c-48b1-b1cd-50d60e51f2c8
+		sourceLineageTag: ab6ab413-ab8d-4e01-babc-528c98fc5d8f
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number Of Joints
+
+		annotation SummarizationSetBy = User
+
+	column 'Number Of Casing Connections'
+		dataType: int64
+		lineageTag: 92d8dbf2-aeb5-4819-be2d-d33450be81d4
+		sourceLineageTag: 556dbb54-3d96-4be2-94b1-8debe9686b4d
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number Of Casing Connections
+
+		annotation SummarizationSetBy = User
+
+	column 'Total Time Run Casing Event'
+		dataType: double
+		lineageTag: 020d806d-153f-48ca-b79c-f700006f5314
+		sourceLineageTag: dd33354b-d853-48ce-bf02-820879f0a859
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Total Time Run Casing Event
+
+		annotation SummarizationSetBy = User
+
+	column 'End Hole Depth'
+		dataType: double
+		lineageTag: d950b29a-2404-4b5c-a784-a73ef41c6cd1
+		sourceLineageTag: f3829a2b-be29-4ffb-979d-70910e536619
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: End Hole Depth
+
+		annotation SummarizationSetBy = User
+
+	column 'RIH Connection Time Mins'
+		dataType: double
+		lineageTag: d98a541d-e21e-49e2-8c45-97443cf1017e
+		sourceLineageTag: b1839767-a7d6-47bd-afc4-050a9b7fc5d4
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: RIH Connection Time Mins
+
+		annotation SummarizationSetBy = User
+
+	column 'POOH Time Hrs Cased'
+		dataType: double
+		lineageTag: d018b70d-c76f-42c9-ab96-c71913b869b6
+		sourceLineageTag: 815f8ed1-5ad5-4fa8-9f3d-c0446289678e
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: POOH Time Hrs Cased
+
+		annotation SummarizationSetBy = User
+
+	column 'POOH Connection Time Mins'
+		dataType: double
+		lineageTag: 7bdd4523-e754-4e3f-929f-299f47ee0482
+		sourceLineageTag: 23098cdf-f902-4cee-ba68-e7de589d9257
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: POOH Connection Time Mins
+
+		annotation SummarizationSetBy = User
+
+	column 'Number Of RIH Connections'
+		dataType: int64
+		lineageTag: 59c0137b-6690-465d-a8aa-725a0c394e5f
+		sourceLineageTag: 98d2c728-c7ae-47a1-b396-291ac9a30cc6
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number Of RIH Connections
+
+		annotation SummarizationSetBy = User
+
+	column 'Number Of POOH Connections'
+		dataType: int64
+		lineageTag: efa292c9-35d9-4e18-84ab-ee5fba7ae8ed
+		sourceLineageTag: cc7ff7c9-cf7e-4280-b786-db7632f52a99
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number Of POOH Connections
+
+		annotation SummarizationSetBy = User
+
+	column 'RIH Time Hrs Cased'
+		dataType: double
+		lineageTag: 1a5eeae8-7abf-4252-82ae-340cc1d03984
+		sourceLineageTag: 829081f2-b4dc-4cbf-a444-fc1e0a2d9ebc
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: RIH Time Hrs Cased
+
+		annotation SummarizationSetBy = User
+
+	column 'BOP Testing Time Hrs'
+		dataType: double
+		lineageTag: 8643143a-7386-43b8-9739-719fc824c32b
+		sourceLineageTag: 955844bd-6857-4d28-a32a-756409a7989e
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: BOP Testing Time Hrs
+
+		annotation SummarizationSetBy = User
+
+	column 'BOP N/U Time Hrs'
+		dataType: double
+		lineageTag: 5dc38a8b-9531-496e-a58e-8189202aa383
+		sourceLineageTag: 6592c6be-1ad0-49e8-ba23-12069d448b9a
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: BOP N/U Time Hrs
+
+		annotation SummarizationSetBy = User
+
+	column 'BOP N/D Time Hrs'
+		dataType: double
+		lineageTag: 1db12d95-bea6-487f-8269-da2d61a50ddf
+		sourceLineageTag: f0d174aa-da49-4a6c-8253-56823aea6ba8
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: BOP N/D Time Hrs
+
+		annotation SummarizationSetBy = User
+
+	column 'Number Of BOP Testing Connections'
+		dataType: int64
+		lineageTag: 95a7799a-84c6-4416-acb9-32c590ec6c68
+		sourceLineageTag: 65b63eb6-6955-417d-918d-7f716b486707
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number Of BOP Testing Connections
+
+		annotation SummarizationSetBy = User
+
+	column 'Number Of BOP N/U Connections'
+		dataType: int64
+		lineageTag: 31a4f25c-bf7d-4b06-9f82-19ba6497d99b
+		sourceLineageTag: 73058ef4-439b-45ae-aab2-60daed11a423
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number Of BOP N/U Connections
+
+		annotation SummarizationSetBy = User
+
+	column 'Number Of BOP N/D Connections'
+		dataType: int64
+		lineageTag: a458c03b-0252-4b49-9791-dda53caa7b86
+		sourceLineageTag: cf0496fb-1721-4e73-a687-3f086f8306de
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Number Of BOP N/D Connections
+
+		annotation SummarizationSetBy = User
+
+	column 'POOH Trip Speed Distance'
+		dataType: double
+		lineageTag: 38d0fbac-bd50-48fb-bf86-f668ac275174
+		sourceLineageTag: 6951de49-5e49-4a98-b770-bf0361b55970
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: POOH Trip Speed Distance
+
+		annotation SummarizationSetBy = User
+
+	column 'RIH Trip Speed Distance'
+		dataType: double
+		lineageTag: 67c1452c-885f-459c-a1ea-5427997ca1f5
+		sourceLineageTag: 2b201626-16ff-4e5c-8a14-279718033097
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: RIH Trip Speed Distance
+
+		annotation SummarizationSetBy = User
+
+	column 'POOH Time Hrs Open'
+		dataType: double
+		lineageTag: b8c19e5e-8edf-437e-857d-e2841917a416
+		sourceLineageTag: 71f86d80-3d63-4d93-96d6-950fa0abc5c0
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: POOH Time Hrs Open
+
+		annotation SummarizationSetBy = User
+
+	column 'POOH Trip Speed Distance Open'
+		dataType: double
+		lineageTag: c3a4c519-2c0d-4b34-a4cc-bf7e6beb7abc
+		sourceLineageTag: 7f75f26b-025e-4af6-90d6-7982bb17608c
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: POOH Trip Speed Distance Open
+
+		annotation SummarizationSetBy = User
+
+	column 'RIH Time Hrs Open'
+		dataType: double
+		lineageTag: 354a382d-d1d2-4bdc-b3f1-236a30c200b2
+		sourceLineageTag: 62f8187d-4fe9-48ae-a16a-5ba98920afe4
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: RIH Time Hrs Open
+
+		annotation SummarizationSetBy = User
+
+	column 'RIH Trip Speed Distance Open'
+		dataType: double
+		lineageTag: 94c2a006-2f67-4f63-b0c4-e2660b8b6750
+		sourceLineageTag: 1a86ff36-6e32-4564-858a-2490f67bc9a2
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: RIH Trip Speed Distance Open
+
+		annotation SummarizationSetBy = User
+
+	column 'Rig Type'
+		dataType: string
+		lineageTag: a9558ab6-5daf-425c-8a17-4dc62d8dc487
+		sourceLineageTag: 02ae4810-082a-4f90-8dde-3e800c89f336
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Rig Type
+
+		annotation SummarizationSetBy = User
+
+	column 'Actual Depth'
+		dataType: double
+		lineageTag: 2542a381-3ef6-4b20-9400-66f07b2ea964
+		sourceLineageTag: 90955c3e-aaca-45ed-9531-bb4277e97d80
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Actual Depth
+
+		annotation SummarizationSetBy = User
+
+	column 'BOP N/U Completed Hrs'
+		dataType: double
+		lineageTag: 99b6bea6-37ae-4f08-a60e-6040a93120bb
+		sourceLineageTag: 8c13a683-d721-4022-9e58-16bbb4b0417b
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: BOP N/U Completed Hrs
+
+		annotation SummarizationSetBy = User
+
+	column 'Operator Group'
+		dataType: string
+		lineageTag: 068b9268-4d9a-4fbd-9f15-a59451c972bd
+		sourceLineageTag: 76bc990b-7285-4170-af06-39237d6907f4
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Operator Group
+
+		annotation SummarizationSetBy = User
+
+	partition 'Operations KPI Data' = entity
+		mode: directQuery
+		source
+			entityName: Operations KPI Data
+			expressionSource: 'DirectQuery to AS - Operational KPIs'
+
+	annotation PBI_ResultType = Exception
+

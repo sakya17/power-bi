@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Downtime Detail Report Last 24 Months (Release Date)","Workspace_ID","Dataflow_ID","Measures Table"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.138.1004.0 (24.11)
+
+ref table 'Downtime Detail Report Last 24 Months (Release Date)'
+ref table 'Measures Table'
+ref table DateTableTemplate_9ec0c71b-3ce9-495b-9d7d-401c1073eaed
+ref table LocalDateTable_84f72c3a-2826-4f89-ab6c-23ab7d10222f
+
+ref cultureInfo en-US
+

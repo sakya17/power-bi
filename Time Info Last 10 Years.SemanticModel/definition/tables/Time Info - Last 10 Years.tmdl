@@ -1,0 +1,930 @@
+table 'Time Info - Last 10 Years'
+	lineageTag: dec099c4-21cb-4ecc-982e-50eca744f247
+
+	column 'Contractor Name'
+		dataType: string
+		lineageTag: f2c59dc0-0857-4a4f-a925-7c9f272e62e1
+		summarizeBy: none
+		sourceColumn: Contractor Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operator Name'
+		dataType: string
+		lineageTag: 2a624652-09d5-457a-9588-1106eba65bfd
+		summarizeBy: none
+		sourceColumn: Operator Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'District Desc'
+		dataType: string
+		isHidden
+		lineageTag: ae322832-15d4-4511-b07b-613dbbd7896a
+		summarizeBy: none
+		sourceColumn: District Desc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig Name'
+		dataType: string
+		lineageTag: 32bcb75b-92bd-4a46-9b08-749d8fa17fd7
+		summarizeBy: none
+		sourceColumn: Rig Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rpt Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 8cbf4f68-ccfd-4893-b587-ca9995c31472
+		summarizeBy: none
+		sourceColumn: Rpt Date
+
+		variation Variation
+			isDefault
+			relationship: 957e410b-d657-4a8d-ac8a-7176d7b5052a
+			defaultHierarchy: LocalDateTable_0ecbc565-50b8-4629-b249-f3284f7cee66.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Time From'
+		dataType: string
+		lineageTag: 20bade5a-bc77-4a73-bc38-b6ef6db6ead5
+		summarizeBy: none
+		sourceColumn: Time From
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Time To'
+		dataType: string
+		lineageTag: 431d0e7b-ec1c-4345-8df7-181fc4bf8a96
+		summarizeBy: none
+		sourceColumn: Time To
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tour Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: e016f803-a186-40ef-84ad-4a970eb33f29
+		summarizeBy: none
+		sourceColumn: Tour Number
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Code'
+		dataType: string
+		lineageTag: 16f743f9-db34-4b8b-baeb-c301d09f65e6
+		summarizeBy: none
+		sourceColumn: Time Code
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Time Info - Last 10 Years","TableItemName":"Time Code (CLASSIFICATION)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column 'Time Desc'
+		dataType: string
+		lineageTag: 5d90031d-fee3-4433-b3de-d0f70f430d40
+		summarizeBy: none
+		sourceColumn: Time Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well ID'
+		dataType: string
+		lineageTag: 00540e03-a4a6-45cc-9f01-c359b1d487a3
+		summarizeBy: none
+		sourceColumn: Well ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Time Total Hrs'
+		dataType: double
+		lineageTag: 428d534d-c29c-411f-9144-82ea492fc15a
+		summarizeBy: sum
+		sourceColumn: Time Total Hrs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Rpt Total Depth'
+		dataType: double
+		lineageTag: 20ae425b-1ba2-487c-8512-eacc05bf463a
+		summarizeBy: sum
+		sourceColumn: Rpt Total Depth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Test BOP'
+		dataType: double
+		lineageTag: 169f80ad-1e61-4604-bfdc-2728c89634fc
+		summarizeBy: sum
+		sourceColumn: Test BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'BHA Handle'
+		dataType: double
+		lineageTag: 847a8a6f-4b9f-4337-8268-f5a9086b38d9
+		summarizeBy: sum
+		sourceColumn: BHA Handle
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Cementing
+		dataType: double
+		lineageTag: d82b1deb-51a9-487e-a9f2-3d91f6026174
+		summarizeBy: sum
+		sourceColumn: Cementing
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Circulating
+		dataType: double
+		lineageTag: 157190e5-d157-4940-97b2-484e3e3774cb
+		summarizeBy: sum
+		sourceColumn: Circulating
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Code 21'
+		dataType: double
+		lineageTag: 0d048738-99c5-4381-9632-75d5b40f01d8
+		summarizeBy: sum
+		sourceColumn: Code 21
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Downtime Hours'
+		dataType: double
+		lineageTag: d7868f0b-671b-4845-8856-16207bf1eb50
+		summarizeBy: sum
+		sourceColumn: Downtime Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Drilling Hours'
+		dataType: double
+		lineageTag: c7d8dba0-27a6-4bdd-8d66-cb1de05aa19f
+		summarizeBy: sum
+		sourceColumn: Drilling Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ND BOP'
+		dataType: double
+		lineageTag: 45aca2ed-e4e9-4dfc-9b06-d344a0f33d60
+		summarizeBy: sum
+		sourceColumn: ND BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'NU BOP'
+		dataType: double
+		lineageTag: 81987d3d-0055-43da-82fc-2a7049efb65e
+		summarizeBy: sum
+		sourceColumn: NU BOP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Operating Hours'
+		dataType: double
+		lineageTag: 301c97db-f2ce-4da4-8554-098cd2995541
+		summarizeBy: sum
+		sourceColumn: Operating Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PULD
+		dataType: double
+		lineageTag: dc62a467-bdc9-4535-9ff7-49a1d83390b0
+		summarizeBy: sum
+		sourceColumn: PULD
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'RU Casing'
+		dataType: double
+		lineageTag: ae7e088a-a5c2-499d-ab00-0d21515531a1
+		summarizeBy: sum
+		sourceColumn: RU Casing
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Rig Repair Hours'
+		dataType: double
+		lineageTag: 360ee21f-c29c-4bbe-bca6-e775e1d0f62e
+		summarizeBy: sum
+		sourceColumn: Rig Repair Hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Run Casing'
+		dataType: double
+		lineageTag: 07ea2397-aee0-4078-8f2c-2fb27eadc782
+		summarizeBy: sum
+		sourceColumn: Run Casing
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Skid
+		dataType: double
+		lineageTag: d4336459-6e62-4e6f-932a-ec0010664898
+		summarizeBy: sum
+		sourceColumn: Skid
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Tripping
+		dataType: double
+		lineageTag: 2789a6d3-33bc-4572-863a-5c6cb7295b9c
+		summarizeBy: sum
+		sourceColumn: Tripping
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Well Name'
+		dataType: string
+		lineageTag: 2ecb4110-9eeb-442a-a4d1-fed56c01677a
+		summarizeBy: none
+		sourceColumn: Well Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'County Name'
+		dataType: string
+		lineageTag: aec705ce-b7a0-4663-8d84-41779b2eec31
+		summarizeBy: none
+		sourceColumn: County Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Time Code (CLASSIFICATION)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Time Info - Last 10 Years'[Time Code]),
+				"(Blank)",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.A"},
+				"8.A - INSTRUMENTATION",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.AA"},
+				"8.AA - RZR/RZR Lite",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.AB"},
+				"8.AB - HPU/HYDRAULICS",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.AC"},
+				"8.AC - RIG ELECTRICAL",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.AD"},
+				"8.AD - VFD/SCR POWER SYSTEMS",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.AE"},
+				"8.AE - CONTROLS & AUTOMATION",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.AF"},
+				"8.AF - NETWORKING & COMS",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.AG"},
+				"8.AG - SERVICE LOOP",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.B"},
+				"8.B - TOP DRIVE",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.C"},
+				"8.C - MUD PUMP",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.D"},
+				"8.D - ENGINES",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.E"},
+				"8.E - SCR/ELECTRICAL",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.F"},
+				"8.F - DRAW WORKS",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.G"},
+				"8.G - MUD SYSTEM",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.H"},
+				"8.H - BOP/CHOKE",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.I"},
+				"8.I - HOISTING/LIFTING",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.J"},
+				"8.J - CRANE",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.K"},
+				"8.K - WAITING ON CREWS",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.L"},
+				"8.L - HOISTING/LIFTING/CRANE",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.M"},
+				"8.M - OPS/CONTRACT ISSUES & POWERED WRENCH",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.N"},
+				"8.N - POWER GENERATOR",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.O"},
+				"8.O - ELECTRIC MOTOR",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.P"},
+				"8.P - POWERED CATWALK",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.Q"},
+				"8.Q",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.R"},
+				"8.R - INJECTOR HEAD & TUBULARS",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.S"},
+				"8.S - TRIPPING",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.T"},
+				"8.T - FISHING",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.U"},
+				"8.U - STUCK PIPE",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.V"},
+				"8.V - OPERATOR ERROR",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.W"},
+				"8.W - WAITING ON PARTS",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.X"},
+				"8.X - NON-EQUIPMENT",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.YY"},
+				"8.YY - CASING RUNNING TOOL",
+				'Time Info - Last 10 Years'[Time Code] IN {"8.ZZ"},
+				"8.ZZ - BOP TESTING",
+				'Time Info - Last 10 Years'[Time Code]
+			)
+		lineageTag: 907ba371-e60a-4b96-87bf-c39fe66b5c63
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Time Info - Last 10 Years"
+				          }
+				        },
+				        "Property": "Time Code"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"t","Entity":"Time Info - Last 10 Years"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"8.A - INSTRUMENTATION","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.A'"}}]]}}},{"DisplayName":"8.AA - RZR/RZR Lite","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.AA'"}}]]}}},{"DisplayName":"8.AB - HPU/HYDRAULICS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.AB'"}}]]}}},{"DisplayName":"8.AC - RIG ELECTRICAL","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.AC'"}}]]}}},{"DisplayName":"8.AD - VFD/SCR POWER SYSTEMS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.AD'"}}]]}}},{"DisplayName":"8.AE - CONTROLS & AUTOMATION","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.AE'"}}]]}}},{"DisplayName":"8.AF - NETWORKING & COMS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.AF'"}}]]}}},{"DisplayName":"8.AG - SERVICE LOOP","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.AG'"}}]]}}},{"DisplayName":"8.B - TOP DRIVE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.B'"}}]]}}},{"DisplayName":"8.C - MUD PUMP","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.C'"}}]]}}},{"DisplayName":"8.D - ENGINES","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.D'"}}]]}}},{"DisplayName":"8.E - SCR/ELECTRICAL","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.E'"}}]]}}},{"DisplayName":"8.F - DRAW WORKS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.F'"}}]]}}},{"DisplayName":"8.G - MUD SYSTEM","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.G'"}}]]}}},{"DisplayName":"8.H - BOP/CHOKE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.H'"}}]]}}},{"DisplayName":"8.I - HOISTING/LIFTING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.I'"}}]]}}},{"DisplayName":"8.J - CRANE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.J'"}}]]}}},{"DisplayName":"8.K - WAITING ON CREWS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.K'"}}]]}}},{"DisplayName":"8.L - HOISTING/LIFTING/CRANE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.L'"}}]]}}},{"DisplayName":"8.M - OPS/CONTRACT ISSUES & POWERED WRENCH","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.M'"}}]]}}},{"DisplayName":"8.N - POWER GENERATOR","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.N'"}}]]}}},{"DisplayName":"8.O - ELECTRIC MOTOR","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.O'"}}]]}}},{"DisplayName":"8.P - POWERED CATWALK","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.P'"}}]]}}},{"DisplayName":"8.Q","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.Q'"}}]]}}},{"DisplayName":"8.R - INJECTOR HEAD & TUBULARS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.R'"}}]]}}},{"DisplayName":"8.S - TRIPPING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.S'"}}]]}}},{"DisplayName":"8.T - FISHING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.T'"}}]]}}},{"DisplayName":"8.U - STUCK PIPE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.U'"}}]]}}},{"DisplayName":"8.V - OPERATOR ERROR","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.V'"}}]]}}},{"DisplayName":"8.W - WAITING ON PARTS","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.W'"}}]]}}},{"DisplayName":"8.X - NON-EQUIPMENT","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.X'"}}]]}}},{"DisplayName":"8.YY - CASING RUNNING TOOL","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.YY'"}}]]}}},{"DisplayName":"8.ZZ - BOP TESTING","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"t"}},"Property":"Time Code"}}],"Values":[[{"Literal":{"Value":"'8.ZZ'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latest_RPT_DATE =
+			
+			CALCULATE(
+			    MAX('Time Info - Last 10 Years'[Rpt Date]),
+			    ALLEXCEPT('Time Info - Last 10 Years', 'Time Info - Last 10 Years'[Well ID])
+			)
+		formatString: General Date
+		lineageTag: d5398ac9-34b0-44f9-8193-484d675c0116
+		summarizeBy: none
+
+		variation Variation
+			isDefault
+			relationship: b6c25e27-86c2-4d12-b355-b2bcf17a37b3
+			defaultHierarchy: LocalDateTable_eda690a2-333b-4da5-a980-e087510cf556.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Job Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 579854e1-dd72-4440-9090-d9ec637af168
+		summarizeBy: count
+		sourceColumn: Well Job Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center Key'
+		dataType: double
+		isHidden
+		lineageTag: 46387b7c-b519-4dd1-b21e-556aa5d9e53b
+		summarizeBy: none
+		sourceColumn: Cost Center Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Ops Hx Key'
+		dataType: double
+		isHidden
+		lineageTag: bcdc6825-961f-44b8-8179-679207be1033
+		summarizeBy: none
+		sourceColumn: Ops Hx Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Well Control'
+		dataType: double
+		lineageTag: 261a462a-5fe8-42a2-bc91-d6788c3fba80
+		summarizeBy: sum
+		sourceColumn: Well Control
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Country
+		dataType: string
+		lineageTag: 8e5ea417-de21-4c41-9ed5-512a92db1ea0
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Div Nme'
+		dataType: string
+		lineageTag: 31d14106-c13e-487c-a6ab-1dd160dfc22b
+		summarizeBy: none
+		sourceColumn: Well Div Nme
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Time Code Classification'
+		dataType: string
+		lineageTag: 159c269d-abf3-407f-960b-15008586287a
+		summarizeBy: none
+		sourceColumn: Time Code Classification
+
+		annotation SummarizationSetBy = Automatic
+
+	column Basin
+		dataType: string
+		lineageTag: 45991ad4-00c5-4538-ad40-8dd5f8840655
+		summarizeBy: none
+		sourceColumn: Basin
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Event Start Time'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 2d87d27e-7e66-4300-bdae-868a84107db5
+		summarizeBy: none
+		sourceColumn: Event Start Time
+
+		variation Variation
+			isDefault
+			relationship: 9ce1531d-f0b5-4aa4-948d-8c69d902e459
+			defaultHierarchy: LocalDateTable_05de9e51-fe71-478f-9771-55d861ee7c8a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Event End Time'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 4a6093de-9c7d-4a91-bbba-f4308f2785ef
+		summarizeBy: none
+		sourceColumn: Event End Time
+
+		variation Variation
+			isDefault
+			relationship: 2b8ada1c-22b1-4b46-b475-2e3cd80ca31e
+			defaultHierarchy: LocalDateTable_d618eb1a-f64c-499a-8e8e-0404aa85e20e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operator Group'
+		dataType: string
+		lineageTag: 9c856f44-5a38-4299-93cb-3788584a5f2d
+		summarizeBy: none
+		sourceColumn: Operator Group
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Spud-TD Check' =
+			VAR CurrentWell = 'Time Info - Last 10 Years'[Well ID]
+			
+			VAR WellData =
+			    FILTER(
+			        ALLSELECTED('Time Info - Last 10 Years'),
+			        'Time Info - Last 10 Years'[Well ID] = CurrentWell
+			    )
+			
+			VAR MinTime =
+			    MINX(
+			        FILTER(WellData, LEFT('Time Info - Last 10 Years'[Time Code], 2) = "2."),
+			        'Time Info - Last 10 Years'[Event Start Time]
+			    )
+			
+			VAR MaxTime =
+			    MAXX(
+			        FILTER(WellData, LEFT('Time Info - Last 10 Years'[Time Code], 2) = "2."),
+			        'Time Info - Last 10 Years'[Event End Time]
+			    )
+			
+			RETURN
+			    IF(
+			        'Time Info - Last 10 Years'[Event Start Time] >= MinTime &&
+			        'Time Info - Last 10 Years'[Event End Time] <= MaxTime,
+			        TRUE,
+			        FALSE
+			    )
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 5118860e-3c3b-4d94-9623-509dfaf7cf5d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start Depth'
+		dataType: double
+		lineageTag: f9fc4f39-2577-4845-91b0-c527bb6e5ba4
+		summarizeBy: sum
+		sourceColumn: Start Depth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'End Depth'
+		dataType: double
+		lineageTag: 0d97e7ca-330c-4792-b507-459319a91aae
+		summarizeBy: sum
+		sourceColumn: End Depth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Activity Status'
+		dataType: string
+		lineageTag: a6bb900b-7ec8-42e8-8b15-38ca114aafba
+		summarizeBy: none
+		sourceColumn: Activity Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Section
+		dataType: string
+		lineageTag: 21c1f126-56b0-4f32-b27b-9ad889289819
+		summarizeBy: none
+		sourceColumn: Section
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bit
+		dataType: string
+		lineageTag: c78a0c7c-f9cd-4b05-8a01-8efca7aadb5a
+		summarizeBy: none
+		sourceColumn: Bit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Casing
+		dataType: string
+		lineageTag: 61932150-4ead-404c-98c3-1277eca9bbe8
+		summarizeBy: none
+		sourceColumn: Casing
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Time Seq Nbr'
+		dataType: int64
+		formatString: 0
+		lineageTag: 885245e6-ddda-49bf-a6a5-f73e86207cb2
+		summarizeBy: none
+		sourceColumn: Time Seq Nbr
+
+		annotation SummarizationSetBy = User
+
+	column 'Time Phase'
+		dataType: string
+		lineageTag: 67974225-50e1-496e-b279-87839109db92
+		summarizeBy: none
+		sourceColumn: Time Phase
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Phase Desc'
+		dataType: string
+		lineageTag: c008550d-1307-4a41-b178-65a6b8d97a4c
+		summarizeBy: none
+		sourceColumn: Phase Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Drill Pipe Sizes'
+		dataType: string
+		lineageTag: 33b261f8-0cd3-43ef-a7df-4af00a73cc52
+		summarizeBy: none
+		sourceColumn: Drill Pipe Sizes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Drill Pipe Conn Types'
+		dataType: string
+		lineageTag: f7eeb6e7-758e-4bc3-a318-654bed1004f5
+		summarizeBy: none
+		sourceColumn: Drill Pipe Conn Types
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Control1'
+		dataType: double
+		isHidden
+		lineageTag: d8181995-4563-43ed-8a92-586689a89f85
+		summarizeBy: sum
+		sourceColumn: Well Control1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Rig Up/Down'
+		dataType: double
+		lineageTag: a2479095-7ffb-4423-821f-80136dc0d9e2
+		summarizeBy: sum
+		sourceColumn: Rig Up/Down
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Drilling
+		dataType: double
+		lineageTag: ecf3b294-9641-46fc-870c-46cfb32dfcd0
+		summarizeBy: sum
+		sourceColumn: Drilling
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Reaming
+		dataType: double
+		lineageTag: 4b705c3f-6438-4d4f-a87f-349b74f6a4b7
+		summarizeBy: sum
+		sourceColumn: Reaming
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Coring
+		dataType: double
+		lineageTag: 5a9f7e8a-f317-41f7-92b3-ec63413e5104
+		summarizeBy: sum
+		sourceColumn: Coring
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Circulate & Condition'
+		dataType: double
+		lineageTag: af42b2d2-8338-408d-b0d9-7c3ac40282f5
+		summarizeBy: sum
+		sourceColumn: Circulate & Condition
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Tripping (Iadc)'
+		dataType: double
+		lineageTag: f4359324-e1bd-48ea-8af9-57d29f5f8cf0
+		summarizeBy: sum
+		sourceColumn: Tripping (Iadc)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Service Rig'
+		dataType: double
+		lineageTag: 46ed04f5-737a-49dc-9500-17d5ca747d3c
+		summarizeBy: sum
+		sourceColumn: Service Rig
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Downtime (Iadc)'
+		dataType: double
+		lineageTag: f3367b00-5225-4c38-8d09-1eba7fc75d38
+		summarizeBy: sum
+		sourceColumn: Downtime (Iadc)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Cut Off Drilling Line'
+		dataType: double
+		lineageTag: b710680f-a8b4-41b2-9bda-caa50b5d7174
+		summarizeBy: sum
+		sourceColumn: Cut Off Drilling Line
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Deviation Survey'
+		dataType: double
+		lineageTag: 8eb0ce8a-50c4-4f0c-aa0f-13b1cf8ae2fb
+		summarizeBy: sum
+		sourceColumn: Deviation Survey
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Logging
+		dataType: double
+		lineageTag: 696093c4-d122-4eba-8b4b-46d866752796
+		summarizeBy: sum
+		sourceColumn: Logging
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Run Casing & Cement'
+		dataType: double
+		lineageTag: 9cc694a4-ff62-4e28-a7a1-6c95e272c560
+		summarizeBy: sum
+		sourceColumn: Run Casing & Cement
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Wait On Cement'
+		dataType: double
+		lineageTag: c3081cf8-6f29-4619-b048-3cab4591d2f4
+		summarizeBy: sum
+		sourceColumn: Wait On Cement
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'N/U Bop (Iadc)'
+		dataType: double
+		lineageTag: 4be99853-bcbf-4963-b299-638d565fc0bd
+		summarizeBy: sum
+		sourceColumn: N/U Bop (Iadc)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Test Bop (Iadc)'
+		dataType: double
+		lineageTag: e5c8db97-9dd2-4f8f-a298-dc5d6165d0c0
+		summarizeBy: sum
+		sourceColumn: Test Bop (Iadc)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Drill Stem Test'
+		dataType: double
+		lineageTag: 3b79da65-6172-4554-9fd2-a8ccf5568dbf
+		summarizeBy: sum
+		sourceColumn: Drill Stem Test
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Plug Back'
+		dataType: double
+		lineageTag: faf4598e-4ddf-47ff-8fe8-8f2bbec6ecd0
+		summarizeBy: sum
+		sourceColumn: Plug Back
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Squeeze Cement'
+		dataType: double
+		lineageTag: 5bbd3a67-0abc-473b-8a13-1aae423a3a40
+		summarizeBy: sum
+		sourceColumn: Squeeze Cement
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Fishing
+		dataType: double
+		lineageTag: 64c63abe-0e53-4acd-b771-295fcdf17764
+		summarizeBy: sum
+		sourceColumn: Fishing
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Directional Work'
+		dataType: double
+		lineageTag: 4509b817-f015-4cc9-a40f-478d2c421abc
+		summarizeBy: sum
+		sourceColumn: Directional Work
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Waiting Time'
+		dataType: double
+		lineageTag: d3dfbdec-edb7-42cc-837d-7b8cef44246b
+		summarizeBy: sum
+		sourceColumn: Waiting Time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Meetings
+		dataType: double
+		lineageTag: cc024c35-c1cf-4117-aa1e-54f0385c0b7b
+		summarizeBy: sum
+		sourceColumn: Meetings
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Completion
+		dataType: double
+		lineageTag: 714bd3f0-6fc1-442a-8aa5-2cd99147e9c0
+		summarizeBy: sum
+		sourceColumn: Completion
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Completion Standby'
+		dataType: double
+		lineageTag: 6f6fec6f-9a89-47ca-93f2-3095003f9623
+		summarizeBy: sum
+		sourceColumn: Completion Standby
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Time Info - Last 10 Years' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"Workspace" = Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    #"Dataflow" = #"Workspace"{[dataflowId=Dataflow_ID]}[Data],
+				    #"Time Info - Last 10 Years_" = #"Dataflow"{[entity="Time Info - Last 10 Years",version=""]}[Data],
+				    #"Proper Case" = Table.TransformColumnNames(#"Time Info - Last 10 Years_", each Text.Proper(_)),
+				    #"Renamed Column names" = Table.TransformColumnNames(#"Proper Case", each Text.Replace(_,"_", " ")),
+				    #"Renamed Columns" = Table.RenameColumns(#"Renamed Column names",{{"Cont Nme", "Contractor Name"}, {"Oper Nme", "Operator Name"}, {"Rig Nbr Nme", "Rig Name"}, {"Time Cde", "Time Code"}, {"Tour Nbr", "Tour Number"}, {"Well Id Nbr", "Well ID"}, {"N D Bop", "ND BOP"}, {"N U Bop", "NU BOP"}, {"R U Casing", "RU Casing"}, {"P U L D", "PULD"}, {"Bha Handle", "BHA Handle"}, {"Test Bop", "Test BOP"}, {"County Nme", "County Name"}}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Renamed Columns",{{"Rpt Date", type date}}),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Changed Type",{{"Custom Drillcode Description", "Time Code Classification"}, {"Country Desc", "Country"}, {"Dp Sizes", "Drill Pipe Sizes"}, {"Dp Conn Types", "Drill Pipe Conn Types"}})
+				in
+				    #"Renamed Columns1"
+
+	annotation PBI_ResultType = Table
+

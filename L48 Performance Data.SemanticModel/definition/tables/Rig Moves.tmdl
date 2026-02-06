@@ -1,0 +1,455 @@
+table 'Rig Moves'
+	lineageTag: bb2cdd48-d2d3-4a5e-ae39-4c9d4bb3c86e
+
+	column District
+		dataType: string
+		lineageTag: 44f64e39-124f-4913-a22a-12e50260cb07
+		summarizeBy: none
+		sourceColumn: District
+
+		annotation SummarizationSetBy = Automatic
+
+	column Operator
+		dataType: string
+		lineageTag: 388dc669-3702-4454-baa4-9ef5736810ba
+		summarizeBy: none
+		sourceColumn: Operator
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Rig Moves","TableItemName":"Operator (ND)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column 'Rig #'
+		dataType: string
+		lineageTag: 1068242c-ae88-4258-a62e-54cd2b6104df
+		summarizeBy: none
+		sourceColumn: Rig #
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Rig Moves","TableItemName":"Rig # (groups)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column 'Rig Type'
+		dataType: string
+		lineageTag: a6e53fa1-0b25-4280-857e-5099ae56e616
+		summarizeBy: none
+		sourceColumn: Rig Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Full Cycle / Mob / Demob'
+		dataType: string
+		lineageTag: 6b876913-64ec-409b-aad2-dd7a672bdc97
+		summarizeBy: none
+		sourceColumn: Full Cycle / Mob / Demob
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Trucking Company'
+		dataType: string
+		lineageTag: 47e04610-4db1-401f-a1da-642a8d82015f
+		summarizeBy: none
+		sourceColumn: Trucking Company
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Move Distance (mi.)'
+		dataType: double
+		lineageTag: 9017271b-cb30-45d1-8fdf-60effc60cbf0
+		summarizeBy: sum
+		sourceColumn: Move Distance (mi.)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '24-hour Trucks/ Cranes?'
+		dataType: string
+		lineageTag: 893c8137-e8ad-4a63-92f7-80fa86c627f7
+		summarizeBy: none
+		sourceColumn: 24-hour Trucks/ Cranes?
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Release Date'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3e2bfa7d-824a-4cc0-a926-86ffb9641ca8
+		summarizeBy: none
+		sourceColumn: Release Date
+
+		variation Variation
+			isDefault
+			relationship: 65790f1c-db52-42cd-967b-0d3c3a16b46c
+			defaultHierarchy: LocalDateTable_6eeda57a-98a3-49b6-8e66-88f671eb79f4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Acceptance Date'
+		dataType: dateTime
+		formatString: m/d/yy
+		lineageTag: b69b4b21-5c89-43c0-aba0-f28afb2e1048
+		summarizeBy: none
+		sourceColumn: Acceptance Date
+
+		variation Variation
+			isDefault
+			relationship: afec7ac3-3f73-45b4-92c2-a1f15f0bff76
+			defaultHierarchy: LocalDateTable_0927ebc1-3e6c-4783-8bd2-ffa737d2bd7a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column 'Spud Date(Actual spud or section spud)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e87fd404-482e-4fa6-9a01-fae3abd2b643
+		summarizeBy: none
+		sourceColumn: Spud Date(Actual spud or section spud)
+
+		variation Variation
+			isDefault
+			relationship: 17c3c281-bafa-432b-a939-17894124f192
+			defaultHierarchy: LocalDateTable_4c0b7d61-888c-44d4-b5ff-b7f73a554cd7.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pre-set Surface?'
+		dataType: string
+		lineageTag: 45d7fbac-f376-4668-aa43-5abdce4b86c0
+		summarizeBy: none
+		sourceColumn: Pre-set Surface?
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Move Days (RR - RA)'
+		dataType: double
+		lineageTag: 65c01d49-cbd3-4711-aef3-86a776674205
+		summarizeBy: sum
+		sourceColumn: Total Move Days (RR - RA)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Move Days(RR-Spud)'
+		dataType: double
+		lineageTag: 7ed0c91f-4872-48df-b385-e65748967d32
+		summarizeBy: sum
+		sourceColumn: Total Move Days(RR-Spud)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Wait on Location (Hours)'
+		dataType: double
+		lineageTag: a946c836-11ee-4d14-bb57-b6ba662d6756
+		summarizeBy: sum
+		sourceColumn: Wait on Location (Hours)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Wait on Weather (Hours)'
+		dataType: double
+		lineageTag: 956e7b45-ef05-41ae-8a70-993ba54ae52a
+		summarizeBy: sum
+		sourceColumn: Wait on Weather (Hours)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Wait on Trucks/ Cranes (Hours)'
+		dataType: double
+		lineageTag: d7a5d390-d919-4a64-901d-07ba52922548
+		summarizeBy: sum
+		sourceColumn: Wait on Trucks/ Cranes (Hours)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Net Move Days'
+		dataType: double
+		lineageTag: 73baa5e5-446c-467d-bbd9-b6fc3d4be0de
+		summarizeBy: sum
+		sourceColumn: Net Move Days
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Code 1.O (Hours)'
+		dataType: double
+		lineageTag: 53751ceb-ec1f-4e71-94c4-c64d97b11f55
+		summarizeBy: sum
+		sourceColumn: Code 1.O (Hours)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Wait on Daylight (Hours)'
+		dataType: int64
+		formatString: 0
+		lineageTag: b1e273a3-cedb-4380-aa21-0c2a6cf43202
+		summarizeBy: sum
+		sourceColumn: Wait on Daylight (Hours)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Code Upgrade?'
+		dataType: string
+		lineageTag: 14b89eef-6fbe-4780-bfa0-81b93b41f4b1
+		summarizeBy: none
+		sourceColumn: Code Upgrade?
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Crew Size'
+		dataType: string
+		lineageTag: c5426344-420e-4cd7-ab23-34c56af84959
+		summarizeBy: none
+		sourceColumn: Crew Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tour Pushers?'
+		dataType: string
+		lineageTag: de1360bd-2a62-45c5-ab60-2d1854b611dd
+		summarizeBy: none
+		sourceColumn: Tour Pushers?
+
+		annotation SummarizationSetBy = Automatic
+
+	column '# Addl. Labor?'
+		dataType: string
+		lineageTag: e24e7b4b-95da-4fbd-b2ea-822f71bdb758
+		summarizeBy: none
+		sourceColumn: # Addl. Labor?
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Paid by Operator?'
+		dataType: string
+		lineageTag: fac31145-ec52-4c53-92a6-5418bd9c59d2
+		summarizeBy: none
+		sourceColumn: Paid by Operator?
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CommentsDelays/Delay ExplanationsLessons Learned'
+		dataType: string
+		lineageTag: c398d037-3cab-4b48-8256-b9bc2b0c77e2
+		summarizeBy: none
+		sourceColumn: CommentsDelays/Delay ExplanationsLessons Learned
+
+		annotation SummarizationSetBy = Automatic
+
+	column Target
+		dataType: double
+		lineageTag: a0f1b0e0-2fa5-45b8-96fa-72f9fb0afe85
+		summarizeBy: sum
+		sourceColumn: Target
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column29
+		dataType: string
+		lineageTag: 118abbd6-f474-4e9c-a751-92efe0130f6e
+		summarizeBy: none
+		sourceColumn: Column29
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column30
+		dataType: string
+		lineageTag: 77e563e5-9720-4d5c-b8a0-6e36ad70528b
+		summarizeBy: none
+		sourceColumn: Column30
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column31
+		dataType: double
+		lineageTag: ef88318b-ea0b-47c0-8fc1-b463a14387e8
+		summarizeBy: sum
+		sourceColumn: Column31
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Date Abb.' = FORMAT('Rig Moves'[Acceptance Date].[Date], "MM/YY")
+		lineageTag: a10180d5-ab8f-4edf-9de6-fa0ae365d9ec
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Abb. Year' = FORMAT('Rig Moves'[Acceptance Date].[Date], "YYYY")
+		lineageTag: fea8b6b2-4039-49cd-8984-54e0dcc69fd4
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Abb. Quarter' = FORMAT('Rig Moves'[Acceptance Date].[Quarter], "Q")
+		lineageTag: 802fc65d-35ea-402d-b8b2-a2dc1c83ed80
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Excluded '
+		dataType: string
+		lineageTag: 78c9468f-d9b4-4a9b-97d2-7b9df68a7936
+		summarizeBy: none
+		sourceColumn: "Excluded "
+
+		annotation SummarizationSetBy = Automatic
+
+	column FormattedDate = FORMAT('Rig Moves'[Acceptance Date].[Date], "MM-DD-YYYY")
+		lineageTag: 86851d91-51ce-42cb-b98a-3efd18a2271b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig # (groups)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Rig Moves'[Rig #]),
+				"(Blank)",
+				'Rig Moves'[Rig #] IN {"X04"},
+				"OP A - Rig A",
+				'Rig Moves'[Rig #] IN {"X05"},
+				"OP A - Rig B",
+				'Rig Moves'[Rig #] IN {"X09"},
+				"OP A - Rig C",
+				'Rig Moves'[Rig #] IN {"X31"},
+				"OP A - Rig D",
+				'Rig Moves'[Rig #] IN {"X48"},
+				"OP A - Rig E",
+				'Rig Moves'[Rig #] IN {"X22"},
+				"OP B - Rig A",
+				'Rig Moves'[Rig #] IN {"X51"},
+				"OP B - Rig B",
+				'Rig Moves'[Rig #] IN {"X15"},
+				"OP B - Rig C",
+				'Rig Moves'[Rig #] IN {"X30"},
+				"OP C - Rig A",
+				'Rig Moves'[Rig #] IN {"X50"},
+				"OP D - Rig A",
+				'Rig Moves'[Rig #] IN {"X47"},
+				"OP D - Rig B",
+				'Rig Moves'[Rig #] IN {"X52"},
+				"OP D - Rig C",
+				'Rig Moves'[Rig #] IN {"X53"},
+				"OP E - Rig A",
+				'Rig Moves'[Rig #] IN {"X16"},
+				"OP F - Rig A",
+				'Rig Moves'[Rig #] IN {"X23"},
+				"OP G - Rig A",
+				'Rig Moves'[Rig #]
+			)
+		lineageTag: 08398e87-6861-4f1b-9290-79381abcf96e
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Rig Moves"
+				          }
+				        },
+				        "Property": "Rig #"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"r","Entity":"Rig Moves"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"OP A - Rig A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X04'"}}]]}}},{"DisplayName":"OP A - Rig B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X05'"}}]]}}},{"DisplayName":"OP A - Rig C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X09'"}}]]}}},{"DisplayName":"OP A - Rig D","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X31'"}}]]}}},{"DisplayName":"OP A - Rig E","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X48'"}}]]}}},{"DisplayName":"OP B - Rig A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X22'"}}]]}}},{"DisplayName":"OP B - Rig B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X51'"}}]]}}},{"DisplayName":"OP B - Rig C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X15'"}}]]}}},{"DisplayName":"OP C - Rig A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X30'"}}]]}}},{"DisplayName":"OP D - Rig A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X50'"}}]]}}},{"DisplayName":"OP D - Rig B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X47'"}}]]}}},{"DisplayName":"OP D - Rig C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X52'"}}]]}}},{"DisplayName":"OP E - Rig A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X53'"}}]]}}},{"DisplayName":"OP F - Rig A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X16'"}}]]}}},{"DisplayName":"OP G - Rig A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Rig #"}}],"Values":[[{"Literal":{"Value":"'X23'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operator (ND)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('Rig Moves'[Operator]),
+				"(Blank)",
+				'Rig Moves'[Operator] IN {"ConocoPhillips"},
+				"COP ND",
+				'Rig Moves'[Operator] IN {"Hess"},
+				"OP A",
+				'Rig Moves'[Operator] IN {"White Rock"},
+				"OP B",
+				'Rig Moves'[Operator] IN {"Kraken"},
+				"OP C",
+				'Rig Moves'[Operator] IN {"Rockport Energy"},
+				"OP D",
+				'Rig Moves'[Operator] IN {"Slawson"},
+				"OP E",
+				'Rig Moves'[Operator] IN {"Oasis"},
+				"OP F",
+				'Rig Moves'[Operator] IN {"Silverhill"},
+				"OP G",
+				'Rig Moves'[Operator] IN {"Hunt Oil"},
+				"OP H",
+				'Rig Moves'[Operator] IN {"EMEP"},
+				"OP I",
+				'Rig Moves'[Operator] IN {"Grayson Mill"},
+				"OP J",
+				'Rig Moves'[Operator] IN {"Iron Oil"},
+				"OP K",
+				'Rig Moves'[Operator] IN {"Continental"},
+				"OP L",
+				'Rig Moves'[Operator] IN {"Prima Exploration"},
+				"OP M",
+				'Rig Moves'[Operator]
+			)
+		lineageTag: 403fb334-9c7d-473f-bb17-abf4064a6319
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "Rig Moves"
+				          }
+				        },
+				        "Property": "Operator"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"r","Entity":"Rig Moves"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"COP ND","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'ConocoPhillips'"}}]]}}},{"DisplayName":"OP A","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Hess'"}}]]}}},{"DisplayName":"OP B","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'White Rock'"}}]]}}},{"DisplayName":"OP C","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Kraken'"}}]]}}},{"DisplayName":"OP D","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Rockport Energy'"}}]]}}},{"DisplayName":"OP E","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Slawson'"}}]]}}},{"DisplayName":"OP F","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Oasis'"}}]]}}},{"DisplayName":"OP G","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Silverhill'"}}]]}}},{"DisplayName":"OP H","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Hunt Oil'"}}]]}}},{"DisplayName":"OP I","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'EMEP'"}}]]}}},{"DisplayName":"OP J","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Grayson Mill'"}}]]}}},{"DisplayName":"OP K","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Iron Oil'"}}]]}}},{"DisplayName":"OP L","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Continental'"}}]]}}},{"DisplayName":"OP M","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"r"}},"Property":"Operator"}}],"Values":[[{"Literal":{"Value":"'Prima Exploration'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Rig Moves' = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(Web.Contents("https://nabors365.sharepoint.com/sites/J2ESupportTeamA-Team-J2ESupportTeam/Shared%20Documents/PowerBI%20Well%20Performance/Weekly%20Rig%20Move%20Tracker%20v6.xlsx"), null, true),
+				    #"Compiled Rig Moves_Sheet" = Source{[Item="Compiled Rig Moves",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Compiled Rig Moves_Sheet", [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"District", type text}, {"Operator", type text}, {"Rig #", type any}, {"Rig Type", type text}, {"Full Cycle / Mob / Demob", type text}, {"Trucking Company", type text}, {"Move Distance (mi.)", type number}, {"24-hour Trucks/ Cranes?", type text}, {"Release Date", type datetime}, {"Acceptance Date", type date}, {"Spud Date#(lf)(Actual spud or section spud)", type datetime}, {"Pre-set Surface?", type text}, {"Total Move Days #(lf)(RR - RA)", type number}, {"Total Move Days#(lf)(RR-Spud)", type number}, {"Wait on Location (Hours)", type number}, {"Wait on Weather (Hours)", type number}, {"Wait on Trucks/ Cranes (Hours)", type number}, {"Net Move Days", type number}, {"Code 1.O (Hours)", type number}, {"Wait on Daylight (Hours)", Int64.Type}, {"Code Upgrade?", type text}, {"Crew Size", type any}, {"Tour Pushers?", type any}, {"# Addl. Labor?", type any}, {"Paid by Operator?", type text}, {"Comments#(lf)Delays/Delay Explanations#(lf)Lessons Learned", type text}, {"Target", type number}, {"Excluded ", type text}, {"Column29", type any}, {"Column30", type text}, {"Column31", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

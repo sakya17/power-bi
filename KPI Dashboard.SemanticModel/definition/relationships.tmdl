@@ -1,0 +1,184 @@
+relationship a6860645-6488-44db-99fa-06a5a8719c0f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Failure Tickets'.'Last Report Date Id0'
+	toColumn: LocalDateTable_3196d981-4579-4190-96ed-e1012405c4d2.Date
+
+relationship e16a18bd-311e-431f-a3eb-301703c72b85
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Casing Data'.'Spud Date'
+	toColumn: LocalDateTable_758d2e68-5e21-4008-8912-1e2b884b57f6.Date
+
+relationship ea015e60-6c17-4d91-9d4d-20b96a519cb4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Casing Data'.'Date Key'
+	toColumn: LocalDateTable_93b284f2-65b2-4420-bcf8-fce557ceebd0.Date
+
+relationship 64563581-4f8c-4891-859e-57463e0483ec
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Casing Data'.'Rpt Date'
+	toColumn: LocalDateTable_63d755d7-b7a3-424e-ba40-0867b052cc3f.Date
+
+relationship 85fa2c04-e417-4310-bc09-0ff1200b7cb9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'myCoE_WorkOrders Dataflow'.'WO Due Date'
+	toColumn: LocalDateTable_94c77c8b-aaed-43f9-8342-7750c0b80f82.Date
+
+relationship 8cf40b78-c4ad-481f-85b8-b383bd2b4343
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Asset Certifications'.'Certification End Date'
+	toColumn: LocalDateTable_b481521c-10ff-47e2-9035-49a98d0006a9.Date
+
+relationship 6e7ab2ae-a6a9-47f2-a7e8-198938a8c10c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.'Event Start Time'
+	toColumn: LocalDateTable_1c602469-04aa-4aee-bce5-f4fb25d9ee02.Date
+
+relationship 6ba50a43-bee6-498a-af72-bb2329f13c98
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Time Info - Last 10 Years'.'Event End Time'
+	toColumn: LocalDateTable_ae5951e1-988a-445b-b935-ed5a617dc585.Date
+
+relationship 2457b927-73d0-4d7e-ba6a-ff2813061247
+	joinOnDateBehavior: datePartOnly
+	fromColumn: KPI.'Rig move start '
+	toColumn: LocalDateTable_75a75c8d-856a-4ff2-80cc-2f04fa30ae8c.Date
+
+relationship e9dbdd9a-38d4-4a05-9573-1c748729531b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: KPI.'Rig accepted'
+	toColumn: LocalDateTable_4a2bcee2-a7ec-4666-9de0-3ebe276340d9.Date
+
+relationship f1a452e5-294e-40f6-916e-c5444f43e9ae
+	joinOnDateBehavior: datePartOnly
+	fromColumn: KPI.'Spud Date'
+	toColumn: LocalDateTable_30856e0b-cf65-41ec-a672-351327d1614d.Date
+
+relationship 4af423f2-8d17-4b1a-87a6-47934868e817
+	joinOnDateBehavior: datePartOnly
+	fromColumn: KPI.'Release Date'
+	toColumn: LocalDateTable_a75439a2-25b1-4250-9815-d83dfd42168c.Date
+
+relationship 8af04401-7e17-90a0-5a42-84d7a8fd2ed0
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'myCoE - SOC Fingerprint'.'Cost Center'
+	toColumn: KPI.COST_CENTER
+
+relationship 70aa339b-e900-389e-75ca-92db9f4bca49
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'Asset Certifications'.'AL Cost Center'
+	toColumn: KPI.COST_CENTER
+
+relationship 7b27114a-f154-8981-3a71-b307f9ec0784
+	toCardinality: many
+	fromColumn: 'myCoE - Ops Data Last 24 Months'.'Cost Center'
+	toColumn: KPI.COST_CENTER
+
+relationship 38e3237c-b0a4-42cf-98ad-7a7cf40a2065
+	fromColumn: 'Operations KPI Data'.Date
+	toColumn: LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513.Date
+
+relationship 445b2d36-0cd4-1e17-3556-283a919ed6ba
+	securityFilteringBehavior: none
+	toCardinality: many
+	fromColumn: 'Operations KPI Data'.'Cost Center'
+	toColumn: KPI.COST_CENTER
+
+relationship 5f91519f-72a8-4466-8266-323dc7053521
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'myCoE Training Compliance'.COURSE_EXPIRATION_DATE
+	toColumn: LocalDateTable_e729b3cb-b566-41d2-a527-09fe6abde2d0.Date
+
+relationship e4268bab-8032-49bb-8627-ca72e28584f6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'myCoE Training Compliance'.'Adjusted Hire Date'
+	toColumn: LocalDateTable_95d8144b-38fa-4b4c-b262-af3e5e31cc08.Date
+
+relationship 22d1feff-53e5-1364-2ba8-fffebc05baad
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'myCoE Training Compliance'.COST_CENTER
+	toColumn: KPI.COST_CENTER
+
+relationship b92ba21a-27b6-3101-986c-9653ebfd0c59
+	isActive: false
+	toCardinality: many
+	fromColumn: 'Time Info - Last 10 Years'.'Rpt Date'
+	toColumn: 'Failure Tickets'.'Failed Date Time Id0'
+
+relationship 4a908d4f-4269-f3c9-25cc-90784cc92e25
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'myCoE_WorkOrders Dataflow'.'Cost Center'
+	toColumn: KPI.COST_CENTER
+
+relationship 5e056750-05a1-c8a3-da3f-f1e01ad5b0bc
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'Failure Tickets'.'Cost Center'
+	toColumn: KPI.COST_CENTER
+
+relationship 00054c08-f8fc-5b67-b244-315382916896
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'Time Info - Last 10 Years'.'Rig Nbr Nme'
+	toColumn: KPI.'Rig Nbr Name'
+
+relationship c4886fbd-2029-81d5-c609-389be6675333
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'myCoE - Incident KPI''s Dataflow'.'Cost Center'
+	toColumn: KPI.COST_CENTER
+
+relationship 27105952-a3ee-486b-a0db-6feb818298c3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: DateTable.Date
+	toColumn: LocalDateTable_59e66202-6c46-42e2-966e-30d539cff642.Date
+
+relationship e7cdb60f-ce43-1fa7-e2fc-201c0f3b9386
+	securityFilteringBehavior: none
+	fromColumn: 'Operations KPI Data'.Date
+	toColumn: DateTable.Date
+
+relationship 06692bca-e1f4-cb17-aa16-817d62c33236
+	fromColumn: KPI.'KPI Occurance Date'
+	toColumn: DateTable.Date
+
+relationship 6a1d3a1d-7cd7-6520-27ee-7d02542fdfaf
+	fromColumn: 'Time Info - Last 10 Years'.'Rpt Date'
+	toColumn: DateTable.Date
+
+relationship f7a1e543-7382-2a3e-366a-ddee50a8b5f3
+	fromColumn: 'myCoE - SOC Fingerprint'.Date
+	toColumn: DateTable.Date
+
+relationship d44a7692-216a-c247-5371-3c94c34f6620
+	fromColumn: 'myCoE - Incident KPI''s Dataflow'.'Date Id'
+	toColumn: DateTable.Date
+
+relationship e39ad67f-454e-82ed-326c-33769627f7fb
+	isActive: false
+	fromColumn: 'myCoE_WorkOrders Dataflow'.'WO Created Date'
+	toColumn: DateTable.Date
+
+relationship 6d67d7b6-add5-8747-5424-89ff5c3f3f2b
+	fromColumn: 'Asset Certifications'.'Certification Start Date'
+	toColumn: DateTable.Date
+
+relationship 41e539e4-5b84-8b45-9db2-90a03540185d
+	fromColumn: 'Failure Tickets'.'Failed Date Time Id0'
+	toColumn: DateTable.Date
+
+relationship e0f9dd40-df5c-7856-11bc-1579a12c7b4a
+	fromColumn: 'myCoE Training Compliance'.LAST_COURSE_COMPLETED_DATE
+	toColumn: DateTable.Date
+
+relationship 560046ca-5d46-41b1-a52b-e1301c737725
+	fromColumn: 'myCoE - Ops Data Last 24 Months'.'Date Key'
+	toColumn: DateTable.Date
+
+relationship ebcd52e4-fd82-46f0-959b-3a86e5541b9f
+	fromColumn: 'myCoE - Engine Hours'.LATEST_TAKEN_DATE_ID
+	toColumn: DateTable.Date
+

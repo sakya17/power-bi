@@ -1,0 +1,261 @@
+table 'Casing Data'
+	lineageTag: 1337aaff-6171-4b06-80b8-c25b94578af5
+
+	column 'Customer Key'
+		dataType: double
+		lineageTag: c868cabf-847a-4d9b-83c0-1fcc034e99a2
+		summarizeBy: count
+		sourceColumn: Customer Key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Customer Name'
+		dataType: string
+		lineageTag: 49a3b4fc-6307-41fb-8870-30508d1e3dbe
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'District Key'
+		dataType: double
+		lineageTag: 5f7648e1-78d2-401f-aae7-eeec35c4c5cb
+		summarizeBy: count
+		sourceColumn: District Key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'District Desc'
+		dataType: string
+		lineageTag: f3909748-c17a-4f02-9024-9970fe843591
+		summarizeBy: none
+		sourceColumn: District Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rig Nbr Nme'
+		dataType: string
+		lineageTag: 8c3a3dde-3271-411c-b4a3-6c7fe9a5d370
+		summarizeBy: none
+		sourceColumn: Rig Nbr Nme
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Id Nbr'
+		dataType: string
+		lineageTag: 5bcaa169-097e-4fa0-bfbf-65b3416ea171
+		summarizeBy: none
+		sourceColumn: Well Id Nbr
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Name'
+		dataType: string
+		lineageTag: 691199f3-95aa-4af4-b98a-3b3d8da903f9
+		summarizeBy: none
+		sourceColumn: Well Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Id Nbr0'
+		dataType: string
+		lineageTag: 18168103-a40a-49ad-8dff-957173a4eeeb
+		summarizeBy: none
+		sourceColumn: Well Id Nbr0
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Spud Date'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5e422716-83f7-4d20-b52e-32d83a03529e
+		summarizeBy: none
+		sourceColumn: Spud Date
+
+		variation Variation
+			isDefault
+			relationship: e16a18bd-311e-431f-a3eb-301703c72b85
+			defaultHierarchy: LocalDateTable_758d2e68-5e21-4008-8912-1e2b884b57f6.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Key'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5c924831-e449-49d5-a5f0-94b3b70f8afe
+		summarizeBy: none
+		sourceColumn: Date Key
+
+		variation Variation
+			isDefault
+			relationship: ea015e60-6c17-4d91-9d4d-20b96a519cb4
+			defaultHierarchy: LocalDateTable_93b284f2-65b2-4420-bcf8-fce557ceebd0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well DD Provider Key'
+		dataType: double
+		lineageTag: ad333551-245d-4168-afe6-d69908464221
+		summarizeBy: count
+		sourceColumn: Well DD Provider Key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Provider Name'
+		dataType: string
+		lineageTag: b576c266-1476-458b-8850-88731debefc9
+		summarizeBy: none
+		sourceColumn: Provider Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Event Size Key'
+		dataType: double
+		lineageTag: 13982005-0e96-44dd-9f6c-ed5bd9fbdc5d
+		summarizeBy: count
+		sourceColumn: Event Size Key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Event Size'
+		dataType: string
+		lineageTag: b15a23fb-6bdc-4d47-bcab-af6b557079bd
+		summarizeBy: none
+		sourceColumn: Event Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Casing Connection Time(Mins)'
+		dataType: double
+		lineageTag: 03028e70-4fdd-4b6d-8d32-ffdf1f3d539c
+		summarizeBy: sum
+		sourceColumn: Casing Connection Time(Mins)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number of Casing Connections'
+		dataType: double
+		lineageTag: 059df2ca-efb3-450f-aaaa-c750eeeb984c
+		summarizeBy: sum
+		sourceColumn: Number of Casing Connections
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Number of Joints'
+		dataType: double
+		lineageTag: 08e89aa9-c59b-4860-a2e6-68778f44a7f4
+		summarizeBy: sum
+		sourceColumn: Number of Joints
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Time Run Casing Event'
+		dataType: double
+		lineageTag: ba1fae61-beba-470f-bfb3-24ba0bfb6b4d
+		summarizeBy: sum
+		sourceColumn: Total Time Run Casing Event
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'End Hole Depth'
+		dataType: double
+		lineageTag: 0198f0e0-5665-4166-a482-60f9a7d09d2b
+		summarizeBy: sum
+		sourceColumn: End Hole Depth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Tour Number'
+		dataType: double
+		lineageTag: a840ca73-67bf-4268-96f0-871887741d48
+		summarizeBy: sum
+		sourceColumn: Tour Number
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Employee Number'
+		dataType: double
+		lineageTag: f416712d-b8d1-4926-948f-a2bd225ec170
+		summarizeBy: sum
+		sourceColumn: Employee Number
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Driller
+		dataType: string
+		lineageTag: 07ea08ea-afcc-4284-a3ab-036027a942e3
+		summarizeBy: none
+		sourceColumn: Driller
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rpt Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 504cd945-8bc9-4c2b-bef6-f0cf7ed726b0
+		summarizeBy: none
+		sourceColumn: Rpt Date
+
+		variation Variation
+			isDefault
+			relationship: 64563581-4f8c-4891-859e-57463e0483ec
+			defaultHierarchy: LocalDateTable_63d755d7-b7a3-424e-ba40-0867b052cc3f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 9bc7d197-57bc-41d8-8569-3c75a7af15f7
+		summarizeBy: none
+		sourceColumn: Month Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Well Job Key'
+		dataType: double
+		lineageTag: f2fbfe08-35c2-460a-8113-dcaab3a714b9
+		summarizeBy: count
+		sourceColumn: Well Job Key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Casing Data' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"ba43fc82-2bf9-46ec-98f4-eb6f86e436bd" = Workspaces{[workspaceId="ba43fc82-2bf9-46ec-98f4-eb6f86e436bd"]}[Data],
+				    #"91d6ab8b-ca20-416a-8de6-33003a866c08" = #"ba43fc82-2bf9-46ec-98f4-eb6f86e436bd"{[dataflowId="91d6ab8b-ca20-416a-8de6-33003a866c08"]}[Data],
+				    #"Casing Data_" = #"91d6ab8b-ca20-416a-8de6-33003a866c08"{[entity="Casing Data",version=""]}[Data]
+				in
+				    #"Casing Data_"
+
+	annotation PBI_ResultType = Table
+

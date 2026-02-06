@@ -1,0 +1,82 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.61\",\"type\":2}},\"activeSectionIndex\":1,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "filters": "[]",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "XTO",
+      "displayOption": 1,
+      "filters": "[{\"name\":\"a5a40f79e190a7c04c78\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Operator\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Operator\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'X T O ENERGY INC'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{}}]",
+      "height": 720.00,
+      "name": "94dfc0f426076ced020e",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"6d2521bc01f922f68086\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10.22636484687084,\"y\":0,\"z\":0,\"width\":768.6817576564581,\"height\":398.8282290279627,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Measure Table.Average Casing Running Speed(Jts/Hr)\"}],\"Category\":[{\"queryRef\":\"Base Casing Info.Well Name\",\"active\":true}],\"Series\":[{\"queryRef\":\"Base Casing Info.Well Section\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measure Table\",\"Type\":0},{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Casing Running Speed(Jts/Hr)\"},\"Name\":\"Measure Table.Average Casing Running Speed(Jts/Hr)\",\"NativeReferenceName\":\"Average Casing Running Speed(Jts/Hr)\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Well Name\"},\"Name\":\"Base Casing Info.Well Name\",\"NativeReferenceName\":\"Well Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Well Section\"},\"Name\":\"Base Casing Info.Well Section\",\"NativeReferenceName\":\"Well Section\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Casing Running Speed(Jts/Hr)\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[{\"name\":\"84c1af5888f66b3e9e2e\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Well Section\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Well Section\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'N/A'\"}}]]}}}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{\"general\":[{\"properties\":{\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"isHiddenInViewMode\":false},{\"name\":\"31182cdee4f898abdff4\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Rpt Date\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Between\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Rpt Date\"}},\"LowerBound\":{\"DateSpan\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"Now\":{}},\"Amount\":1,\"TimeUnit\":0}},\"Amount\":-1,\"TimeUnit\":2}},\"TimeUnit\":0}},\"UpperBound\":{\"DateSpan\":{\"Expression\":{\"Now\":{}},\"TimeUnit\":0}}}}}]},\"type\":\"RelativeDate\",\"howCreated\":1}]",
+          "height": 398.83,
+          "width": 768.68,
+          "x": 10.23,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[{\"name\":\"26c1a2c3dd97b52308a7\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Rpt Date\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Between\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Rpt Date\"}},\"LowerBound\":{\"DateSpan\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"Now\":{}},\"Amount\":1,\"TimeUnit\":0}},\"Amount\":-1,\"TimeUnit\":2}},\"TimeUnit\":0}},\"UpperBound\":{\"DateSpan\":{\"Expression\":{\"Now\":{}},\"TimeUnit\":0}}}}}]},\"type\":\"RelativeDate\",\"howCreated\":1}]",
+      "height": 720.00,
+      "name": "dbf33d8bf95549452925",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"34518c5a721244e7a92e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":619.5472703062584,\"y\":22.157123834886818,\"z\":1,\"width\":608.468708388815,\"height\":326.3914780292943,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Base Casing Info.Rig\"},{\"queryRef\":\"Base Casing Info.Well Name\"},{\"queryRef\":\"Sum(Base Casing Info.Casing Size)\"},{\"queryRef\":\"Sum(Base Casing Info.Total Time Run Casing Event)\"},{\"queryRef\":\"Base Casing Info.Rpt Date\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Rig\"},\"Name\":\"Base Casing Info.Rig\",\"NativeReferenceName\":\"Rig\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Total Time Run Casing Event\"},\"Name\":\"Sum(Base Casing Info.Total Time Run Casing Event)\",\"NativeReferenceName\":\"Total Time Run Casing Event\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Casing Size\"},\"Name\":\"Sum(Base Casing Info.Casing Size)\",\"NativeReferenceName\":\"Casing Size\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Well Name\"},\"Name\":\"Base Casing Info.Well Name\",\"NativeReferenceName\":\"Well Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Rpt Date\"},\"Name\":\"Base Casing Info.Rpt Date\",\"NativeReferenceName\":\"Rpt Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Rpt Date\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"total\":[{\"properties\":{\"totals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"81.55205724471251D\"}}}},\"selector\":{\"metadata\":\"Sum(Base Casing Info.Total Time Run Casing Event)\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"217.29555165372312D\"}}}},\"selector\":{\"metadata\":\"Base Casing Info.Well Name\"}}]}}}",
+          "filters": "[{\"name\":\"8e3bd6c302b963c73ba3\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Rig\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Rig\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'X49'\"}}],[{\"Literal\":{\"Value\":\"'X50'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false},{\"name\":\"24d7e1dcc9f0216923ca\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Casing Size\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Casing Size\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"null\"}}],[{\"Literal\":{\"Value\":\"0D\"}}]]}}}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{\"general\":[{\"properties\":{\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"isHiddenInViewMode\":false},{\"name\":\"363c38575dda493e0796\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Total Time Run Casing Event\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Total Time Run Casing Event\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"null\"}}]]}}}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{\"general\":[{\"properties\":{\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"isHiddenInViewMode\":false}]",
+          "height": 326.39,
+          "width": 608.47,
+          "x": 619.55,
+          "y": 22.16,
+          "z": 1.00
+        },
+        {
+          "config": "{\"name\":\"4c9f5f77224f36fac032\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10.22636484687084,\"y\":0,\"z\":0,\"width\":575.2330226364847,\"height\":507.9094540612517,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Base Casing Info.Rig\",\"active\":true}],\"Y\":[{\"queryRef\":\"Measure Table.Average Casing Running Speed(Jts/Hr)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measure Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Rig\"},\"Name\":\"Base Casing Info.Rig\",\"NativeReferenceName\":\"Rig\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Casing Running Speed(Jts/Hr)\"},\"Name\":\"Measure Table.Average Casing Running Speed(Jts/Hr)\",\"NativeReferenceName\":\"Average Casing Running Speed(Jts/Hr)\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Average Casing Running Speed(Jts/Hr)\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}]}}}",
+          "filters": "[{\"name\":\"2018659bb491b3df4bf4\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Base Casing Info\"}},\"Property\":\"Rig\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"b\",\"Entity\":\"Base Casing Info\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Rig\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'X49'\"}}],[{\"Literal\":{\"Value\":\"'X50'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":0,\"objects\":{},\"isHiddenInViewMode\":false}]",
+          "height": 507.91,
+          "width": 575.23,
+          "x": 10.23,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"990960ac2f6606ccfd78\",\"layouts\":[{\"id\":0,\"position\":{\"x\":409.90679094540616,\"y\":559.8934753661784,\"z\":2,\"width\":275.2596537949401,\"height\":160.21304926764316,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]",
+          "height": 160.21,
+          "width": 275.26,
+          "x": 409.91,
+          "y": 559.89,
+          "z": 2.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

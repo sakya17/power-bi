@@ -1,0 +1,50 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["QD Downtime Detail Report Last 24 Months (Release Date)","QD myCoE - Ops Data Last 24 Months","CC Dim","QD OPS Dim","CC Key Lookup","Rig Moves","Rig Move - Walk","Workspace_ID","myCoE_Ops_n_CostCenter_Hierarchy_ID","myCoE_Ops_Data_24_Months_Dataflow_ID","myCoE_Downtime_Dataflow_ID","myCoE_Date_Hierarchy_Dataflow_ID","Time Info - Last 10 Years","Well Info","TimeInfo_Last_10_Years_Dataflow_ID","Time Info - Last 10 Years (2)"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.128.1380.0 (24.04)
+
+ref table DateTableTemplate_259008bc-adbd-41ff-9ae2-54250a828127
+ref table 'QD Downtime Detail Report Last 24 Months (Release Date)'
+ref table 'QD myCoE - Ops Data Last 24 Months'
+ref table 'CC Dim'
+ref table 'QD OPS Dim'
+ref table 'CC Key Lookup'
+ref table LocalDateTable_b4283f07-26c8-4f68-804d-a4a4e1346c07
+ref table 'Rig Moves'
+ref table LocalDateTable_6eeda57a-98a3-49b6-8e66-88f671eb79f4
+ref table LocalDateTable_4c0b7d61-888c-44d4-b5ff-b7f73a554cd7
+ref table 'Rig Move - Walk'
+ref table LocalDateTable_5d50b2f8-7079-4d67-b2d4-1569a37137a3
+ref table LocalDateTable_b4f7d8c7-3063-41c1-9c61-278e0ae8afa8
+ref table LocalDateTable_7f2ab2ad-8570-43e9-b7d2-6ac13ff340bd
+ref table LocalDateTable_92f2a7b5-1d18-47ef-977f-b5e6eacdb3b0
+ref table LocalDateTable_c6f89d00-8482-4e7a-85aa-006289680481
+ref table LocalDateTable_5dd1b88f-2b12-4ab3-8cf2-89033bbaadff
+ref table LocalDateTable_429f69bd-6521-4793-a02e-aff9599c35d4
+ref table LocalDateTable_66c79447-a959-4df8-954e-b3cc67cdba1f
+ref table LocalDateTable_592c3db8-fc37-4b0a-adb3-ff9930abddf4
+ref table 'Time Info - Last 10 Years'
+ref table 'Well Info'
+ref table LocalDateTable_d2b884aa-0a07-4bb0-a809-462a6b79c737
+ref table LocalDateTable_cdd09ed8-9f0c-4638-be07-cc3df4842797
+ref table LocalDateTable_d901dbd3-a001-457a-a8e0-cd2a6f02403d
+ref table LocalDateTable_8348181c-eb9a-4bf9-9726-fe7828b8a4ab
+ref table LocalDateTable_0927ebc1-3e6c-4783-8bd2-ffa737d2bd7a
+ref table 'Time Info - Last 10 Years (2)'
+ref table LocalDateTable_39284d59-3c75-4e4f-a005-408e75de749e
+ref table LocalDateTable_13925026-aaf8-4751-94f8-588aedffef43
+ref table LocalDateTable_042f0557-1aa3-4923-967d-73d817178858
+ref table LocalDateTable_1e216542-c134-4356-8bf8-932a363b8f14
+ref table LocalDateTable_524c28c2-2e02-42fe-8341-12d1c4f46270
+
+ref cultureInfo en-US
+

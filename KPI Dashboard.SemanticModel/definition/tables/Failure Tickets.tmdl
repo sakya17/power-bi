@@ -1,0 +1,396 @@
+table 'Failure Tickets'
+	lineageTag: 5235c464-d410-459b-9740-2d2a3dc82f95
+
+	column 'Asset Failure Key'
+		dataType: double
+		lineageTag: 9ee5e31b-0cd1-40e3-aa2d-0cd26552a67b
+		summarizeBy: count
+		sourceColumn: Asset Failure Key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Ops Hx Key'
+		dataType: double
+		isHidden
+		lineageTag: dbeade36-d5ff-466c-bcf2-bf9e103401d5
+		summarizeBy: count
+		sourceColumn: Ops Hx Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Cost Center Key'
+		dataType: double
+		isHidden
+		lineageTag: f937935b-7843-47d7-9b33-ae1ae9a21ac1
+		summarizeBy: count
+		sourceColumn: Cost Center Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Asset Key'
+		dataType: double
+		lineageTag: 8aff0f5e-f45a-4a0c-9f9b-7029a0db0fee
+		summarizeBy: count
+		sourceColumn: Asset Key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Failed Date Time Id'
+		dataType: double
+		lineageTag: 68e39b45-6322-469f-a440-43361ff6a187
+		summarizeBy: count
+		sourceColumn: Failed Date Time Id
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Failed Date Time Id0'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 0155316d-8b5a-4b3d-a6e8-318b81977e3c
+		summarizeBy: none
+		sourceColumn: Failed Date Time Id0
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Failure Category'
+		dataType: string
+		lineageTag: 095b0cb6-0ab2-434f-b501-18ba243fb56e
+		summarizeBy: none
+		sourceColumn: Failure Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Failed Components'
+		dataType: string
+		lineageTag: 394a09f2-e2f4-4dbf-bee5-57d110eb2302
+		summarizeBy: none
+		sourceColumn: Failed Components
+
+		annotation SummarizationSetBy = Automatic
+
+	column Downtime
+		dataType: double
+		lineageTag: a8548e2c-d709-4573-86d1-9c350deacc7a
+		summarizeBy: sum
+		sourceColumn: Downtime
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Outside Temp At Fail From F'
+		dataType: double
+		lineageTag: 561ebf89-fa23-466a-886f-29fbf99ca402
+		summarizeBy: sum
+		sourceColumn: Outside Temp At Fail From F
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Outside Temp At Fail To F'
+		dataType: double
+		lineageTag: 550aa2ee-324b-46a7-8648-88af18d63e0e
+		summarizeBy: sum
+		sourceColumn: Outside Temp At Fail To F
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Outside Temp At Fail From C'
+		dataType: double
+		lineageTag: e6d9ea5c-88aa-4e8b-b610-d447c6c607c3
+		summarizeBy: sum
+		sourceColumn: Outside Temp At Fail From C
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Outside Temp At Fail To C'
+		dataType: double
+		lineageTag: 8d7ef913-6c00-4e7f-b890-bcc09105db46
+		summarizeBy: sum
+		sourceColumn: Outside Temp At Fail To C
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Rig Oper Description'
+		dataType: string
+		lineageTag: 8bdc8fa3-0c9f-4bff-b3c7-9c994a829523
+		summarizeBy: none
+		sourceColumn: Rig Oper Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Created By Emp Key'
+		dataType: double
+		isHidden
+		lineageTag: a345e6bf-3a13-479a-ac1f-b00ad10b3118
+		summarizeBy: count
+		sourceColumn: Created By Emp Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Full Name'
+		dataType: string
+		lineageTag: 9020f720-34c3-48f5-a1a8-f46e1e209e93
+		summarizeBy: none
+		sourceColumn: Full Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hrs Oper On Duty'
+		dataType: double
+		lineageTag: 50cbe706-9f56-48ff-a8f7-da70ef0faec9
+		summarizeBy: sum
+		sourceColumn: Hrs Oper On Duty
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Src Assetid'
+		dataType: string
+		lineageTag: 947d3a1b-89f7-49b7-82d4-670e33821c76
+		summarizeBy: none
+		sourceColumn: Src Assetid
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 596eaa23-42db-4ccc-979c-2c49c66958e1
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Src Category Code'
+		dataType: string
+		lineageTag: 3fa5c4af-85e1-4345-b275-cd9127689655
+		summarizeBy: none
+		sourceColumn: Src Category Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 31804bbb-3b8f-452f-8633-8b6d592652ca
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Equip Type Key'
+		dataType: double
+		isHidden
+		lineageTag: 06a76a85-36f7-4c42-96b0-5c8db6b2dd52
+		summarizeBy: count
+		sourceColumn: Equip Type Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Equipment Type'
+		dataType: string
+		lineageTag: 4dd93b5d-daf0-446f-aa0a-aba2737e74c9
+		summarizeBy: none
+		sourceColumn: Equipment Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Make Id'
+		dataType: double
+		lineageTag: 7c2dd7ba-bc79-4c60-aa59-b5d24b8bcdfb
+		summarizeBy: count
+		sourceColumn: Make Id
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Make
+		dataType: string
+		lineageTag: 2903eb89-5836-413a-bc06-6568a4106c09
+		summarizeBy: none
+		sourceColumn: Make
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Model Id'
+		dataType: double
+		lineageTag: 800e59c5-2e61-47a6-afae-2e496d3d3689
+		summarizeBy: count
+		sourceColumn: Model Id
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Model
+		dataType: string
+		lineageTag: 52f504b4-e6e8-4cc4-9e71-a89f53880dbb
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Last Reported Job'
+		dataType: string
+		lineageTag: 88afef7d-ec5b-4802-8e15-ed22a8ab8232
+		summarizeBy: none
+		sourceColumn: Last Reported Job
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Last Report Date Id'
+		dataType: double
+		lineageTag: 72795fac-6478-4569-a336-d9b50196d429
+		summarizeBy: count
+		sourceColumn: Last Report Date Id
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Last Report Date Id0'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e6742e90-3803-482c-94e6-e8ece6716bb9
+		summarizeBy: none
+		sourceColumn: Last Report Date Id0
+
+		variation Variation
+			isDefault
+			relationship: a6860645-6488-44db-99fa-06a5a8719c0f
+			defaultHierarchy: LocalDateTable_3196d981-4579-4190-96ed-e1012405c4d2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description0
+		dataType: string
+		lineageTag: de17c312-dc46-4c3a-90ae-08a5ffff7e96
+		summarizeBy: none
+		sourceColumn: Description0
+
+		annotation SummarizationSetBy = Automatic
+
+	column Comments
+		dataType: string
+		lineageTag: 34f85891-217c-4af0-ba16-fa9b77b71b39
+		summarizeBy: none
+		sourceColumn: Comments
+
+		annotation SummarizationSetBy = Automatic
+
+	column Level1
+		dataType: string
+		lineageTag: a6ee7c48-9cd2-4e13-9125-803e01b72779
+		summarizeBy: none
+		sourceColumn: Level1
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Division Uid'
+		dataType: string
+		lineageTag: 08234370-1496-40b3-b85a-6848a3d9fbe8
+		summarizeBy: none
+		sourceColumn: Division Uid
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Division Desc'
+		dataType: string
+		lineageTag: 2d8c5290-a3a1-4a28-9068-1dd069f4c545
+		summarizeBy: none
+		sourceColumn: Division Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Uid'
+		dataType: string
+		lineageTag: 27f3affe-e14b-4bb6-bd5b-12400ff6fbf2
+		summarizeBy: none
+		sourceColumn: Region Uid
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Desc'
+		dataType: string
+		lineageTag: 19202393-f31a-48f7-826c-01f97f66132e
+		summarizeBy: none
+		sourceColumn: Region Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'District Uid'
+		dataType: string
+		lineageTag: d6bdeccb-bbc4-4411-a380-4cfead5fd576
+		summarizeBy: none
+		sourceColumn: District Uid
+
+		annotation SummarizationSetBy = Automatic
+
+	column Level5
+		dataType: string
+		lineageTag: 02409024-68f4-4de4-8ab1-39deb12ebaa5
+		summarizeBy: none
+		sourceColumn: Level5
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center'
+		dataType: string
+		lineageTag: 3d66a631-87c6-480e-8d14-3c5d11866f8b
+		summarizeBy: none
+		sourceColumn: Cost Center
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: f4fa36b0-c189-4479-801e-2efe736b9968
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Failure Tickets' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"ba43fc82-2bf9-46ec-98f4-eb6f86e436bd" = Workspaces{[workspaceId="ba43fc82-2bf9-46ec-98f4-eb6f86e436bd"]}[Data],
+				    #"a5721ff7-c8b1-47af-ba6b-b653dacefcd2" = #"ba43fc82-2bf9-46ec-98f4-eb6f86e436bd"{[dataflowId="a5721ff7-c8b1-47af-ba6b-b653dacefcd2"]}[Data],
+				    #"Failure Tickets_" = #"a5721ff7-c8b1-47af-ba6b-b653dacefcd2"{[entity="Failure Tickets",version=""]}[Data]
+				in
+				    #"Failure Tickets_"
+
+	annotation PBI_ResultType = Table
+

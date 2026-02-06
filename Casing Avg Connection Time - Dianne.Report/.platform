@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Casing Avg Connection Time - Dianne"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c0903b37-e411-9291-4827-01494f99e02b"
+  }
+}

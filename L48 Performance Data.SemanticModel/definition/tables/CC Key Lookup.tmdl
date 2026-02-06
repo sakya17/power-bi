@@ -1,0 +1,67 @@
+table 'CC Key Lookup'
+	lineageTag: 599de6a2-76e5-431f-a7d0-bdfa67b66ac7
+
+	column COST_CENTER_KEY
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a3639b6-817a-45b1-af50-1554c5e261c5
+		summarizeBy: sum
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Center Name'
+		dataType: string
+		lineageTag: a0f19ef9-00c8-4a29-9f72-c057f8b746f7
+		summarizeBy: none
+		sourceColumn: Cost Center Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ops KPI Tier'
+		dataType: int64
+		formatString: 0
+		lineageTag: d5ab0d32-0c7f-405d-954c-def2be1de1b6
+		summarizeBy: sum
+		sourceColumn: Ops KPI Tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column19
+		dataType: string
+		lineageTag: 2053c2ae-28cf-4902-a67f-489a9261e330
+		summarizeBy: none
+		sourceColumn: Column19
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column20
+		dataType: string
+		lineageTag: 36e0a1ec-5ed3-41cc-86d4-d21a86268644
+		summarizeBy: none
+		sourceColumn: Column20
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column21
+		dataType: string
+		lineageTag: e89c44f8-04d4-4d6f-9bbd-aab0c77a046e
+		summarizeBy: none
+		sourceColumn: Column21
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'CC Key Lookup' = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(Web.Contents("https://nabors365.sharepoint.com/sites/J2ESupportTeamA-Team-J2ESupportTeam/Shared%20Documents/PowerBI%20Well%20Performance/Cost%20Center%20Lookup.xlsx"), null, true),
+				    #"CC Key Lookup_Sheet" = Source{[Item="CC Key Lookup",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(#"CC Key Lookup_Sheet", [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"COST_CENTER_KEY", Int64.Type}, {"Cost Center Name", type text}, {"DISTRICT_DESC", type text}, {"Cost Center and Area", type text}, {"Superintendent", type text}, {"Rig Type", type text}, {"Area", type text}, {"BU", type text}, {"# of Lines", Int64.Type}, {"MPD", type text}, {"DP Size", type number}, {"DP Connection", type text}, {"# of Lines (Default", Int64.Type}, {"MPD (Default)", type text}, {"DP Size (Default)", type number}, {"DP Connection (Default)", type text}, {"Ops KPI Lookup", type text}, {"Ops KPI Tier", Int64.Type}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"DISTRICT_DESC", "Cost Center and Area", "Superintendent", "Rig Type", "Area", "BU", "# of Lines", "MPD", "DP Size", "DP Connection", "# of Lines (Default", "MPD (Default)", "DP Size (Default)", "DP Connection (Default)", "Ops KPI Lookup"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

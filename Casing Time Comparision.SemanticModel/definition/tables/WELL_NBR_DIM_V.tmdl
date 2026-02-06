@@ -1,0 +1,610 @@
+table WELL_NBR_DIM_V
+	lineageTag: beb4d9fa-02ea-4b4d-aad9-3a8403204740
+
+	column WELL_JOB_KEY
+		dataType: double
+		lineageTag: 7acae0a9-86c6-4aca-9982-a58af3e999cf
+		summarizeBy: sum
+		sourceColumn: WELL_JOB_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_ID_NBR
+		dataType: string
+		lineageTag: 61ebb73f-6173-4886-93a4-1fc995f35ae0
+		summarizeBy: none
+		sourceColumn: WELL_ID_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER_KEY
+		dataType: double
+		lineageTag: 97a20576-e518-46c6-9abb-64989e7d4b70
+		summarizeBy: sum
+		sourceColumn: CUSTOMER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CONTRACTOR_KEY
+		dataType: double
+		lineageTag: b1a4bb07-4840-4c4b-8226-267570315277
+		summarizeBy: sum
+		sourceColumn: CONTRACTOR_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column LOCATION_KEY
+		dataType: double
+		lineageTag: e97f9105-72f1-4021-9b80-0724bb501eae
+		summarizeBy: sum
+		sourceColumn: LOCATION_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_API_NBR
+		dataType: string
+		lineageTag: b1af5e7e-5dda-4f0b-8965-243800fde661
+		summarizeBy: none
+		sourceColumn: WELL_API_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_NAME
+		dataType: string
+		lineageTag: c32c8daa-208b-483e-968c-1a9d9853b9b4
+		summarizeBy: none
+		sourceColumn: WELL_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_NBR
+		dataType: string
+		lineageTag: 894e4558-e43b-4b7e-b625-75612f3bb078
+		summarizeBy: none
+		sourceColumn: WELL_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column LEASE_NBR
+		dataType: string
+		lineageTag: b9d497a4-2f51-484d-85c4-7496f2539687
+		summarizeBy: none
+		sourceColumn: LEASE_NBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPER_NME
+		dataType: string
+		lineageTag: fc51978d-7f17-490d-9224-3f1c896deb8e
+		summarizeBy: none
+		sourceColumn: OPER_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column CONT_NME
+		dataType: string
+		lineageTag: 7eb33db5-39a9-480f-81dd-3a4fb3e40080
+		summarizeBy: none
+		sourceColumn: CONT_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column RIG_NBR_NME
+		dataType: string
+		lineageTag: faec5760-c56b-4084-9732-e8810f71a9d8
+		summarizeBy: none
+		sourceColumn: RIG_NBR_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column FIELD_NME
+		dataType: string
+		lineageTag: 4fea9106-ef12-4ce8-8121-fcecf352ce41
+		summarizeBy: none
+		sourceColumn: FIELD_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column COUNTY_NME
+		dataType: string
+		lineageTag: 2abd6700-49e1-4c72-bd78-899267fe73c1
+		summarizeBy: none
+		sourceColumn: COUNTY_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column STATE_NME
+		dataType: string
+		lineageTag: 81dba979-b58e-4f8c-b906-de86827af0a1
+		summarizeBy: none
+		sourceColumn: STATE_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column TD_ON_DATE_KEY
+		dataType: double
+		lineageTag: 6855ea4c-1c2d-4327-9d7c-3febb9b6406d
+		summarizeBy: sum
+		sourceColumn: TD_ON_DATE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TD_OFF_DATE_KEY
+		dataType: double
+		lineageTag: 777e40ae-d703-4cf9-992b-7a9f54da3cf1
+		summarizeBy: sum
+		sourceColumn: TD_OFF_DATE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TOP_DRIVE
+		dataType: string
+		lineageTag: e99c4a6e-4ec2-4b22-95a8-c331e645d62f
+		summarizeBy: none
+		sourceColumn: TOP_DRIVE
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOP_DRIVE_SNBR
+		dataType: string
+		lineageTag: 29723c11-174d-4a8d-870c-aa9180529aa4
+		summarizeBy: none
+		sourceColumn: TOP_DRIVE_SNBR
+
+		annotation SummarizationSetBy = Automatic
+
+	column CONT_TYPE
+		dataType: string
+		lineageTag: 21e7b680-bb07-480d-86b8-9ec314425281
+		summarizeBy: none
+		sourceColumn: CONT_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column EST_DAYS
+		dataType: double
+		lineageTag: 4b1ceef5-b6e9-453a-8543-20428ace7504
+		summarizeBy: sum
+		sourceColumn: EST_DAYS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PROJ_DPTH
+		dataType: double
+		lineageTag: 83d0b018-7d3f-4df5-8769-0287a6538559
+		summarizeBy: sum
+		sourceColumn: PROJ_DPTH
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ACCEPTANCE_DATE_KEY
+		dataType: double
+		lineageTag: 16fb1524-f478-4a1f-8d85-0b0d48bfcd1c
+		summarizeBy: sum
+		sourceColumn: ACCEPTANCE_DATE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SPUD_DATE_KEY
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 0af55617-c90b-42b3-b143-9e40f6855184
+		summarizeBy: none
+		sourceColumn: SPUD_DATE_KEY
+
+		variation Variation
+			isDefault
+			relationship: af716e31-ebf2-4716-bf38-62a28b8ff3b8
+			defaultHierarchy: LocalDateTable_997324e7-7e27-490c-ab68-68e59cfae1e2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ON_COMP_DATE_KEY
+		dataType: double
+		lineageTag: 489e6659-0b69-4fb7-917b-6ba52c2e0443
+		summarizeBy: sum
+		sourceColumn: ON_COMP_DATE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RELEASE_DATE_KEY
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: de2e0679-fdf8-4fc4-b933-e94efa445538
+		summarizeBy: none
+		sourceColumn: RELEASE_DATE_KEY
+
+		variation Variation
+			isDefault
+			relationship: 5e743604-aa76-48b4-93f6-68fbb8d73dca
+			defaultHierarchy: LocalDateTable_dacd7061-cd70-4695-8da6-d6d3ba9fc1b3.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PREV_JOB
+		dataType: string
+		lineageTag: 68a8cddb-9c63-44b7-aa81-604c7446cf21
+		summarizeBy: none
+		sourceColumn: PREV_JOB
+
+		annotation SummarizationSetBy = Automatic
+
+	column PREV_REL_DATE_KEY
+		dataType: double
+		lineageTag: e18e4772-33d1-41e1-95e2-9612a4ef941d
+		summarizeBy: sum
+		sourceColumn: PREV_REL_DATE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column EST_DIST
+		dataType: double
+		lineageTag: 95a9455f-57e4-4cf2-8dec-825884377340
+		summarizeBy: sum
+		sourceColumn: EST_DIST
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_TYPE
+		dataType: string
+		lineageTag: 3c87f463-37d5-471c-95f2-dafd151c4e73
+		summarizeBy: none
+		sourceColumn: WELL_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column RESULT
+		dataType: string
+		lineageTag: 4704cdea-4da7-4d2e-9931-8250de8a10a5
+		summarizeBy: none
+		sourceColumn: RESULT
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUST_AFE
+		dataType: string
+		lineageTag: e328027f-c807-48c2-a7df-2aa6d622fd38
+		summarizeBy: none
+		sourceColumn: CUST_AFE
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIR_LAT
+		dataType: string
+		lineageTag: 3bf1f8a8-7cf6-4949-b553-5a1c888bb9dd
+		summarizeBy: none
+		sourceColumn: DIR_LAT
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIR_LONG
+		dataType: string
+		lineageTag: 1708a1ac-8250-4799-bd07-7bef29abda1e
+		summarizeBy: none
+		sourceColumn: DIR_LONG
+
+		annotation SummarizationSetBy = Automatic
+
+	column LEGAL_DESC
+		dataType: string
+		lineageTag: d6dbdc8a-6612-48f7-991c-565df933de01
+		summarizeBy: none
+		sourceColumn: LEGAL_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column SECTION
+		dataType: string
+		lineageTag: ebf54976-fec2-45cd-88ea-bd1a5f28a31b
+		summarizeBy: none
+		sourceColumn: SECTION
+
+		annotation SummarizationSetBy = Automatic
+
+	column LEGAL_SUB_DIVN
+		dataType: string
+		lineageTag: 300aaa13-19f7-49ed-b9e7-8cfdd9f4b24d
+		summarizeBy: none
+		sourceColumn: LEGAL_SUB_DIVN
+
+		annotation SummarizationSetBy = Automatic
+
+	column UNIT_TYPE
+		dataType: string
+		lineageTag: 03e8c690-3993-422f-a839-00c1f68a7fea
+		summarizeBy: none
+		sourceColumn: UNIT_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOUR1_CREW
+		dataType: double
+		lineageTag: 56e8223c-5054-4a17-8989-c0d907dc5925
+		summarizeBy: sum
+		sourceColumn: TOUR1_CREW
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TOUR2_CREW
+		dataType: double
+		lineageTag: 5daa8d1a-49e6-4d91-9cfc-8f5ed13b385f
+		summarizeBy: sum
+		sourceColumn: TOUR2_CREW
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TOUR3_CREW
+		dataType: double
+		lineageTag: 4b48369f-1648-414a-bc7d-de0dde3f2ac5
+		summarizeBy: sum
+		sourceColumn: TOUR3_CREW
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CRW_CUTOFF_DAY
+		dataType: string
+		lineageTag: f24bc161-626b-42e1-879e-55cfce6f3c5d
+		summarizeBy: none
+		sourceColumn: CRW_CUTOFF_DAY
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_MODE
+		dataType: double
+		lineageTag: 30de2000-9546-4c43-a2b3-ffc50ffd58d8
+		summarizeBy: sum
+		sourceColumn: WELL_MODE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RIG_TYPE
+		dataType: string
+		lineageTag: 642616f7-be69-4b98-a2dc-581e2625f0fd
+		summarizeBy: none
+		sourceColumn: RIG_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column WATER_DPTH
+		dataType: double
+		lineageTag: 75a6f8bd-b6fb-4aea-8d97-2b8967d0a20b
+		summarizeBy: sum
+		sourceColumn: WATER_DPTH
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SUPER_NME
+		dataType: string
+		lineageTag: 98e42806-43fc-48d1-b5d1-c0da5a1cfc1e
+		summarizeBy: none
+		sourceColumn: SUPER_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPER_AFE
+		dataType: string
+		lineageTag: 9ecef8c2-2d5b-48ee-9a0b-f1d8f7441e1f
+		summarizeBy: none
+		sourceColumn: OPER_AFE
+
+		annotation SummarizationSetBy = Automatic
+
+	column CLASS_TYPE
+		dataType: string
+		lineageTag: 458a2743-1f2a-4617-8f8d-228035ce9a51
+		summarizeBy: none
+		sourceColumn: CLASS_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column BLOCK_NME
+		dataType: string
+		lineageTag: cdeb3caf-61d7-47a0-a59c-0a62d0784daf
+		summarizeBy: none
+		sourceColumn: BLOCK_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	column TYP_IN_FLD
+		dataType: string
+		lineageTag: 9a8cf1a9-fc8c-48f5-9516-0f7b6f5833a8
+		summarizeBy: none
+		sourceColumn: TYP_IN_FLD
+
+		annotation SummarizationSetBy = Automatic
+
+	column SRC_LOCATION_ID
+		dataType: double
+		lineageTag: 5e51b163-6514-4efa-9223-bb3e8601e5a0
+		summarizeBy: count
+		sourceColumn: SRC_LOCATION_ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_CANRIG_SW_VERSION
+		dataType: string
+		lineageTag: ddcfa0d2-e421-45c6-abbd-e6700d609df3
+		summarizeBy: none
+		sourceColumn: WELL_CANRIG_SW_VERSION
+
+		annotation SummarizationSetBy = Automatic
+
+	column WELL_CANRIG_SW_NUMBER
+		dataType: double
+		lineageTag: 38733247-c9ba-46c1-8ffa-d8359a707d48
+		summarizeBy: sum
+		sourceColumn: WELL_CANRIG_SW_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CREATION_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3d6cc1af-f146-442d-88d6-9697391e6f5a
+		summarizeBy: none
+		sourceColumn: CREATION_DATE
+
+		variation Variation
+			isDefault
+			relationship: 88e013b4-8d64-4e3d-85fb-0091c9ce3d3d
+			defaultHierarchy: LocalDateTable_314f8fe3-67c9-40ff-b694-3326ab0eb6df.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column LAST_UPDATE_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d9756311-6ba7-4217-bb9c-8e6d24575193
+		summarizeBy: none
+		sourceColumn: LAST_UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 8c318ea7-85a8-42a1-8838-e5159efd723c
+			defaultHierarchy: LocalDateTable_b143d5f7-e2b7-4183-b831-4b0bab9307cd.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column CREATED_BY
+		dataType: string
+		lineageTag: 995a925d-c24e-45bb-af2e-f21c3835ef78
+		summarizeBy: none
+		sourceColumn: CREATED_BY
+
+		annotation SummarizationSetBy = Automatic
+
+	column LAST_UPDATED_BY
+		dataType: string
+		lineageTag: 25b3b67e-06ff-4d1b-ba73-2636a3b73d5c
+		summarizeBy: none
+		sourceColumn: LAST_UPDATED_BY
+
+		annotation SummarizationSetBy = Automatic
+
+	column RPT_DATE_OFFSET
+		dataType: double
+		lineageTag: e63b8ae9-2220-4207-8454-d5300679b0da
+		summarizeBy: sum
+		sourceColumn: RPT_DATE_OFFSET
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_ACTIVE_FLAG
+		dataType: double
+		lineageTag: ac51bf06-54b7-4af2-a118-fa44ccfe458e
+		summarizeBy: sum
+		sourceColumn: WELL_ACTIVE_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column UNIT_TYPE_KEY
+		dataType: double
+		lineageTag: fae3af5d-424d-4dd9-8ff9-c56183809b7c
+		summarizeBy: sum
+		sourceColumn: UNIT_TYPE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COST_CENTER_KEY
+		dataType: double
+		lineageTag: 327aff79-64ea-4c06-8faa-792bde9f11f6
+		summarizeBy: sum
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_KEY
+		dataType: double
+		lineageTag: cdbb7de4-77ed-40ea-9ed5-bd94967d8789
+		summarizeBy: sum
+		sourceColumn: WELL_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RC_WELL_ID
+		dataType: double
+		lineageTag: 1f2da293-bd10-4f46-912c-f23b6d6da9e1
+		summarizeBy: count
+		sourceColumn: RC_WELL_ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WELL_DIV_NME
+		dataType: string
+		lineageTag: f9bef402-0a5c-4af1-89d9-76c31873868a
+		summarizeBy: none
+		sourceColumn: WELL_DIV_NME
+
+		annotation SummarizationSetBy = Automatic
+
+	partition WELL_NBR_DIM_V = m
+		mode: import
+		source =
+				let
+				    Source = Oracle.Database("MWBIP", [HierarchicalNavigation=true]),
+				    MWPBIRPT = Source{[Schema="MWPBIRPT"]}[Data],
+				    WELL_NBR_DIM_V1 = MWPBIRPT{[Name="WELL_NBR_DIM_V"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(WELL_NBR_DIM_V1,{{"SPUD_DATE_KEY", type text}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Changed Type",{{"SPUD_DATE_KEY", type date}, {"RELEASE_DATE_KEY", type text}}),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Changed Type1",{{"RELEASE_DATE_KEY", type date}})
+				in
+				    #"Changed Type2"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

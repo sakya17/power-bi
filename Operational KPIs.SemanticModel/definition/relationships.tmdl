@@ -1,0 +1,5 @@
+relationship 6bbb291f-e7ed-4aab-a330-f411ee2bffc2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Operations KPI Data'.Date
+	toColumn: LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513.Date
+

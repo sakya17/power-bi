@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "PaginatedReport",
+    "displayName": "Daily Report - Rigs with Well Control Time Code (23.A) on Tour Sheet"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7f6aab05-ecc1-8d29-45ce-6f4899ccd429"
+  }
+}

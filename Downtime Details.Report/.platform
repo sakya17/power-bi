@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Downtime Details"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b16026a8-f560-8a8a-4e0b-556d365f7ce9"
+  }
+}

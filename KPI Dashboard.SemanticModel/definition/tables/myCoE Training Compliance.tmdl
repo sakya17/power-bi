@@ -1,0 +1,557 @@
+table 'myCoE Training Compliance'
+	lineageTag: e99b1456-ffea-41f7-adc5-bc74e3efd6c2
+
+	column REGION_UID
+		dataType: string
+		lineageTag: 8752a2ba-e037-404b-b6e0-1bfb873ed428
+		summarizeBy: none
+		sourceColumn: REGION_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_DESC
+		dataType: string
+		lineageTag: d427608e-43d3-443c-8a4e-604993936172
+		summarizeBy: none
+		sourceColumn: REGION_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column LAST_COURSE_COMPLETED_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7350867d-1f1d-4915-a138-e048c5eda6b4
+		summarizeBy: none
+		sourceColumn: LAST_COURSE_COMPLETED_DATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIVISION_UID
+		dataType: string
+		lineageTag: 51c95718-8c40-4d30-9d62-e743e5d6d066
+		summarizeBy: none
+		sourceColumn: DIVISION_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIVISION_DESC
+		dataType: string
+		lineageTag: 7198c3ce-dcb7-4e52-ab33-8499247a088b
+		summarizeBy: none
+		sourceColumn: DIVISION_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMPLOYEE_NUMBER
+		dataType: string
+		lineageTag: e2e9cdeb-ca87-4be7-b0e4-6ea4ad819bed
+		summarizeBy: none
+		sourceColumn: EMPLOYEE_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMPLOYEE_NAME
+		dataType: string
+		lineageTag: 07146527-d914-4386-9f2d-4a2346f9b138
+		summarizeBy: none
+		sourceColumn: EMPLOYEE_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column COURSE_REQUIRED_KEY
+		dataType: double
+		isHidden
+		lineageTag: 50d5b739-3e2e-4055-9832-30e0457d1e2f
+		summarizeBy: sum
+		sourceColumn: COURSE_REQUIRED_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COURSE_EXPIRATION_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 9e8be688-8695-43cd-8e24-871212310194
+		summarizeBy: none
+		sourceColumn: COURSE_EXPIRATION_DATE
+
+		variation Variation
+			isDefault
+			relationship: 5f91519f-72a8-4466-8266-323dc7053521
+			defaultHierarchy: LocalDateTable_e729b3cb-b566-41d2-a527-09fe6abde2d0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER
+		dataType: string
+		lineageTag: 58f0cc62-948d-4632-a820-aa31b81d11e4
+		summarizeBy: none
+		sourceColumn: COST_CENTER
+
+		annotation SummarizationSetBy = Automatic
+
+	column BU
+		dataType: string
+		lineageTag: 57348151-c412-4638-acac-2be1493a1814
+		summarizeBy: none
+		sourceColumn: BU
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRICT_UID
+		dataType: string
+		lineageTag: 972dc550-bbae-476e-8643-6163dd43f06b
+		summarizeBy: none
+		sourceColumn: DISTRICT_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRICT_DESC
+		dataType: string
+		lineageTag: 8df2b794-097c-41f7-b764-5dc875dbb0b4
+		summarizeBy: none
+		sourceColumn: DISTRICT_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column COURSE_NAME
+		dataType: string
+		lineageTag: 4e6012a8-fc45-478b-af30-98b097fea468
+		summarizeBy: none
+		sourceColumn: COURSE_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"myCoE Training Compliance","TableItemName":"COURSE_NAME (groups)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column COURSE_TYPE_DESC
+		dataType: string
+		lineageTag: c68b860d-9c85-4fb6-879f-9eee6cc4816d
+		summarizeBy: none
+		sourceColumn: COURSE_TYPE_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Adjusted Hire Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: c9e3f4d1-a8c7-44b1-a864-03e94ffffc28
+		summarizeBy: none
+		sourceColumn: Adjusted Hire Date
+
+		variation Variation
+			isDefault
+			relationship: e4268bab-8032-49bb-8627-ca72e28584f6
+			defaultHierarchy: LocalDateTable_95d8144b-38fa-4b4c-b262-af3e5e31cc08.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column JOB
+		dataType: string
+		lineageTag: fd228c8c-37da-4337-8466-ca18824250b8
+		summarizeBy: none
+		sourceColumn: JOB
+
+		annotation SummarizationSetBy = Automatic
+
+	column OPS_HX_KEY
+		dataType: double
+		isHidden
+		lineageTag: f233f8bd-25c7-4448-93ee-328f5358a05c
+		summarizeBy: sum
+		sourceColumn: OPS_HX_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COST_CENTER_KEY
+		dataType: double
+		isHidden
+		lineageTag: 4cbef2b2-aed7-461e-864b-eb9f2a40b718
+		summarizeBy: sum
+		sourceColumn: COST_CENTER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CERTIFIEDCOUNT
+		dataType: int64
+		lineageTag: 009504dd-afc1-475f-9e89-e419c49398c4
+		summarizeBy: sum
+		sourceColumn: CERTIFIEDCOUNT
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NOTCERTIFIED
+		dataType: int64
+		lineageTag: 8739a7ec-89dd-4931-9bc9-6674682cadb6
+		summarizeBy: sum
+		sourceColumn: NOTCERTIFIED
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'COURSE_NAME (groups)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('myCoE Training Compliance'[COURSE_NAME]),
+				"(Blank)",
+				'myCoE Training Compliance'[COURSE_NAME] IN {"CAMS Complete  - Assistant Driller",
+					"CAMS Complete - Administrative Assistant I",
+					"CAMS Complete - CDS - HMI for Driller",
+					"CAMS Complete - Crane Operator I (GOM)",
+					"CAMS Complete - Crane Rigger I",
+					"CAMS Complete - CW-WR Technician I",
+					"CAMS Complete - CW-WR Technician II",
+					"CAMS Complete - CW-WR Technician III",
+					"CAMS Complete - CW-WR Technician IV",
+					"CAMS Complete - Deck Supervisor I (GOM)",
+					"CAMS Complete - Derrickhand I",
+					"CAMS Complete - Driller I",
+					"CAMS Complete - Electrician",
+					"CAMS Complete - Engines for Technician I",
+					"CAMS Complete - Engines for Technician II",
+					"CAMS Complete - Equipment Technician Supervisor (GOM)",
+					"CAMS Complete - Field Coordinator - Rig Clerk I",
+					"CAMS Complete - Floorhand I",
+					"CAMS Complete - HVAC Technician I",
+					"CAMS Complete - HVAC Technician II",
+					"CAMS Complete - HVAC Technician III",
+					"CAMS Complete - Hydraulic Technician I (GOM)",
+					"CAMS Complete - IRCS Technician I",
+					"CAMS Complete - IRCS Technician II",
+					"CAMS Complete - IRCS Technician III",
+					"CAMS Complete - IRCS Technician IV",
+					"CAMS Complete - Lead Tubular Services Technician",
+					"CAMS Complete - Managed Pressure Drilling",
+					"CAMS Complete - Manufacturing Electrical II",
+					"CAMS Complete - Manufacturing Mechanical I",
+					"CAMS Complete - Manufacturing Mechanical II",
+					"CAMS Complete - Mechanic I (GOM)",
+					"CAMS Complete - Motorhand I",
+					"CAMS Complete - MPD Technician Level III",
+					"CAMS Complete - Mud Pumps for Technician I",
+					"CAMS Complete - Mud Pumps for Technician II",
+					"CAMS Complete - Mud Pumps for Technician III",
+					"CAMS Complete - Mud Pumps for Technician IV",
+					"CAMS Complete - Pickup Laydown Unit",
+					"CAMS Complete - Remote Choke",
+					"CAMS Complete - REVit for Rig User",
+					"CAMS Complete - Rig Manager I",
+					"CAMS Complete - Rig Move Electrical Technician I (US)",
+					"CAMS Complete - RigCLOUD",
+					"CAMS Complete - ROCKit for Rig User",
+					"CAMS Complete - Roustabout I",
+					"CAMS Complete - SmartCRUISE",
+					"CAMS Complete - SmartDRILL",
+					"CAMS Complete - SmartNAV + SmartSLIDE",
+					"CAMS Complete - SmartPLAN",
+					"CAMS Complete - Technician III Mechanical (GOM)",
+					"CAMS Complete - Top Drive Technician I (C-Model)",
+					"CAMS Complete - Top Drive Technician II (C-Model)",
+					"CAMS Complete - Top Drive Technician II (T-Model)",
+					"CAMS Complete - Top Drive Technician III (C-Model)",
+					"CAMS Complete - Top Drive Technician III (T-Model)",
+					"CAMS Complete - Top Drive Technician IV",
+					"CAMS Complete - Tubular Services Technician I",
+					"CAMS Complete - Tubular Services Technician II",
+					"CAMS Complete - Tubular Services Technician III"},
+				"CAMS Complete",
+				'myCoE Training Compliance'[COURSE_NAME] IN {"CAMS Ready - Administrative Assistant I",
+					"CAMS Ready - CDS - HMI for Driller",
+					"CAMS Ready - Crane Operator I (GOM)",
+					"CAMS Ready - CW-WR Technician I",
+					"CAMS Ready - CW-WR Technician II",
+					"CAMS Ready - CW-WR Technician III",
+					"CAMS Ready - CW-WR Technician IV",
+					"CAMS Ready - Deck Supervisor I (GOM)",
+					"CAMS Ready - Derrickhand I",
+					"CAMS Ready - Driller I",
+					"CAMS Ready - Electrician",
+					"CAMS Ready - Electrician I (GOM)",
+					"CAMS Ready - Engines for Technician I",
+					"CAMS Ready - Engines for Technician II",
+					"CAMS Ready - Equipment Technician Supervisor (GOM)",
+					"CAMS Ready - Floorhand I",
+					"CAMS Ready - HVAC Technician I",
+					"CAMS Ready - HVAC Technician II",
+					"CAMS Ready - HVAC Technician III",
+					"CAMS Ready - Hydraulic Technician I (GOM)",
+					"CAMS Ready - IRCS Technician I",
+					"CAMS Ready - IRCS Technician II",
+					"CAMS Ready - IRCS Technician III",
+					"CAMS Ready - IRCS Technician IV",
+					"CAMS Ready - Lead Tubular Services Technician",
+					"CAMS Ready - Managed Pressure Drilling",
+					"CAMS Ready - Manufacturing Electrical I",
+					"CAMS Ready - Manufacturing Electrical II",
+					"CAMS Ready - Manufacturing Mechanical I",
+					"CAMS Ready - Mechanic I (GOM)",
+					"CAMS Ready - Motorhand I",
+					"CAMS Ready - MPD Technician Level III",
+					"CAMS Ready - Mud Pumps for Technician I",
+					"CAMS Ready - Mud Pumps for Technician II",
+					"CAMS Ready - Mud Pumps for Technician III",
+					"CAMS Ready - Mud Pumps for Technician IV",
+					"CAMS Ready - Pickup Laydown Unit",
+					"CAMS Ready - Remote Choke",
+					"CAMS Ready - REVit for Rig User",
+					"CAMS Ready - Rig Manager I",
+					"CAMS Ready - Rig Move Electrical Technician I (US)",
+					"CAMS Ready - RigCLOUD",
+					"CAMS Ready - ROCKit for Rig User",
+					"CAMS Ready - Roustabout I",
+					"CAMS Ready - SmartCRUISE",
+					"CAMS Ready - SmartDRILL",
+					"CAMS Ready - SmartROS v4-X",
+					"CAMS Ready - Toolpusher I",
+					"CAMS Ready - Top Drive Technician I (C-Model)",
+					"CAMS Ready - Top Drive Technician I (S-Model)",
+					"CAMS Ready - Top Drive Technician I (T-Model)",
+					"CAMS Ready - Top Drive Technician II (C-Model)",
+					"CAMS Ready - Top Drive Technician II (S-Model)",
+					"CAMS Ready - Top Drive Technician II (T-Model)",
+					"CAMS Ready - Top Drive Technician III (C-Model)",
+					"CAMS Ready - Top Drive Technician III (S-Model)",
+					"CAMS Ready - Top Drive Technician III (T-Model)",
+					"CAMS Ready - Top Drive Technician IV",
+					"CAMS Ready - Tubular Services Technician I",
+					"CAMS Ready - Tubular Services Technician II",
+					"CAMS Ready - Tubular Services Technician III"},
+				"CAMS Ready",
+				'myCoE Training Compliance'[COURSE_NAME] IN {"ACCESS TO MEDICAL AND EXPOSURE RECORDS",
+					"ACCIDENT PREVENTION SIGNS AND TAGS",
+					"ANNUAL SAFETY AWARENESS TRAINING (ASAT)",
+					"BASIC FIREFIGHTING",
+					"BENEFITS 2023",
+					"BLOODBORNE PATHOGENS",
+					"BOSIET",
+					"CAN-TOP DRIVE SYSTEM OPERATIONS & SERVICE",
+					"CAN-WRENCH OPERATIONS & SYSTEMS",
+					"CODE OF BUSINESS CONDUCT",
+					"CONFINED SPACE ENTRY",
+					"CONFINED SPACE ENTRY AND RESCUE",
+					"CRANE OPERATOR",
+					"CRANE RIGGER",
+					"DEFENSIVE DRIVING",
+					"DRIVER SAFETY",
+					"DROPPED OBJECTS PREVENTION",
+					"DRUG, ALCOHOL AND CONTRABAND",
+					"ELECTRICAL MAINTENANCE FOR A TOP DRIVE",
+					"ELECTRICAL SAFETY",
+					"EMERGENCY RESPONSE",
+					"ENERGY ISOLATION AND ELECTRICAL SAFETY",
+					"ENGINE ENVIRONMENTAL IMPACT & MAINTENANCE",
+					"ERGONOMICS",
+					"FALL PROTECTION-2 Year ILT",
+					"FALL PROTECTION-3 Year ILT",
+					"FALL PROTECTION-SPL",
+					"FATIGUE MANAGEMENT",
+					"FIRE PROTECTION & PREVENTION AWARENESS",
+					"FIRE SAFETY AND PREVENTION",
+					"FIRST AID / CPR",
+					"HAND SAFETY",
+					"HARASSMENT PREVENTION TRAINING FOR EMPLOYEES",
+					"HARASSMENT PREVENTION TRAINING FOR SUPERVISORS",
+					"HAZARD COMMUNICATION AND GHS",
+					"HAZARD IDENTIFICATION AND RISK ASSESSMENT",
+					"HAZARDOUS AREAS COMPEX COMPETENCE",
+					"HAZARDOUSMATERIALS (HAZMAT)-TRANSPORTATION",
+					"HEARING CONSERVATION",
+					"HOW-TO VIDEO: MPD CHOKE POSITION DEMO AND SETTING HIGH LIMITS",
+					"HOW-TO VIDEO: MPD CHOKE PRESSURE DEMO MODE",
+					"HOW-TO VIDEO: MPD CONNECTION MODE AND CHOKE PLUGGING",
+					"HOW-TO VIDEO: TOGGLE MPD ONLINE",
+					"HSE RIG PASS",
+					"HUMAN RIGHTS TRAINING AND ENGAGEMENT",
+					"HYDRAULIC WRENCH TRAINING",
+					"HYDROGEN SULFIDE (H2S) SAFETY AWARENESS",
+					"HYDROGEN SULFIDE (H2S) TRAINING",
+					"HYDROGEN SULFIDE (H2S) TRAINING - 2 YEAR",
+					"INCIDENT ANALYSIS",
+					"INCOTERMS",
+					"INTRO TO RIGCLOUD INSTRUMENTATION",
+					"INTRO TO SMARTROS 4.0",
+					"J2E-ENTERPRISE QUALITY DOCUMENTS (EQD)",
+					"J2E-SITUATIONAL LEADERSHIP",
+					"JOB SAFETY ANALYSIS (JSA)",
+					"JOB SAFETY ANALYSIS (JSA)-ILT",
+					"JOURNEY TO EXCELLENCE",
+					"KAZ-DEFENSIVE DRIVING",
+					"KICK INDICATORS",
+					"KUW-GAS TESTING",
+					"KUW-HSE MS PROCEDURES & HSE PLAN",
+					"KUW-INCIDENT REPORTING INVESTIGATION & ROOT CAUSE ANALYSIS",
+					"KUW-OCCUPATIONAL HEALTH & ENVIRONMENTAL AWARENESS",
+					"KUW-OPERATIONAL PROCEDURES & SAFE OPERATING PRACTICES",
+					"KUW-RIG HSE INSPECTION",
+					"LADDERS AND STAIRWAYS",
+					"LIFEBOAT COXSWAIN",
+					"LOADER/FORKLIFT OPERATION",
+					"MANUAL HANDLING",
+					"MARINE TRASH & DEBRIS AWARENESS",
+					"MECHANICAL MAINTENANCE OF A TOP DRIVE",
+					"MEX-ANALISIS DE SEGURIDAD EN EL TRABAJO (GBS)",
+					"MEX-ANEXO SSPA",
+					"MEX-AOOA",
+					"MEX-ARP DE LA INSTALACION (RDP)",
+					"MEX-ATLAS DE LA INSTALACION (RDP)",
+					"MEX-AUDITORIAS EFECTIVAS",
+					"MEX-CERTIFICACION DE SOLDADOR",
+					"MEX-CERTIFICACION OPERADOR DE GRUA",
+					"MEX-CI AV (CONTRA INCENDIO AVANZADO) (FIRE)",
+					"MEX-CLASIFICACION Y MANEJO DE LOS RESIDUOS PELIGROSOS (AMB 2)",
+					"MEX-CLASIFICACION Y USO DE LOS EQUIPOS DE PROTECCION RESPIRATORIA (H2S)",
+					"MEX-DISPOSITIVOS DE DETECCION Y PRIMEROS AUXILIOS (BFA)",
+					"MEX-EQUIPO DE RESPIRACION AUTONOMO (H2S)",
+					"MEX-H2S DE MEXICO (H2S)",
+					"MEX-HLO",
+					"MEX-HOJAS DE DATOS (AMB 2)",
+					"MEX-IDENTIFICAION DE AREAS DE RIESGOS EN EL TRABAJO (RDP)",
+					"MEX-LGEEPA (AMB 1)",
+					"MEX-LGPGIRYR (AMB 1)",
+					"MEX-LIBRETA DE MAR",
+					"MEX-M. OP. ELECTRICAS (GBS)",
+					"MEX-MANEJO A LA DEFENSIVA",
+					"MEX-MANEJO DE EXTINTORES (FIRE)",
+					"MEX-MANEJO Y ALMACENAMIENTO DE MATERIALES PELIGROSOS (AMB 2)",
+					"MEX-MANTENIMIENTO CUIDADO Y ALMACENAMIENTO DE HERRAMIENTA Y EQUIPOS DE TRABAJO (MCAHET)",
+					"MEX-METODOLOGIA DE ANALISIS CAUSA RAIZ",
+					"MEX-O. BOTES SALVAVIDAS",
+					"MEX-P AUX (GENERALIDADES DE PRIMEROS AUXILIOS) (BFA)",
+					"MEX-P. AMB (AMB 1-CONCEPTOS BASICOS SOBRE PRTECCION AMBIENTAL)",
+					"MEX-P. SSPA (RDP)",
+					"MEX-PCA DE LA INSTALACION (AMB 2)",
+					"MEX-PRE (RDP)",
+					"MEX-PRIMEROS AUXILIOS AVANZADO (BFA)",
+					"MEX-PROCEDIMIENTOS CRITICOS DE PEMEX",
+					"MEX-R.F.S. H.M.A.T. (RFDSS)",
+					"MEX-R.S.H. P.M.O.S. (RFDSS)",
+					"MEX-RIESGOS ATMOSFERICOS (H2S)",
+					"MEX-RIESGOS EN ESPACIOS CONFINADOS (VDG)",
+					"MEX-RIG PASS DE MEXICO",
+					"MEX-SPPTR PERFORACION",
+					"MEX-SSPA (GBS)",
+					"MEX-STCW O SIMILAR",
+					"MEX-TEORIA DE LA COMBUSTION (FIRE)",
+					"MEX-UCMAR DFEPP (UCMAR)",
+					"MEX-USO Y MANEJO DE EQUIPOS DE IZAJE API RP 2D",
+					"MEX-VERICADOR DE GAS (VDG)",
+					"MEX-WELL CONTROL INTRODUCTORIO",
+					"MEX-WELL CONTROL SUPERVISORIO",
+					"MOTORHAND TRAINING",
+					"NDS - DROPPED OBJECTS PREVENTION",
+					"NDS - EMERGENCY RESPONSE",
+					"NDS - MANUAL HANDLING",
+					"NDS-ENERGY ISOLATION AND ELECTRICAL SAFETY",
+					"NDS-HAND SAFETY",
+					"NDS-INTRO TO MPD",
+					"NDS-MPD INTRO TO SAFE VISION",
+					"NDS-PERSONAL PROTECTIVE EQUIPMENT",
+					"NDS-POWERED INDUSTRIAL VEHICLE",
+					"NDS-WALKING WORKING SURFACES",
+					"NDS-WORKING IN EXTREME TEMPERATURES",
+					"NEW EMPLOYEE CELEBRATION",
+					"NSTC 6 PAC",
+					"OPERATOR-FORKLIFT/LOADER",
+					"OPERATOR-MOBILE ELEVATING WORK PLATFORM",
+					"OVERHEAD CRANE OPERATOR",
+					"PACE TRAINING",
+					"PERMIT TO WORK AWARENESS",
+					"PERMIT TO WORK-ILT",
+					"PERSONAL PROTECTIVE EQUIPMENT",
+					"PHISHING AWARENESS",
+					"PNG-HEAVY EQUIPMENT OPERATOR LICENSE",
+					"PNG-WORKING AT HEIGHTS / FALL PROTECTION",
+					"RADIATION SAFETY",
+					"RESPIRATOR FIT TEST",
+					"RESPIRATORY PROTECTION",
+					"RIG PASS / PEC",
+					"RIG TIMESHEET TUTORIAL",
+					"RIGGER TRAINING",
+					"RIGGING AND SLINGING",
+					"RULES TO LIVE BY",
+					"RULES TO TRIP BY",
+					"SAFETY LEADERSHIP WORKSHOP",
+					"SAFETY OBSERVATION SYSTEM",
+					"SAFETY OFFICER TRAINING COURSE",
+					"SEMS AWARENESS",
+					"SMARTPLAN",
+					"SMARTPOWER",
+					"SPILL PREVENTION, CONTROL AND COUNTERMEASURES (SPCC)",
+					"STOP & THINK",
+					"STOP WORK AUTHORITY",
+					"STORMWATER POLLUTION PREVENTION PLAN (SWPPP)",
+					"STUCK PIPE PREVENTION",
+					"TM WRENCH OPERATION AND MAINTENANCE FOR RIG CREW",
+					"VERIFYIT",
+					"VESTED FIELD MANUAL",
+					"WALKING WORKING SURFACES",
+					"WATER SURVIVAL / HUET",
+					"WELDING CERTIFICATION",
+					"WELL CONTROL LEVEL 1 AWARENESS",
+					"WELL CONTROL LEVEL 2 INTRODUCTORY",
+					"WELL CONTROL LEVEL 3 DRILLER",
+					"WELL CONTROL LEVEL 4 SUPERVISOR",
+					"WELLSHARP INTRODUCTORY WELL CONTROL",
+					"WORKING IN EXTREME TEMPERATURES",
+					"WORKPLACE VIOLENCE"},
+				"Required",
+				"Other"
+			)
+		lineageTag: 324253df-d271-4aec-b758-7eafc9e01cde
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "myCoE Training Compliance"
+				          }
+				        },
+				        "Property": "COURSE_NAME"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"m","Entity":"myCoE Training Compliance"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"m"}},"Property":"COURSE_NAME"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"CAMS Complete","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"m"}},"Property":"COURSE_NAME"}}],"Values":[[{"Literal":{"Value":"'CAMS Complete  - Assistant Driller'"}}],[{"Literal":{"Value":"'CAMS Complete - Administrative Assistant I'"}}],[{"Literal":{"Value":"'CAMS Complete - CDS - HMI for Driller'"}}],[{"Literal":{"Value":"'CAMS Complete - Crane Operator I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Complete - Crane Rigger I'"}}],[{"Literal":{"Value":"'CAMS Complete - CW-WR Technician I'"}}],[{"Literal":{"Value":"'CAMS Complete - CW-WR Technician II'"}}],[{"Literal":{"Value":"'CAMS Complete - CW-WR Technician III'"}}],[{"Literal":{"Value":"'CAMS Complete - CW-WR Technician IV'"}}],[{"Literal":{"Value":"'CAMS Complete - Deck Supervisor I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Complete - Derrickhand I'"}}],[{"Literal":{"Value":"'CAMS Complete - Driller I'"}}],[{"Literal":{"Value":"'CAMS Complete - Electrician'"}}],[{"Literal":{"Value":"'CAMS Complete - Engines for Technician I'"}}],[{"Literal":{"Value":"'CAMS Complete - Engines for Technician II'"}}],[{"Literal":{"Value":"'CAMS Complete - Equipment Technician Supervisor (GOM)'"}}],[{"Literal":{"Value":"'CAMS Complete - Field Coordinator - Rig Clerk I'"}}],[{"Literal":{"Value":"'CAMS Complete - Floorhand I'"}}],[{"Literal":{"Value":"'CAMS Complete - HVAC Technician I'"}}],[{"Literal":{"Value":"'CAMS Complete - HVAC Technician II'"}}],[{"Literal":{"Value":"'CAMS Complete - HVAC Technician III'"}}],[{"Literal":{"Value":"'CAMS Complete - Hydraulic Technician I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Complete - IRCS Technician I'"}}],[{"Literal":{"Value":"'CAMS Complete - IRCS Technician II'"}}],[{"Literal":{"Value":"'CAMS Complete - IRCS Technician III'"}}],[{"Literal":{"Value":"'CAMS Complete - IRCS Technician IV'"}}],[{"Literal":{"Value":"'CAMS Complete - Lead Tubular Services Technician'"}}],[{"Literal":{"Value":"'CAMS Complete - Managed Pressure Drilling'"}}],[{"Literal":{"Value":"'CAMS Complete - Manufacturing Electrical II'"}}],[{"Literal":{"Value":"'CAMS Complete - Manufacturing Mechanical I'"}}],[{"Literal":{"Value":"'CAMS Complete - Manufacturing Mechanical II'"}}],[{"Literal":{"Value":"'CAMS Complete - Mechanic I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Complete - Motorhand I'"}}],[{"Literal":{"Value":"'CAMS Complete - MPD Technician Level III'"}}],[{"Literal":{"Value":"'CAMS Complete - Mud Pumps for Technician I'"}}],[{"Literal":{"Value":"'CAMS Complete - Mud Pumps for Technician II'"}}],[{"Literal":{"Value":"'CAMS Complete - Mud Pumps for Technician III'"}}],[{"Literal":{"Value":"'CAMS Complete - Mud Pumps for Technician IV'"}}],[{"Literal":{"Value":"'CAMS Complete - Pickup Laydown Unit'"}}],[{"Literal":{"Value":"'CAMS Complete - Remote Choke'"}}],[{"Literal":{"Value":"'CAMS Complete - REVit for Rig User'"}}],[{"Literal":{"Value":"'CAMS Complete - Rig Manager I'"}}],[{"Literal":{"Value":"'CAMS Complete - Rig Move Electrical Technician I (US)'"}}],[{"Literal":{"Value":"'CAMS Complete - RigCLOUD'"}}],[{"Literal":{"Value":"'CAMS Complete - ROCKit for Rig User'"}}],[{"Literal":{"Value":"'CAMS Complete - Roustabout I'"}}],[{"Literal":{"Value":"'CAMS Complete - SmartCRUISE'"}}],[{"Literal":{"Value":"'CAMS Complete - SmartDRILL'"}}],[{"Literal":{"Value":"'CAMS Complete - SmartNAV + SmartSLIDE'"}}],[{"Literal":{"Value":"'CAMS Complete - SmartPLAN'"}}],[{"Literal":{"Value":"'CAMS Complete - Technician III Mechanical (GOM)'"}}],[{"Literal":{"Value":"'CAMS Complete - Top Drive Technician I (C-Model)'"}}],[{"Literal":{"Value":"'CAMS Complete - Top Drive Technician II (C-Model)'"}}],[{"Literal":{"Value":"'CAMS Complete - Top Drive Technician II (T-Model)'"}}],[{"Literal":{"Value":"'CAMS Complete - Top Drive Technician III (C-Model)'"}}],[{"Literal":{"Value":"'CAMS Complete - Top Drive Technician III (T-Model)'"}}],[{"Literal":{"Value":"'CAMS Complete - Top Drive Technician IV'"}}],[{"Literal":{"Value":"'CAMS Complete - Tubular Services Technician I'"}}],[{"Literal":{"Value":"'CAMS Complete - Tubular Services Technician II'"}}],[{"Literal":{"Value":"'CAMS Complete - Tubular Services Technician III'"}}]]}}},{"DisplayName":"CAMS Ready","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"m"}},"Property":"COURSE_NAME"}}],"Values":[[{"Literal":{"Value":"'CAMS Ready - Administrative Assistant I'"}}],[{"Literal":{"Value":"'CAMS Ready - CDS - HMI for Driller'"}}],[{"Literal":{"Value":"'CAMS Ready - Crane Operator I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Ready - CW-WR Technician I'"}}],[{"Literal":{"Value":"'CAMS Ready - CW-WR Technician II'"}}],[{"Literal":{"Value":"'CAMS Ready - CW-WR Technician III'"}}],[{"Literal":{"Value":"'CAMS Ready - CW-WR Technician IV'"}}],[{"Literal":{"Value":"'CAMS Ready - Deck Supervisor I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Ready - Derrickhand I'"}}],[{"Literal":{"Value":"'CAMS Ready - Driller I'"}}],[{"Literal":{"Value":"'CAMS Ready - Electrician'"}}],[{"Literal":{"Value":"'CAMS Ready - Electrician I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Ready - Engines for Technician I'"}}],[{"Literal":{"Value":"'CAMS Ready - Engines for Technician II'"}}],[{"Literal":{"Value":"'CAMS Ready - Equipment Technician Supervisor (GOM)'"}}],[{"Literal":{"Value":"'CAMS Ready - Floorhand I'"}}],[{"Literal":{"Value":"'CAMS Ready - HVAC Technician I'"}}],[{"Literal":{"Value":"'CAMS Ready - HVAC Technician II'"}}],[{"Literal":{"Value":"'CAMS Ready - HVAC Technician III'"}}],[{"Literal":{"Value":"'CAMS Ready - Hydraulic Technician I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Ready - IRCS Technician I'"}}],[{"Literal":{"Value":"'CAMS Ready - IRCS Technician II'"}}],[{"Literal":{"Value":"'CAMS Ready - IRCS Technician III'"}}],[{"Literal":{"Value":"'CAMS Ready - IRCS Technician IV'"}}],[{"Literal":{"Value":"'CAMS Ready - Lead Tubular Services Technician'"}}],[{"Literal":{"Value":"'CAMS Ready - Managed Pressure Drilling'"}}],[{"Literal":{"Value":"'CAMS Ready - Manufacturing Electrical I'"}}],[{"Literal":{"Value":"'CAMS Ready - Manufacturing Electrical II'"}}],[{"Literal":{"Value":"'CAMS Ready - Manufacturing Mechanical I'"}}],[{"Literal":{"Value":"'CAMS Ready - Mechanic I (GOM)'"}}],[{"Literal":{"Value":"'CAMS Ready - Motorhand I'"}}],[{"Literal":{"Value":"'CAMS Ready - MPD Technician Level III'"}}],[{"Literal":{"Value":"'CAMS Ready - Mud Pumps for Technician I'"}}],[{"Literal":{"Value":"'CAMS Ready - Mud Pumps for Technician II'"}}],[{"Literal":{"Value":"'CAMS Ready - Mud Pumps for Technician III'"}}],[{"Literal":{"Value":"'CAMS Ready - Mud Pumps for Technician IV'"}}],[{"Literal":{"Value":"'CAMS Ready - Pickup Laydown Unit'"}}],[{"Literal":{"Value":"'CAMS Ready - Remote Choke'"}}],[{"Literal":{"Value":"'CAMS Ready - REVit for Rig User'"}}],[{"Literal":{"Value":"'CAMS Ready - Rig Manager I'"}}],[{"Literal":{"Value":"'CAMS Ready - Rig Move Electrical Technician I (US)'"}}],[{"Literal":{"Value":"'CAMS Ready - RigCLOUD'"}}],[{"Literal":{"Value":"'CAMS Ready - ROCKit for Rig User'"}}],[{"Literal":{"Value":"'CAMS Ready - Roustabout I'"}}],[{"Literal":{"Value":"'CAMS Ready - SmartCRUISE'"}}],[{"Literal":{"Value":"'CAMS Ready - SmartDRILL'"}}],[{"Literal":{"Value":"'CAMS Ready - SmartROS v4-X'"}}],[{"Literal":{"Value":"'CAMS Ready - Toolpusher I'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician I (C-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician I (S-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician I (T-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician II (C-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician II (S-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician II (T-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician III (C-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician III (S-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician III (T-Model)'"}}],[{"Literal":{"Value":"'CAMS Ready - Top Drive Technician IV'"}}],[{"Literal":{"Value":"'CAMS Ready - Tubular Services Technician I'"}}],[{"Literal":{"Value":"'CAMS Ready - Tubular Services Technician II'"}}],[{"Literal":{"Value":"'CAMS Ready - Tubular Services Technician III'"}}]]}}},{"DisplayName":"Required","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"m"}},"Property":"COURSE_NAME"}}],"Values":[[{"Literal":{"Value":"'ACCESS TO MEDICAL AND EXPOSURE RECORDS'"}}],[{"Literal":{"Value":"'ACCIDENT PREVENTION SIGNS AND TAGS'"}}],[{"Literal":{"Value":"'ANNUAL SAFETY AWARENESS TRAINING (ASAT)'"}}],[{"Literal":{"Value":"'BASIC FIREFIGHTING'"}}],[{"Literal":{"Value":"'BENEFITS 2023'"}}],[{"Literal":{"Value":"'BLOODBORNE PATHOGENS'"}}],[{"Literal":{"Value":"'BOSIET'"}}],[{"Literal":{"Value":"'CAN-TOP DRIVE SYSTEM OPERATIONS & SERVICE'"}}],[{"Literal":{"Value":"'CAN-WRENCH OPERATIONS & SYSTEMS'"}}],[{"Literal":{"Value":"'CODE OF BUSINESS CONDUCT'"}}],[{"Literal":{"Value":"'CONFINED SPACE ENTRY'"}}],[{"Literal":{"Value":"'CONFINED SPACE ENTRY AND RESCUE'"}}],[{"Literal":{"Value":"'CRANE OPERATOR'"}}],[{"Literal":{"Value":"'CRANE RIGGER'"}}],[{"Literal":{"Value":"'DEFENSIVE DRIVING'"}}],[{"Literal":{"Value":"'DRIVER SAFETY'"}}],[{"Literal":{"Value":"'DROPPED OBJECTS PREVENTION'"}}],[{"Literal":{"Value":"'DRUG, ALCOHOL AND CONTRABAND'"}}],[{"Literal":{"Value":"'ELECTRICAL MAINTENANCE FOR A TOP DRIVE'"}}],[{"Literal":{"Value":"'ELECTRICAL SAFETY'"}}],[{"Literal":{"Value":"'EMERGENCY RESPONSE'"}}],[{"Literal":{"Value":"'ENERGY ISOLATION AND ELECTRICAL SAFETY'"}}],[{"Literal":{"Value":"'ENGINE ENVIRONMENTAL IMPACT & MAINTENANCE'"}}],[{"Literal":{"Value":"'ERGONOMICS'"}}],[{"Literal":{"Value":"'FALL PROTECTION-2 Year ILT'"}}],[{"Literal":{"Value":"'FALL PROTECTION-3 Year ILT'"}}],[{"Literal":{"Value":"'FALL PROTECTION-SPL'"}}],[{"Literal":{"Value":"'FATIGUE MANAGEMENT'"}}],[{"Literal":{"Value":"'FIRE PROTECTION & PREVENTION AWARENESS'"}}],[{"Literal":{"Value":"'FIRE SAFETY AND PREVENTION'"}}],[{"Literal":{"Value":"'FIRST AID / CPR'"}}],[{"Literal":{"Value":"'HAND SAFETY'"}}],[{"Literal":{"Value":"'HARASSMENT PREVENTION TRAINING FOR EMPLOYEES'"}}],[{"Literal":{"Value":"'HARASSMENT PREVENTION TRAINING FOR SUPERVISORS'"}}],[{"Literal":{"Value":"'HAZARD COMMUNICATION AND GHS'"}}],[{"Literal":{"Value":"'HAZARD IDENTIFICATION AND RISK ASSESSMENT'"}}],[{"Literal":{"Value":"'HAZARDOUS AREAS COMPEX COMPETENCE'"}}],[{"Literal":{"Value":"'HAZARDOUSMATERIALS (HAZMAT)-TRANSPORTATION'"}}],[{"Literal":{"Value":"'HEARING CONSERVATION'"}}],[{"Literal":{"Value":"'HOW-TO VIDEO: MPD CHOKE POSITION DEMO AND SETTING HIGH LIMITS'"}}],[{"Literal":{"Value":"'HOW-TO VIDEO: MPD CHOKE PRESSURE DEMO MODE'"}}],[{"Literal":{"Value":"'HOW-TO VIDEO: MPD CONNECTION MODE AND CHOKE PLUGGING'"}}],[{"Literal":{"Value":"'HOW-TO VIDEO: TOGGLE MPD ONLINE'"}}],[{"Literal":{"Value":"'HSE RIG PASS'"}}],[{"Literal":{"Value":"'HUMAN RIGHTS TRAINING AND ENGAGEMENT'"}}],[{"Literal":{"Value":"'HYDRAULIC WRENCH TRAINING'"}}],[{"Literal":{"Value":"'HYDROGEN SULFIDE (H2S) SAFETY AWARENESS'"}}],[{"Literal":{"Value":"'HYDROGEN SULFIDE (H2S) TRAINING'"}}],[{"Literal":{"Value":"'HYDROGEN SULFIDE (H2S) TRAINING - 2 YEAR'"}}],[{"Literal":{"Value":"'INCIDENT ANALYSIS'"}}],[{"Literal":{"Value":"'INCOTERMS'"}}],[{"Literal":{"Value":"'INTRO TO RIGCLOUD INSTRUMENTATION'"}}],[{"Literal":{"Value":"'INTRO TO SMARTROS 4.0'"}}],[{"Literal":{"Value":"'J2E-ENTERPRISE QUALITY DOCUMENTS (EQD)'"}}],[{"Literal":{"Value":"'J2E-SITUATIONAL LEADERSHIP'"}}],[{"Literal":{"Value":"'JOB SAFETY ANALYSIS (JSA)'"}}],[{"Literal":{"Value":"'JOB SAFETY ANALYSIS (JSA)-ILT'"}}],[{"Literal":{"Value":"'JOURNEY TO EXCELLENCE'"}}],[{"Literal":{"Value":"'KAZ-DEFENSIVE DRIVING'"}}],[{"Literal":{"Value":"'KICK INDICATORS'"}}],[{"Literal":{"Value":"'KUW-GAS TESTING'"}}],[{"Literal":{"Value":"'KUW-HSE MS PROCEDURES & HSE PLAN'"}}],[{"Literal":{"Value":"'KUW-INCIDENT REPORTING INVESTIGATION & ROOT CAUSE ANALYSIS'"}}],[{"Literal":{"Value":"'KUW-OCCUPATIONAL HEALTH & ENVIRONMENTAL AWARENESS'"}}],[{"Literal":{"Value":"'KUW-OPERATIONAL PROCEDURES & SAFE OPERATING PRACTICES'"}}],[{"Literal":{"Value":"'KUW-RIG HSE INSPECTION'"}}],[{"Literal":{"Value":"'LADDERS AND STAIRWAYS'"}}],[{"Literal":{"Value":"'LIFEBOAT COXSWAIN'"}}],[{"Literal":{"Value":"'LOADER/FORKLIFT OPERATION'"}}],[{"Literal":{"Value":"'MANUAL HANDLING'"}}],[{"Literal":{"Value":"'MARINE TRASH & DEBRIS AWARENESS'"}}],[{"Literal":{"Value":"'MECHANICAL MAINTENANCE OF A TOP DRIVE'"}}],[{"Literal":{"Value":"'MEX-ANALISIS DE SEGURIDAD EN EL TRABAJO (GBS)'"}}],[{"Literal":{"Value":"'MEX-ANEXO SSPA'"}}],[{"Literal":{"Value":"'MEX-AOOA'"}}],[{"Literal":{"Value":"'MEX-ARP DE LA INSTALACION (RDP)'"}}],[{"Literal":{"Value":"'MEX-ATLAS DE LA INSTALACION (RDP)'"}}],[{"Literal":{"Value":"'MEX-AUDITORIAS EFECTIVAS'"}}],[{"Literal":{"Value":"'MEX-CERTIFICACION DE SOLDADOR'"}}],[{"Literal":{"Value":"'MEX-CERTIFICACION OPERADOR DE GRUA'"}}],[{"Literal":{"Value":"'MEX-CI AV (CONTRA INCENDIO AVANZADO) (FIRE)'"}}],[{"Literal":{"Value":"'MEX-CLASIFICACION Y MANEJO DE LOS RESIDUOS PELIGROSOS (AMB 2)'"}}],[{"Literal":{"Value":"'MEX-CLASIFICACION Y USO DE LOS EQUIPOS DE PROTECCION RESPIRATORIA (H2S)'"}}],[{"Literal":{"Value":"'MEX-DISPOSITIVOS DE DETECCION Y PRIMEROS AUXILIOS (BFA)'"}}],[{"Literal":{"Value":"'MEX-EQUIPO DE RESPIRACION AUTONOMO (H2S)'"}}],[{"Literal":{"Value":"'MEX-H2S DE MEXICO (H2S)'"}}],[{"Literal":{"Value":"'MEX-HLO'"}}],[{"Literal":{"Value":"'MEX-HOJAS DE DATOS (AMB 2)'"}}],[{"Literal":{"Value":"'MEX-IDENTIFICAION DE AREAS DE RIESGOS EN EL TRABAJO (RDP)'"}}],[{"Literal":{"Value":"'MEX-LGEEPA (AMB 1)'"}}],[{"Literal":{"Value":"'MEX-LGPGIRYR (AMB 1)'"}}],[{"Literal":{"Value":"'MEX-LIBRETA DE MAR'"}}],[{"Literal":{"Value":"'MEX-M. OP. ELECTRICAS (GBS)'"}}],[{"Literal":{"Value":"'MEX-MANEJO A LA DEFENSIVA'"}}],[{"Literal":{"Value":"'MEX-MANEJO DE EXTINTORES (FIRE)'"}}],[{"Literal":{"Value":"'MEX-MANEJO Y ALMACENAMIENTO DE MATERIALES PELIGROSOS (AMB 2)'"}}],[{"Literal":{"Value":"'MEX-MANTENIMIENTO CUIDADO Y ALMACENAMIENTO DE HERRAMIENTA Y EQUIPOS DE TRABAJO (MCAHET)'"}}],[{"Literal":{"Value":"'MEX-METODOLOGIA DE ANALISIS CAUSA RAIZ'"}}],[{"Literal":{"Value":"'MEX-O. BOTES SALVAVIDAS'"}}],[{"Literal":{"Value":"'MEX-P AUX (GENERALIDADES DE PRIMEROS AUXILIOS) (BFA)'"}}],[{"Literal":{"Value":"'MEX-P. AMB (AMB 1-CONCEPTOS BASICOS SOBRE PRTECCION AMBIENTAL)'"}}],[{"Literal":{"Value":"'MEX-P. SSPA (RDP)'"}}],[{"Literal":{"Value":"'MEX-PCA DE LA INSTALACION (AMB 2)'"}}],[{"Literal":{"Value":"'MEX-PRE (RDP)'"}}],[{"Literal":{"Value":"'MEX-PRIMEROS AUXILIOS AVANZADO (BFA)'"}}],[{"Literal":{"Value":"'MEX-PROCEDIMIENTOS CRITICOS DE PEMEX'"}}],[{"Literal":{"Value":"'MEX-R.F.S. H.M.A.T. (RFDSS)'"}}],[{"Literal":{"Value":"'MEX-R.S.H. P.M.O.S. (RFDSS)'"}}],[{"Literal":{"Value":"'MEX-RIESGOS ATMOSFERICOS (H2S)'"}}],[{"Literal":{"Value":"'MEX-RIESGOS EN ESPACIOS CONFINADOS (VDG)'"}}],[{"Literal":{"Value":"'MEX-RIG PASS DE MEXICO'"}}],[{"Literal":{"Value":"'MEX-SPPTR PERFORACION'"}}],[{"Literal":{"Value":"'MEX-SSPA (GBS)'"}}],[{"Literal":{"Value":"'MEX-STCW O SIMILAR'"}}],[{"Literal":{"Value":"'MEX-TEORIA DE LA COMBUSTION (FIRE)'"}}],[{"Literal":{"Value":"'MEX-UCMAR DFEPP (UCMAR)'"}}],[{"Literal":{"Value":"'MEX-USO Y MANEJO DE EQUIPOS DE IZAJE API RP 2D'"}}],[{"Literal":{"Value":"'MEX-VERICADOR DE GAS (VDG)'"}}],[{"Literal":{"Value":"'MEX-WELL CONTROL INTRODUCTORIO'"}}],[{"Literal":{"Value":"'MEX-WELL CONTROL SUPERVISORIO'"}}],[{"Literal":{"Value":"'MOTORHAND TRAINING'"}}],[{"Literal":{"Value":"'NDS - DROPPED OBJECTS PREVENTION'"}}],[{"Literal":{"Value":"'NDS - EMERGENCY RESPONSE'"}}],[{"Literal":{"Value":"'NDS - MANUAL HANDLING'"}}],[{"Literal":{"Value":"'NDS-ENERGY ISOLATION AND ELECTRICAL SAFETY'"}}],[{"Literal":{"Value":"'NDS-HAND SAFETY'"}}],[{"Literal":{"Value":"'NDS-INTRO TO MPD'"}}],[{"Literal":{"Value":"'NDS-MPD INTRO TO SAFE VISION'"}}],[{"Literal":{"Value":"'NDS-PERSONAL PROTECTIVE EQUIPMENT'"}}],[{"Literal":{"Value":"'NDS-POWERED INDUSTRIAL VEHICLE'"}}],[{"Literal":{"Value":"'NDS-WALKING WORKING SURFACES'"}}],[{"Literal":{"Value":"'NDS-WORKING IN EXTREME TEMPERATURES'"}}],[{"Literal":{"Value":"'NEW EMPLOYEE CELEBRATION'"}}],[{"Literal":{"Value":"'NSTC 6 PAC'"}}],[{"Literal":{"Value":"'OPERATOR-FORKLIFT/LOADER'"}}],[{"Literal":{"Value":"'OPERATOR-MOBILE ELEVATING WORK PLATFORM'"}}],[{"Literal":{"Value":"'OVERHEAD CRANE OPERATOR'"}}],[{"Literal":{"Value":"'PACE TRAINING'"}}],[{"Literal":{"Value":"'PERMIT TO WORK AWARENESS'"}}],[{"Literal":{"Value":"'PERMIT TO WORK-ILT'"}}],[{"Literal":{"Value":"'PERSONAL PROTECTIVE EQUIPMENT'"}}],[{"Literal":{"Value":"'PHISHING AWARENESS'"}}],[{"Literal":{"Value":"'PNG-HEAVY EQUIPMENT OPERATOR LICENSE'"}}],[{"Literal":{"Value":"'PNG-WORKING AT HEIGHTS / FALL PROTECTION'"}}],[{"Literal":{"Value":"'RADIATION SAFETY'"}}],[{"Literal":{"Value":"'RESPIRATOR FIT TEST'"}}],[{"Literal":{"Value":"'RESPIRATORY PROTECTION'"}}],[{"Literal":{"Value":"'RIG PASS / PEC'"}}],[{"Literal":{"Value":"'RIG TIMESHEET TUTORIAL'"}}],[{"Literal":{"Value":"'RIGGER TRAINING'"}}],[{"Literal":{"Value":"'RIGGING AND SLINGING'"}}],[{"Literal":{"Value":"'RULES TO LIVE BY'"}}],[{"Literal":{"Value":"'RULES TO TRIP BY'"}}],[{"Literal":{"Value":"'SAFETY LEADERSHIP WORKSHOP'"}}],[{"Literal":{"Value":"'SAFETY OBSERVATION SYSTEM'"}}],[{"Literal":{"Value":"'SAFETY OFFICER TRAINING COURSE'"}}],[{"Literal":{"Value":"'SEMS AWARENESS'"}}],[{"Literal":{"Value":"'SMARTPLAN'"}}],[{"Literal":{"Value":"'SMARTPOWER'"}}],[{"Literal":{"Value":"'SPILL PREVENTION, CONTROL AND COUNTERMEASURES (SPCC)'"}}],[{"Literal":{"Value":"'STOP & THINK'"}}],[{"Literal":{"Value":"'STOP WORK AUTHORITY'"}}],[{"Literal":{"Value":"'STORMWATER POLLUTION PREVENTION PLAN (SWPPP)'"}}],[{"Literal":{"Value":"'STUCK PIPE PREVENTION'"}}],[{"Literal":{"Value":"'TM WRENCH OPERATION AND MAINTENANCE FOR RIG CREW'"}}],[{"Literal":{"Value":"'VERIFYIT'"}}],[{"Literal":{"Value":"'VESTED FIELD MANUAL'"}}],[{"Literal":{"Value":"'WALKING WORKING SURFACES'"}}],[{"Literal":{"Value":"'WATER SURVIVAL / HUET'"}}],[{"Literal":{"Value":"'WELDING CERTIFICATION'"}}],[{"Literal":{"Value":"'WELL CONTROL LEVEL 1 AWARENESS'"}}],[{"Literal":{"Value":"'WELL CONTROL LEVEL 2 INTRODUCTORY'"}}],[{"Literal":{"Value":"'WELL CONTROL LEVEL 3 DRILLER'"}}],[{"Literal":{"Value":"'WELL CONTROL LEVEL 4 SUPERVISOR'"}}],[{"Literal":{"Value":"'WELLSHARP INTRODUCTORY WELL CONTROL'"}}],[{"Literal":{"Value":"'WORKING IN EXTREME TEMPERATURES'"}}],[{"Literal":{"Value":"'WORKPLACE VIOLENCE'"}}]]}}},{"DisplayName":"Other"}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'myCoE Training Compliance' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"W_ID"= Workspaces{[workspaceId=Workspace_ID]}[Data],
+				    #"D_ID" = #"W_ID"{[dataflowId=Training_Compliance_Dataflow]}[Data],
+				    #"myCoE Training Compliance_" = #"D_ID"{[entity="myCoE Training Compliance",version=""]}[Data]
+				in
+				    #"myCoE Training Compliance_"
+
+	annotation PBI_ResultType = Table
+

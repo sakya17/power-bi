@@ -1,0 +1,26 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DirectQuery to AS - Operational KPIs","DirectQuery to AS - Operational KPIs 2"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.138.1004.0 (24.11)
+
+ref table Definitions
+ref table 'Measures Table'
+ref table 'Operations KPI Data'
+ref table 'MT: OPS KPIs - District Avg Ex. Op'
+ref table 'MT: OPS KPIs - District Avg. PACE-X'
+ref table LocalDateTable_78f4ac6e-0447-4618-a652-7c076ab6e513
+ref table Date
+ref table DateTableTemplate_a773dbaa-0f04-4942-a7d8-c7372d38463a
+ref table LocalDateTable_52c34ffe-a232-4153-95e2-9bbdf7aa9bd5
+
+ref cultureInfo en-US
+

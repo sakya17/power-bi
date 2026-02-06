@@ -1,0 +1,42 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.60\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Data Explorer",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "5fe5896a15ea2271b0e0",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"f1cc8891ab8ddd4c4eec\",\"layouts\":[{\"id\":0,\"position\":{\"x\":9.6,\"y\":0,\"z\":0,\"width\":1270.4,\"height\":720,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"KPI Events.RPT Date\"},{\"queryRef\":\"KPI Events.Well ID\"},{\"queryRef\":\"KPI Events.Well Name\"},{\"queryRef\":\"KPI Events.Rig Nbr Nme\"},{\"queryRef\":\"KPI Events.Tour\"},{\"queryRef\":\"KPI Events.Event Type Desc\"},{\"queryRef\":\"KPI Events.Event Start Time\"},{\"queryRef\":\"KPI Events.Event End Time\"},{\"queryRef\":\"Sum(KPI Events.Pipe Length)\"},{\"queryRef\":\"Sum(KPI Events.End Hole Depth)\"},{\"queryRef\":\"Sum(KPI Events.End Bit Depth)\"},{\"queryRef\":\"Sum(KPI Events.Casing Shoe Depth)\"},{\"queryRef\":\"KPI Events.Cased Hole\"},{\"queryRef\":\"CountNonNull(KPI Events.Event ID)\"},{\"queryRef\":\"Sum(KPI Events.Event Type)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"k\",\"Entity\":\"KPI Events\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"RPT Date\"},\"Name\":\"KPI Events.RPT Date\",\"NativeReferenceName\":\"RPT Date\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Well ID\"},\"Name\":\"KPI Events.Well ID\",\"NativeReferenceName\":\"Well ID\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Tour\"},\"Name\":\"KPI Events.Tour\",\"NativeReferenceName\":\"Tour\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Event Type Desc\"},\"Name\":\"KPI Events.Event Type Desc\",\"NativeReferenceName\":\"Event Type Desc\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Event Start Time\"},\"Name\":\"KPI Events.Event Start Time\",\"NativeReferenceName\":\"Event Start Time\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Event End Time\"},\"Name\":\"KPI Events.Event End Time\",\"NativeReferenceName\":\"Event End Time\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Pipe Length\"},\"Name\":\"Sum(KPI Events.Pipe Length)\",\"NativeReferenceName\":\"Pipe Length\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"End Hole Depth\"}},\"Function\":0},\"Name\":\"Sum(KPI Events.End Hole Depth)\",\"NativeReferenceName\":\"Sum of End Hole Depth\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"End Bit Depth\"}},\"Function\":0},\"Name\":\"Sum(KPI Events.End Bit Depth)\",\"NativeReferenceName\":\"Sum of End Bit Depth\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Casing Shoe Depth\"},\"Name\":\"Sum(KPI Events.Casing Shoe Depth)\",\"NativeReferenceName\":\"Casing Shoe Depth\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Cased Hole\"},\"Name\":\"KPI Events.Cased Hole\",\"NativeReferenceName\":\"Cased Hole\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Event ID\"},\"Name\":\"CountNonNull(KPI Events.Event ID)\",\"NativeReferenceName\":\"Event ID\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Event Type\"},\"Name\":\"Sum(KPI Events.Event Type)\",\"NativeReferenceName\":\"Event Type\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Well Name\"},\"Name\":\"KPI Events.Well Name\",\"NativeReferenceName\":\"Well Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"Rig\"},\"Name\":\"KPI Events.Rig Nbr Nme\",\"NativeReferenceName\":\"Rig\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Condensed'\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'All Data'\"}}}}}]}}}",
+          "filters": "[{\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"KPI Events\"}},\"Property\":\"RPT Date\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"k\",\"Entity\":\"KPI Events\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Between\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"RPT Date\"}},\"LowerBound\":{\"DateSpan\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"DateAdd\":{\"Expression\":{\"Now\":{}},\"Amount\":1,\"TimeUnit\":0}},\"Amount\":-3,\"TimeUnit\":2}},\"TimeUnit\":0}},\"UpperBound\":{\"DateSpan\":{\"Expression\":{\"Now\":{}},\"TimeUnit\":0}}}}}]},\"type\":\"RelativeDate\",\"howCreated\":0,\"isHiddenInViewMode\":false}]",
+          "height": 720.00,
+          "width": 1270.40,
+          "x": 9.60,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

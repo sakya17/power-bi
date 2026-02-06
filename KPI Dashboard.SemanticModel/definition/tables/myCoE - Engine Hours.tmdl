@@ -1,0 +1,241 @@
+table 'myCoE - Engine Hours'
+	lineageTag: 50db1e7b-833f-40b4-95f8-4625b103f60f
+
+	column SRC_ASSETID
+		dataType: string
+		lineageTag: c9415dbb-b216-4053-b2ed-a7acc31586f8
+		summarizeBy: none
+		sourceColumn: SRC_ASSETID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DESCRIPTION
+		dataType: string
+		lineageTag: 0a585b44-95c1-4f14-b4d1-b2103c69cc0c
+		summarizeBy: none
+		sourceColumn: DESCRIPTION
+
+		annotation SummarizationSetBy = Automatic
+
+	column SRC_CATEGORY_CODE
+		dataType: string
+		lineageTag: c9ccd425-a8cb-4ddf-8244-a81f0d628e28
+		summarizeBy: none
+		sourceColumn: SRC_CATEGORY_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORY
+		dataType: string
+		lineageTag: 179d07e8-96c0-4fd1-a27b-58d20cc74ce4
+		summarizeBy: none
+		sourceColumn: CATEGORY
+
+		annotation SummarizationSetBy = Automatic
+
+	column EQUIP_TYPE_KEY
+		dataType: double
+		lineageTag: 849c8413-f584-48c9-824e-d91969920fce
+		summarizeBy: sum
+		sourceColumn: EQUIP_TYPE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column EQUIPMENT_TYPE
+		dataType: string
+		lineageTag: 9a69a8a4-dbe9-476e-993c-87dba7d279c6
+		summarizeBy: none
+		sourceColumn: EQUIPMENT_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column MAKE_ID
+		dataType: double
+		lineageTag: e5b86c41-0faa-4d80-b7b8-2b959d019335
+		summarizeBy: count
+		sourceColumn: MAKE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MAKE
+		dataType: string
+		lineageTag: d80a0703-a06a-40b2-8e58-3538d7616585
+		summarizeBy: none
+		sourceColumn: MAKE
+
+		annotation SummarizationSetBy = Automatic
+
+	column MODEL_ID
+		dataType: double
+		lineageTag: 0828c7d0-984a-4955-aa86-7588b73c01db
+		summarizeBy: count
+		sourceColumn: MODEL_ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MODEL
+		dataType: string
+		lineageTag: 77d2ac1f-60ba-42fd-83a0-48e3b5d5a442
+		summarizeBy: none
+		sourceColumn: MODEL
+
+		annotation SummarizationSetBy = Automatic
+
+	column LEVEL1
+		dataType: string
+		lineageTag: 87ea4ab2-1a1c-4e19-aaa8-628494e8078e
+		summarizeBy: none
+		sourceColumn: LEVEL1
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_UID
+		dataType: string
+		lineageTag: e5e1683c-4fb1-424f-a9af-3e8e236a60f0
+		summarizeBy: none
+		sourceColumn: REGION_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_DESC
+		dataType: string
+		lineageTag: 8bd23373-797e-4e8c-ba4f-9538d913dab4
+		summarizeBy: none
+		sourceColumn: REGION_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column READING_NAME
+		dataType: string
+		lineageTag: 1fa76b7e-26d9-41b3-98a0-039153384ee0
+		summarizeBy: none
+		sourceColumn: READING_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column TAKEN_DATE_ID
+		dataType: double
+		lineageTag: ac3f9f22-57f7-456a-b983-58e37f96bf7c
+		summarizeBy: count
+		sourceColumn: TAKEN_DATE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column LATEST_TAKEN_DATE_ID
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 554317d3-de5c-460a-af0a-c1c57192467f
+		summarizeBy: none
+		sourceColumn: LATEST_TAKEN_DATE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TAKEN_BY
+		dataType: double
+		lineageTag: 0ce9dbcf-7963-4ebf-b140-01575599e242
+		summarizeBy: sum
+		sourceColumn: TAKEN_BY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FULL_NAME
+		dataType: string
+		lineageTag: e0facd41-4052-4717-9a4e-582582512589
+		summarizeBy: none
+		sourceColumn: FULL_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ENGINE HOURS'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d3cc4540-5df0-4b1b-a2d4-94bbd088974e
+		summarizeBy: sum
+		sourceColumn: ENGINE HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER
+		dataType: string
+		lineageTag: a1cab35d-4503-41e9-81aa-6865b46de947
+		summarizeBy: none
+		sourceColumn: COST_CENTER
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_CENTER_KEY
+		dataType: double
+		lineageTag: 8897c092-9b3a-439c-96dc-2d2a26bb97a1
+		summarizeBy: sum
+		sourceColumn: COST_CENTER_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DIVISION_UID
+		dataType: string
+		lineageTag: 2f014ca2-2f7f-4d92-9a76-84d1c7687fce
+		summarizeBy: none
+		sourceColumn: DIVISION_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIVISION_DESC
+		dataType: string
+		lineageTag: a2c92df2-9b18-4b09-a89f-764d0e81a6fe
+		summarizeBy: none
+		sourceColumn: DIVISION_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRICT_UID
+		dataType: string
+		lineageTag: 26601f2c-a750-4f04-9928-3a9e6c2532ad
+		summarizeBy: none
+		sourceColumn: DISTRICT_UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column LEVEL5
+		dataType: string
+		lineageTag: 2b8aced9-3860-42bb-96b1-fdb97cfb8884
+		summarizeBy: none
+		sourceColumn: LEVEL5
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMISSIONS
+		dataType: string
+		lineageTag: 0e0449a9-1ad8-4612-9842-df951b0b79b9
+		summarizeBy: none
+		sourceColumn: EMISSIONS
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'myCoE - Engine Hours' = m
+		mode: import
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"49bd1fe1-b260-477b-a0a7-a89d75410a0f" = Workspaces{[workspaceId="49bd1fe1-b260-477b-a0a7-a89d75410a0f"]}[Data],
+				    #"f1a61918-b360-4124-9ee8-959671eb6667" = #"49bd1fe1-b260-477b-a0a7-a89d75410a0f"{[dataflowId="f1a61918-b360-4124-9ee8-959671eb6667"]}[Data],
+				    #"myCoE - Engine Hours_" = #"f1a61918-b360-4124-9ee8-959671eb6667"{[entity="myCoE - Engine Hours",version=""]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(#"myCoE - Engine Hours_",{{"VALUE", type number}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type",{{"VALUE", "ENGINE HOURS"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+

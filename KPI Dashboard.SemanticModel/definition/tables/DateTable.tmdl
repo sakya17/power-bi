@@ -1,0 +1,86 @@
+table DateTable
+	lineageTag: e28c4c6e-edf9-46b4-a41e-0efe1ef29ea6
+
+	column Date
+		formatString: General Date
+		lineageTag: 41bae43f-3f3a-4a40-9330-1eb462ae12e5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: 27105952-a3ee-486b-a0db-6feb818298c3
+			defaultHierarchy: LocalDateTable_59e66202-6c46-42e2-966e-30d539cff642.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: string
+		lineageTag: 59048356-ef48-42aa-b0c7-62987b783148
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		lineageTag: b90bbf34-b20c-4ee3-9c35-e9b7c2fe36f0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		formatString: 0
+		lineageTag: 6277b48a-ea3b-4cb8-aade-65f4c8395d6a
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Month Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		lineageTag: 76cbb18b-1a9f-4b68-abbb-b228737e92e9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Quarter]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday
+		lineageTag: d8530b9d-02bc-4b16-bd01-2433b7e66c8e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Weekday]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weekday Number'
+		formatString: 0
+		lineageTag: 8bbe20fc-475f-4250-bb65-09b05e400dfa
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Weekday Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DateTable = calculated
+		mode: import
+		source = ```
+				
+				ADDCOLUMNS(
+				    CALENDAR(DATE(2023,1,1), TODAY()),
+				    "Year", YEAR([Date]),
+				    "Month", FORMAT([Date], "MMM"),
+				    "Month Number", MONTH([Date]),
+				    "Quarter", "Q" & FORMAT([Date], "Q"),
+				    "Weekday", FORMAT([Date], "dddd"),
+				    "Weekday Number", WEEKDAY([Date], 2) -- (Monday = 1)
+				)
+				
+				```
+
+	annotation PBI_Id = 25008dac2fe54d1d9dee0328e7f605ac
+

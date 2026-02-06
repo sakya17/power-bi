@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Measures Table","Time Info - Last 10 Years","Cost Center","OPS Hierarchy","Workspace_ID","Dataflow_ID","OPS_CC_Dataflow_ID"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+ref table 'Time Info - Last 10 Years'
+ref table DateTableTemplate_ac870cfd-57b7-4780-abe1-b5cf631a264a
+ref table LocalDateTable_0ecbc565-50b8-4629-b249-f3284f7cee66
+ref table 'Measures Table'
+ref table LocalDateTable_eda690a2-333b-4da5-a980-e087510cf556
+ref table 'Cost Center'
+ref table 'OPS Hierarchy'
+ref table LocalDateTable_05de9e51-fe71-478f-9771-55d861ee7c8a
+ref table LocalDateTable_d618eb1a-f64c-499a-8e8e-0404aa85e20e
+ref table 'Measures Table: Well Cycle (IADC)'
+
+ref cultureInfo en-US
+

@@ -1,0 +1,4381 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "3.5.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "downtime_detail_report_last_24_months_release_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "downtime detail report last 24 months (release date)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "downtime detail report last 24 month (release date)": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date hierarchy": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.quarter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Quarter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "moment quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "downtime_detail_report_last_24_months_release_date.drill_sub_reporting_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Drill Subreporting Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "drill sub reporting name": {}
+			        },
+			        {
+			          "Drill_Sub_Reporting_Name": {
+			            "Type": "Noun",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "sub reporting": {
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "drill sub reporting": {
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "reporting name": {
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "sub reporting name": {
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "drill subreporting name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drill sub reporting nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "drill sub reporting title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "drill sub reporting label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "drill sub reporting tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "sub reporting nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sub reporting title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sub reporting label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sub reporting tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "drill subreporting nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "drill subreporting title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "reporting": {
+			            "State": "Deleted",
+			            "LastModified": "2024-12-06T16:54:52.301Z"
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.area": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Area"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "area": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "locale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "neighbourhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "field": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "neighborhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "space": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.bu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "BU"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bu": {}
+			        },
+			        {
+			          "business unit": {
+			            "LastModified": "2024-12-06T16:53:32.734Z"
+			          }
+			        },
+			        {
+			          "unit": {
+			            "State": "Suggested",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "business module": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "business element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "business entity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "business group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "business component": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "business constituent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "business item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "business part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "business section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "biz unit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.downtime_hour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Downtime Hours"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "downtime hour": {}
+			        },
+			        {
+			          "Downtime_Hours": {
+			            "Type": "Noun",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "downtime": {
+			            "LastModified": "2024-12-06T16:54:29.622Z"
+			          }
+			        },
+			        {
+			          "dt hours": {
+			            "LastModified": "2024-12-11T20:23:24.287Z"
+			          }
+			        },
+			        {
+			          "dt hour": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "downtime hours": {
+			            "LastModified": "2024-12-11T20:23:24.287Z"
+			          }
+			        },
+			        {
+			          "downtime period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dt period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "downtime era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "dt era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "downtime epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "dt epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "downtime age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "dt age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.well_job_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Well Job Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "well job name": {}
+			        },
+			        {
+			          "Well_Job_Name": {
+			            "Type": "Noun",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "well job": {
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "job name": {
+			            "State": "Deleted",
+			            "LastModified": "2024-12-11T20:25:41.21Z"
+			          }
+			        },
+			        {
+			          "well job nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "well job title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "well job label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "well job tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "job nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "job title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "job label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "job tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "well occupation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "well profession": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "job": {
+			            "State": "Deleted",
+			            "LastModified": "2024-12-06T16:55:55.485Z"
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.tour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Tour"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "tour": {}
+			        },
+			        {
+			          "tour type": {
+			            "LastModified": "2024-12-11T18:48:45.686Z"
+			          }
+			        },
+			        {
+			          "tour name": {
+			            "LastModified": "2024-12-11T18:48:45.686Z"
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Suggested",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "tour category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "tour genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "tour manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "tour variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "tour brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tour class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tour kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tour style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tour form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tour grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.total_operating_hour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Total Operating Hours"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total operating hour": {}
+			        },
+			        {
+			          "Total_Operating_Hours": {
+			            "Type": "Noun",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "operating hour": {
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "operating hours": {
+			            "LastModified": "2024-12-11T17:51:01.712Z"
+			          }
+			        },
+			        {
+			          "aggregate operating hour": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall operating hour": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "total operating period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "operating period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "total operating era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "total operating epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "operating era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "operating epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "total operating age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "operating age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "measures_table": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures Table"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "measures table": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "measure table": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "measure tabletop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "measure bench": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "measure board": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "measure counter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "measure stand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "measure slab": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "measure desk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "measure stall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "measure table top": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "measure spreadsheet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "measures_table.dt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures Table",
+			          "ConceptualProperty": "DT%"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dt%": {}
+			        },
+			        {
+			          "downtime percentage": {
+			            "LastModified": "2024-12-11T18:48:16.97Z"
+			          }
+			        },
+			        {
+			          "downtime percent": {
+			            "LastModified": "2024-12-11T18:48:16.97Z"
+			          }
+			        },
+			        {
+			          "dt percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "dt pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "downtime ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "downtime measurement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "downtime calculation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "downtime fraction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "downtime proportion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "downtime part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "downtime section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "downtime entitlement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.contractor_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Contractor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "contractor name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "contractor": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "contractor nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "contractor title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "contractor label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "contractor tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "servicer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "worker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "outworker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "freelancer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "supplier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "independent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.country_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Country Key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "country key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "key": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "nation key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "location key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "main": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "basic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "fundamental": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "central": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "major": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "keynote": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "essential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "country solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.country_desc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Country"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "country desc": {}
+			        },
+			        {
+			          "country": {
+			            "LastModified": "2024-12-11T20:22:37.199Z"
+			          }
+			        },
+			        {
+			          "country description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "nation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "nation desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "location desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.rig_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Rig Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rig name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rig": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "rig nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "rig title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "rig label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "rig tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "getup": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "rigout": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dress": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "clothing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "outfit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "get-up": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.customer_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Customer Key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "customer key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "key": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "client key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "consumer key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "user key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "buyer key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "patron key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "purchaser key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "shopper key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "main": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "basic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "fundamental": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.customer_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Customer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer name": {}
+			        },
+			        {
+			          "customer": {
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "operator": {
+			            "LastModified": "2024-12-11T20:22:57.197Z"
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "customer nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "customer title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "customer label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.calendar_month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Calendar Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "calendar month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "calendar mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.month_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Month Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month name": {}
+			        },
+			        {
+			          "month": {
+			            "LastModified": "2024-12-11T20:24:17.338Z"
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "month nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "month title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "month label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "month tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "mth name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.well_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Well ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "well ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "well": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "well identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "well identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "well identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "well credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fine": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "glowing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "fit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "sound": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "thriving": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "good": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.well_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Well Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "well name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "well": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "well nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "well title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "well label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "well tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fine": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "glowing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "fit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "sound": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "thriving": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "good": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.cx_date_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Cx Date Id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "cx date id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cx date identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "cx date identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "cx date identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "cx date credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "cx moment id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "cx period id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "downtime_detail_report_last_24_months_release_date.well_job_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Well Job Key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "well job key": {}
+			        },
+			        {
+			          "job key": {
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "well job solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "well job explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "well job basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "well job recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "well job interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "well job resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "job solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "job explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "job basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "job recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "key": {
+			            "State": "Deleted",
+			            "LastModified": "2024-12-11T20:25:06.509Z"
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.tour_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Tour Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tour name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tour": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "tour nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tour title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tour label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tour tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "excursion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "expedition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "trip": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "outing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "journey": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "visit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.cost_center": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Cost Center"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cost center": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "center": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cost midpoint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "cost epicenter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "midpoint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "epicenter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "cost middle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "cost focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "middle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cost region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "cost heart": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.geo_market": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Geo Market"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "geo market": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "market": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "geo marketplace": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "geo souk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "geo bazaar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "marketplace": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "souk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bazaar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "geo shop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "geo arcade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "geo fair": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "shop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.event_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Event Type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "event type": {}
+			        },
+			        {
+			          "event category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "event genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "event manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "event variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "event brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "event class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "event kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "event style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "event form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "event grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Deleted",
+			            "LastModified": "2024-12-11T20:23:54.927Z"
+			          }
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date.drill_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)",
+			          "ConceptualProperty": "Drill Code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "drill code": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drill id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "drill key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "downtime_detail_report_last_24_months_release_date_date_variation_date_hierarchy_has_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.month": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_months"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_date_variation_date_hierarchy_has_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.quarter": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_quarters"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_date_variation_date_hierarchy_has_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.year": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_years"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_date_has_variation_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date.date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_date_hierarchies"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_drill_code": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.drill_code": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.drill_code"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.drill_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_drill_codes"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_event_type": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.event_type": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.event_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.event_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_event_types"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_geo_market": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.geo_market": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.geo_market"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.geo_market"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_geo_markets"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_cost_center": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.cost_center": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.cost_center"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.cost_center"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_cost_centers"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_tour_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.tour_name": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.tour_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.tour_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_tour_names"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_well_job_key": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.well_job_key": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.well_job_key"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.well_job_key"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_well_job_keys"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_dates"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_well_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.well_name": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.well_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.well_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_well_names"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_well_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.well_ID": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.well_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.well_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_well_ID"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_month_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.month_name": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.month_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.month_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_month_names"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_customer_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.customer_name": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.customer_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.customer_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_customer_names"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_rig_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.rig_name": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.rig_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.rig_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_rig_names"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_country_desc": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.country_desc": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.country_desc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.country_desc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_country_descs"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_contractor_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.contractor_name": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.contractor_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.contractor_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_contractor_names"
+			        },
+			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.contractor_name"
+			            },
+			            "Verbs": [
+			              {
+			                "contract": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "contractor_names_contract_downtime_detail_report_last_24_months_release_date"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.contractor_name"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "contractor_names_have_downtime_detail_report_last_24_months_release_date"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_measures_table_dt": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "measures_table.dt": {
+			          "Target": {
+			            "Entity": "measures_table.dt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "measures_table.dt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_dt"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_total_operating_hour": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.total_operating_hour": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.total_operating_hour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.total_operating_hour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_total_operating_hours"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_well_job_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.well_job_name": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.well_job_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.well_job_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_well_job_names"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_downtime_hour": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.downtime_hour": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.downtime_hour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.downtime_hour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_downtime_hours"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.region": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_regions"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_bu": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.bu": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.bu"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.bu"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_bu"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_area": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.area": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.area"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.area"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_areas"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_has_drill_sub_reporting_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.drill_sub_reporting_name": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.drill_sub_reporting_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.drill_sub_reporting_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_have_drill_sub_reporting_names"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_in_country_desc": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.country_desc": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.country_desc"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "downtime_detail_report_last_24_months_release_date.country_desc"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.country_desc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_are_in_country_descs"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_in_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.region": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.region"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "downtime_detail_report_last_24_months_release_date.region"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_are_in_regions"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_in_area": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.area": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.area"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "downtime_detail_report_last_24_months_release_date.area"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.area"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "downtime_detail_report_last_24_months_release_date_are_in_areas"
+			        }
+			      ]
+			    },
+			    "downtime_detail_report_last_24_months_release_date_date_variation_date_hierarchy_has_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Downtime Detail Report Last 24 Months (Release Date)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			          }
+			        },
+			        "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.day": {
+			          "Target": {
+			            "Entity": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "downtime_detail_report_last_24_months_release_date.date.variation.date_hierarchy.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_days"
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+
